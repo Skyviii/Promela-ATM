@@ -36,5 +36,4 @@ inline init_accounts() {
     accounts[PHAT].balance = 1500;
     accounts[KHOA].owner = Khoa;
     accounts[KHOA].balance = 1000;
-    /* All reserved fields start at zero, the Promela default. */
 }
