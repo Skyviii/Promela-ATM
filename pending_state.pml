@@ -11,8 +11,8 @@
 #define REQUEST_COUNT 7
 #define INITIAL_ATM_CASH 1000
 #define MAX_WITHDRAWAL 1000
-
-mtype = { NEWREQ, PENDING, REJECTED };
+mtype = { NEWREQ, PENDING, RESERVED, REJECTED, COMMITTED, CANCELLED,
+          COMPLETED, REFUNDED };
 mtype = { NONE, VALIDATED, INVALID_ACCOUNT, INVALID_AMOUNT,
           LIMIT_EXCEEDED, INSUFFICIENT_FUNDS, INSUFFICIENT_CASH };
 
@@ -140,43 +140,4 @@ end_bank:
 /* This stage promises validation, not a final withdrawal result. */
 ltl requests_checked { <> (checked_count == REQUEST_COUNT) }
 
-init {
-    byte i;
 
-    atomic {
-        init_accounts();
-        i = 0;
-        do
-        :: i < ACCOUNT_COUNT ->
-            printf("[INIT] account=%d owner=%e balance=%d reserved=%d\n",
-                   i, accounts[i].owner, accounts[i].balance, accounts[i].reserved);
-            i++;
-        :: else -> break;
-        od;
-
-        i = 0;
-        do
-        :: i < ATM_COUNT ->
-            atm_cash[i] = INITIAL_ATM_CASH;
-            printf("[INIT] ATM=%d cash=%d reserved=%d\n", i, atm_cash[i], reserved_cash[i]);
-            i++;
-        :: else -> break;
-        od;
-
-        run ATM(0);
-        run ATM(1);
-        run Account_validation();
-
-        /* Seven concurrent customers. Hieu has insufficient funds.
-         * Edit these amounts/IDs to simulate other validation cases.
-         * Account IDs use 0..6 and ATM IDs use 0..1.
-         */
-        run Withdraw_request(0, BACH,   0, 500);
-        run Withdraw_request(1, KHANH,  1, 200);
-        run Withdraw_request(2, VU,     0, 100);
-        run Withdraw_request(3, NGUYEN, 1, 1000);
-        run Withdraw_request(4, HIEU,   0, 400);
-        run Withdraw_request(5, PHAT,   1, 300);
-        run Withdraw_request(6, KHOA,   0, 500);
-    }
-}

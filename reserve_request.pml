@@ -1,80 +1,92 @@
-int balance = 1000;
-int cash_available = 500;
-mtype = { NEWREQ, REJECTED, CANCELLED, COMMITTED };
-mtype status = NEWREQ;
 
-ltl non_negative_balance { [] (balance >= 0) }
-ltl non_negative_cash { [] (cash_available >= 0) }
-ltl refund { [] ((status == CANCELLED || status == REJECTED) -> (balance == 1000 && cash_available == 500)) }
+#define FUNDS_OK(i) (accounts[i].balance >= 0 && accounts[i].reserved >= 0 && \
+                     accounts[i].reserved <= accounts[i].balance)
 
-chan req            = [0] of {int};
-chan reserve_funds = [0] of {int};
-chan reserve_cash = [0] of {int};
-chan transaction_reserve = [0] of {int};
+ltl funds_ok { [] (FUNDS_OK(0) && FUNDS_OK(1) && FUNDS_OK(2) && FUNDS_OK(3) &&
+                   FUNDS_OK(4) && FUNDS_OK(5) && FUNDS_OK(6)) }
 
-active proctype Withdraw_request() {
-    if
-    :: req ! 500;   // valid request
-    :: req ! 700;   // <balance, >cash_available
-    :: req ! 1001; // >balance
-    :: req ! 0;     // invalid request
-    fi;
-}
+ltl cash_ok { [] (atm_cash[0] >= 0 && reserved_cash[0] >= 0 &&
+                  reserved_cash[0] <= atm_cash[0] &&
+                  atm_cash[1] >= 0 && reserved_cash[1] >= 0 &&
+                  reserved_cash[1] <= atm_cash[1]) }
 
-
+chan reserve_cash        = [0] of { byte, byte, byte, int };
+chan transaction_reserve = [0] of { byte, byte, byte, int };
+chan dispense_request    = [0] of { byte, byte, byte, int };
 /* VALID yes: reserve acc funds -> reserve atm cash yes: transaction reserve yes: committed, atm dispenses 
                                                                              no: release both reservations 
                                                     no: release acc funds
          no: REJECTED*/
 
-active proctype valid() {
-    int amount;
-    req ? amount;
-    if
-    :: amount > 0 -> reserve_funds ! amount;
-    :: else -> status = REJECTED;
-    fi;
-}
-
-
-active proctype reserve_account_funds() {
+proctype reserve_account_funds() {
+    byte tx, acc_id, atm_id;
     int amount;
     bool success;
-    reserve_funds ? amount;
-    atomic {
+    
+    do
+    :: pending_request ? tx, acc_id, atm_id, amount ->
+        atomic {
+            if
+            :: amount <= accounts[acc_id].balance - accounts[acc_id].reserved ->
+                accounts[acc_id].reserved = accounts[acc_id].reserved + amount;
+                success = true;
+            :: else ->
+                transactions[tx].status = REJECTED;
+                transactions[tx].reason = INSUFFICIENT_FUNDS;
+                success = false;
+            fi
+        };
+
         if
-        :: amount <= balance -> balance = balance - amount;
-            success = true;
-        :: else -> success = false;
+        :: success -> reserve_cash ! tx , acc_id, atm_id, amount;
+        :: else -> skip
         fi
-    };
-
-    if
-    :: success -> reserve_cash ! amount;
-    :: else -> status = REJECTED;
-    fi;
+    od
 }
 
 
-active proctype reserve_ATM_cash() {
+proctype reserve_ATM_cash() {
+    byte tx, acc_id, atm_id;
     int amount;
-    reserve_cash ? amount;
-    if
-    :: amount <= cash_available -> cash_available = cash_available - amount;
-        transaction_reserve ! amount;
-    :: else ->atomic { status = REJECTED;  balance = balance + amount; }
-    fi;
+    bool success;
+    do
+    :: reserve_cash ? tx, acc_id, atm_id, amount ->
+        atomic {
+            if
+            :: amount <= atm_cash[atm_id] - reserved_cash[atm_id] ->
+                reserved_cash[atm_id] = reserved_cash[atm_id] + amount;
+                transactions[tx].status = RESERVED;
+                success = true;
+            :: else -> 
+                accounts[acc_id].reserved = accounts[acc_id].reserved - amount;
+                transactions[tx].status = REJECTED;
+                transactions[tx].reason = INSUFFICIENT_CASH;
+                success = false;
+            fi
+        };
+
+        if
+        :: success -> transaction_reserve ! tx , acc_id, atm_id, amount;
+        :: else -> skip
+        fi
+    od
 }
 
-active proctype commit_transaction() {
-    int dispense_amount;
-    transaction_reserve ? dispense_amount;
-    if
-    :: status = COMMITTED;
-        //COMMITED, ATM DISPENSES CASH
-    :: atomic { status = CANCELLED; 
-        balance = balance + dispense_amount; 
-        cash_available = cash_available + dispense_amount; }//timeout wins
-    fi;
+proctype commit_transaction() {
+    byte tx, acc_id, atm_id;
+    int amount;
+    do
+    :: transaction_reserve ? tx, acc_id, atm_id, amount ->
+        atomic {
+            if  
+            ::  transactions[tx].status = COMMITTED;
+                dispense_request ! tx, acc_id, atm_id, amount;
+            
+            ::  accounts[acc_id].reserved = accounts[acc_id].reserved - amount;
+                reserved_cash[atm_id] = reserved_cash[atm_id] - amount;
+                transactions[tx].status = CANCELLED;        
+            fi
+        }
+    od
 }
 

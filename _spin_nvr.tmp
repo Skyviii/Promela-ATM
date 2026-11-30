@@ -1,0 +1,25 @@
+never requests_checked {    /* !(<> ((checked_count==7))) */
+accept_init:
+T0_init:
+	do
+	:: (! (((checked_count==7)))) -> goto T0_init
+	od;
+}
+never funds_ok {    /* !([] ((((((((((accounts[0].balance>=0)) && ((accounts[0].reserved>=0))) && ((accounts[0].reserved<=accounts[0].balance))) && ((((accounts[1].balance>=0)) && ((accounts[1].reserved>=0))) && ((accounts[1].reserved<=accounts[1].balance)))) && ((((accounts[2].balance>=0)) && ((accounts[2].reserved>=0))) && ((accounts[2].reserved<=accounts[2].balance)))) && ((((accounts[3].balance>=0)) && ((accounts[3].reserved>=0))) && ((accounts[3].reserved<=accounts[3].balance)))) && ((((accounts[4].balance>=0)) && ((accounts[4].reserved>=0))) && ((accounts[4].reserved<=accounts[4].balance)))) && ((((accounts[5].balance>=0)) && ((accounts[5].reserved>=0))) && ((accounts[5].reserved<=accounts[5].balance)))) && ((((accounts[6].balance>=0)) && ((accounts[6].reserved>=0))) && ((accounts[6].reserved<=accounts[6].balance))))) */
+T0_init:
+	do
+	:: atomic { (! (((((((((((accounts[0].balance>=0)) && ((accounts[0].reserved>=0))) && ((accounts[0].reserved<=accounts[0].balance))) && ((((accounts[1].balance>=0)) && ((accounts[1].reserved>=0))) && ((accounts[1].reserved<=accounts[1].balance)))) && ((((accounts[2].balance>=0)) && ((accounts[2].reserved>=0))) && ((accounts[2].reserved<=accounts[2].balance)))) && ((((accounts[3].balance>=0)) && ((accounts[3].reserved>=0))) && ((accounts[3].reserved<=accounts[3].balance)))) && ((((accounts[4].balance>=0)) && ((accounts[4].reserved>=0))) && ((accounts[4].reserved<=accounts[4].balance)))) && ((((accounts[5].balance>=0)) && ((accounts[5].reserved>=0))) && ((accounts[5].reserved<=accounts[5].balance)))) && ((((accounts[6].balance>=0)) && ((accounts[6].reserved>=0))) && ((accounts[6].reserved<=accounts[6].balance)))))) -> assert(!(! (((((((((((accounts[0].balance>=0)) && ((accounts[0].reserved>=0))) && ((accounts[0].reserved<=accounts[0].balance))) && ((((accounts[1].balance>=0)) && ((accounts[1].reserved>=0))) && ((accounts[1].reserved<=accounts[1].balance)))) && ((((accounts[2].balance>=0)) && ((accounts[2].reserved>=0))) && ((accounts[2].reserved<=accounts[2].balance)))) && ((((accounts[3].balance>=0)) && ((accounts[3].reserved>=0))) && ((accounts[3].reserved<=accounts[3].balance)))) && ((((accounts[4].balance>=0)) && ((accounts[4].reserved>=0))) && ((accounts[4].reserved<=accounts[4].balance)))) && ((((accounts[5].balance>=0)) && ((accounts[5].reserved>=0))) && ((accounts[5].reserved<=accounts[5].balance)))) && ((((accounts[6].balance>=0)) && ((accounts[6].reserved>=0))) && ((accounts[6].reserved<=accounts[6].balance))))))) }
+	:: (1) -> goto T0_init
+	od;
+accept_all:
+	skip
+}
+never cash_ok {    /* !([] (((((((atm_cash[0]>=0)) && ((reserved_cash[0]>=0))) && ((reserved_cash[0]<=atm_cash[0]))) && ((atm_cash[1]>=0))) && ((reserved_cash[1]>=0))) && ((reserved_cash[1]<=atm_cash[1])))) */
+T0_init:
+	do
+	:: atomic { (! ((((((((atm_cash[0]>=0)) && ((reserved_cash[0]>=0))) && ((reserved_cash[0]<=atm_cash[0]))) && ((atm_cash[1]>=0))) && ((reserved_cash[1]>=0))) && ((reserved_cash[1]<=atm_cash[1]))))) -> assert(!(! ((((((((atm_cash[0]>=0)) && ((reserved_cash[0]>=0))) && ((reserved_cash[0]<=atm_cash[0]))) && ((atm_cash[1]>=0))) && ((reserved_cash[1]>=0))) && ((reserved_cash[1]<=atm_cash[1])))))) }
+	:: (1) -> goto T0_init
+	od;
+accept_all:
+	skip
+}
