@@ -1,10 +1,3 @@
-/* Part 1: withdrawal request -> validation -> PENDING or REJECTED.
- * No reservation, debit, dispensing or timeout is performed here.
- *
- * Simulate and save the log (PowerShell):
- *   spin pending_state.pml > pending_state.log
- * A new simulation resets accounts and both ATM inventories.
- */
 #include "accounts.pml"
 
 #define ATM_COUNT 2
@@ -29,21 +22,10 @@ int atm_cash[ATM_COUNT];
 int reserved_cash[ATM_COUNT];
 byte checked_count = 0;
 
-/* Messages contain: transaction ID, account ID, ATM ID, amount.
- * Each ATM has its own request channel. Both use the same bank.
- */
 chan atm_request[ATM_COUNT] = [0] of { byte, byte, byte, int };
 chan bank_request = [0] of { byte, byte, byte, int };
-
-/* Handoff to the reserve/commit part. Only validated requests enter.
- * The buffer fits every request, so this part runs without a consumer.
- * A later process can receive: pending_request ? tx, account, atm, amount.
- */
 chan pending_request = [REQUEST_COUNT] of { byte, byte, byte, int };
 
-/* Can also be called after state changes in later project parts.
- * printf produces the audit log during simulation, not during pan runs.
- */
 inline log_transaction(tx) {
     printf("[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\n",
            tx, transactions[tx].account_id, transactions[tx].atm_id,

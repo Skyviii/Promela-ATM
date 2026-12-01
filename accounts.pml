@@ -18,9 +18,7 @@ typedef Account {
 
 Account accounts[ACCOUNT_COUNT];
 
-/* Called once by init. These variables reset on every new SPIN run.
- * Later reserve/commit processes can update reserved and balance.
- */
+
 inline init_accounts() {
     accounts[BACH].owner = Bach;
     accounts[BACH].balance = 1200;
