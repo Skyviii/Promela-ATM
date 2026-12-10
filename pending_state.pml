@@ -1,7 +1,7 @@
 #include "accounts.pml"
 
 #define ATM_COUNT 2
-#define REQUEST_COUNT 7
+#define REQUEST_COUNT 5
 #define INITIAL_ATM_CASH 1000
 #define MAX_WITHDRAWAL 1000
 mtype = { NEWREQ, PENDING, RESERVED, REJECTED, COMMITTED, CANCELLED,
