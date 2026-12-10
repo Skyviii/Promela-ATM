@@ -73,6 +73,14 @@ globinit(void)
 #endif
 	*proc_offset, *q_offset;
 void
+locinit13(int h)
+{
+}
+void
+locinit12(int h)
+{
+}
+void
 locinit11(int h)
 {
 }
@@ -526,59 +534,59 @@ int _;	/* predefined write-only variable */
 	#define Index(x, y)	x
 #endif
 
-short src_ln11 [] = {
+short src_ln13 [] = {
 	  0,  19,  19,  19,  20,  20,  18,  22, 
 	 18,  23,  24,   0, };
-S_F_MAP src_file11 [] = {
+S_F_MAP src_file13 [] = {
 	{ "-", 0, 0 },
 	{ "_spin_nvr.tmp", 1, 10 },
 	{ "-", 11, 12 }
 };
 short *src_claim;
-uchar reached11 [] = {
+uchar reached13 [] = {
 	  0,   1,   0,   1,   1,   1,   0,   1, 
 	  1,   1,   0,   0, };
-uchar *loopstate11;
+uchar *loopstate13;
 
-short src_ln10 [] = {
+short src_ln12 [] = {
 	  0,  10,  10,  10,  11,  11,   9,  13, 
 	  9,  14,  15,   0, };
-S_F_MAP src_file10 [] = {
+S_F_MAP src_file12 [] = {
 	{ "-", 0, 0 },
 	{ "_spin_nvr.tmp", 1, 10 },
 	{ "-", 11, 12 }
 };
-uchar reached10 [] = {
+uchar reached12 [] = {
 	  0,   1,   0,   1,   1,   1,   0,   1, 
 	  1,   1,   0,   0, };
-uchar *loopstate10;
+uchar *loopstate12;
 
-short src_ln9 [] = {
+short src_ln11 [] = {
 	  0,   4,   4,   3,   6,   3,   6,   0, };
-S_F_MAP src_file9 [] = {
+S_F_MAP src_file11 [] = {
 	{ "-", 0, 0 },
 	{ "_spin_nvr.tmp", 1, 6 },
 	{ "-", 7, 8 }
 };
-uchar reached9 [] = {
+uchar reached11 [] = {
 	  0,   1,   1,   0,   1,   1,   0,   0, };
-uchar *loopstate9;
+uchar *loopstate11;
 
-short src_ln8 [] = {
-	  0,  25,  26,  27,  28,  29,  30,  31, 
-	 32,  33,  34,  35,  36,  37,  38,  24, 
-	  9,  11,  12,  14,  15,  15,  10,  18, 
-	 10,  18,  20,  21,  22,  23,  24,  24, 
-	 19,  27,  19,  27,  28,  29,  30,  31, 
-	 32,  33,  34,  40,  42,  43,  44,  45, 
-	  7,  49,   0, };
-S_F_MAP src_file8 [] = {
+short src_ln10 [] = {
+	  0,  23,  24,  25,  26,  27,  28,  29, 
+	 30,  31,  32,  33,  34,  35,  36,  22, 
+	 10,  12,  13,  15,  16,  16,  11,  19, 
+	 11,  19,  21,  22,  23,  24,  25,  25, 
+	 20,  28,  20,  28,  29,  30,  31,  32, 
+	 33,  34,  35,  41,  42,  43,  44,  45, 
+	  8,  52,   0, };
+S_F_MAP src_file10 [] = {
 	{ "-", 0, 0 },
 	{ "accounts.pml", 1, 15 },
 	{ "main.pml", 16, 49 },
 	{ "-", 50, 51 }
 };
-uchar reached8 [] = {
+uchar reached10 [] = {
 	  0,   1,   0,   0,   0,   0,   0,   0, 
 	  0,   0,   0,   0,   0,   0,   0,   1, 
 	  0,   1,   0,   0,   1,   0,   0,   1, 
@@ -586,102 +594,132 @@ uchar reached8 [] = {
 	  0,   1,   1,   0,   0,   0,   0,   0, 
 	  0,   0,   0,   0,   0,   0,   0,   0, 
 	  0,   0,   0, };
-uchar *loopstate8;
+uchar *loopstate10;
 
-short src_ln7 [] = {
+short src_ln9 [] = {
 	  0,  28,  30,  33,  35,  34,  37,  39, 
 	 41,  44,  48,  40,  50,  32,  52,  27, 
 	 53,  27,  53,   0, };
-S_F_MAP src_file7 [] = {
+S_F_MAP src_file9 [] = {
 	{ "-", 0, 0 },
 	{ "result.pml", 1, 18 },
 	{ "-", 19, 20 }
 };
-uchar reached7 [] = {
+uchar reached9 [] = {
 	  0,   1,   0,   1,   1,   0,   0,   1, 
 	  1,   0,   0,   0,   0,   0,   1,   0, 
 	  1,   1,   0,   0, };
-uchar *loopstate7;
+uchar *loopstate9;
 
-short src_ln6 [] = {
+short src_ln8 [] = {
 	  0,   9,  11,  14,  15,  13,  18,  18, 
 	  8,  20,   8,  20,   0, };
-S_F_MAP src_file6 [] = {
+S_F_MAP src_file8 [] = {
 	{ "-", 0, 0 },
 	{ "result.pml", 1, 11 },
 	{ "-", 12, 13 }
 };
-uchar reached6 [] = {
+uchar reached8 [] = {
 	  0,   1,   0,   1,   1,   0,   1,   0, 
 	  0,   1,   1,   0,   0, };
-uchar *loopstate6;
+uchar *loopstate8;
 
-short src_ln5 [] = {
-	  0,  82,  86,  87,  88,  89,  90,  85, 
-	 48,  47,  96,  99, 100, 101,  48,  47, 
-	 83, 104,  81, 105,  81, 105,   0, };
-S_F_MAP src_file5 [] = {
-	{ "-", 0, 0 },
-	{ "reserve_request.pml", 1, 7 },
-	{ "pending_state.pml", 8, 9 },
-	{ "reserve_request.pml", 10, 13 },
-	{ "pending_state.pml", 14, 15 },
-	{ "reserve_request.pml", 16, 21 },
-	{ "-", 22, 23 }
-};
-uchar reached5 [] = {
-	  0,   1,   1,   0,   0,   0,   0,   1, 
-	  1,   0,   0,   1,   0,   0,   1,   0, 
-	  0,   1,   0,   1,   1,   0,   0, };
-uchar *loopstate5;
-
-short src_ln4 [] = {
-	  0,  52,  55,  56,  57,  58,  59,  54, 
-	 61,  53,  64,  65,  48,  47,  67,  68, 
-	 69,  70,  71,  48,  47,  73,  63,  75, 
-	 51,  76,  51,  76,   0, };
-S_F_MAP src_file4 [] = {
+short src_ln7 [] = {
+	  0,  51,  54,  55,  56,  57,  58,  53, 
+	 60,  52,  63,  64,  31,  30,  66,  67, 
+	 68,  69,  70,  71,  31,  30,  73,  62, 
+	 75,  50,  76,  50,  76,   0, };
+S_F_MAP src_file7 [] = {
 	{ "-", 0, 0 },
 	{ "reserve_request.pml", 1, 11 },
 	{ "pending_state.pml", 12, 13 },
-	{ "reserve_request.pml", 14, 18 },
-	{ "pending_state.pml", 19, 20 },
-	{ "reserve_request.pml", 21, 27 },
-	{ "-", 28, 29 }
+	{ "reserve_request.pml", 14, 19 },
+	{ "pending_state.pml", 20, 21 },
+	{ "reserve_request.pml", 22, 28 },
+	{ "-", 29, 30 }
 };
-uchar reached4 [] = {
+uchar reached7 [] = {
 	  0,   1,   1,   0,   0,   1,   0,   1, 
-	  1,   0,   1,   0,   1,   0,   0,   1, 
-	  0,   0,   0,   1,   0,   0,   0,   1, 
-	  0,   1,   1,   0,   0, };
-uchar *loopstate4;
+	  1,   0,   1,   0,   1,   0,   0,   0, 
+	  1,   0,   0,   0,   1,   0,   0,   0, 
+	  1,   0,   1,   1,   0,   0, };
+uchar *loopstate7;
 
-short src_ln3 [] = {
-	  0,  23,  26,  27,  28,  29,  30,  25, 
-	 32,  24,  35,  36,  37,  38,  39,  40, 
-	 48,  47,  34,  43,  22,  44,  22,  44, 
+short src_ln6 [] = {
+	  0,  22,  25,  26,  27,  28,  29,  24, 
+	 31,  23,  34,  35,  36,  37,  38,  39, 
+	 31,  30,  33,  42,  21,  43,  21,  43, 
 	  0, };
-S_F_MAP src_file3 [] = {
+S_F_MAP src_file6 [] = {
 	{ "-", 0, 0 },
 	{ "reserve_request.pml", 1, 15 },
 	{ "pending_state.pml", 16, 17 },
 	{ "reserve_request.pml", 18, 23 },
 	{ "-", 24, 25 }
 };
-uchar reached3 [] = {
+uchar reached6 [] = {
 	  0,   1,   1,   0,   0,   1,   0,   1, 
 	  1,   0,   1,   0,   0,   1,   0,   0, 
 	  1,   0,   0,   1,   0,   1,   1,   0, 
 	  0, };
+uchar *loopstate6;
+
+short src_ln5 [] = {
+	  0,  40,  43,  44,  45,  46,  47,  48, 
+	 49,  50,  51,  52,  53,  54,  54,  42, 
+	 56,  41,  58,  31,  30,  60,  61,  62, 
+	 63,  64,  57,  66,  39,  67,  39,  67, 
+	  0, };
+S_F_MAP src_file5 [] = {
+	{ "-", 0, 0 },
+	{ "commit_timeout.pml", 1, 18 },
+	{ "pending_state.pml", 19, 20 },
+	{ "commit_timeout.pml", 21, 31 },
+	{ "-", 32, 33 }
+};
+uchar reached5 [] = {
+	  0,   1,   1,   0,   0,   0,   0,   0, 
+	  0,   0,   0,   0,   0,   1,   0,   1, 
+	  1,   0,   1,   1,   0,   0,   0,   1, 
+	  0,   0,   0,   1,   0,   1,   1,   0, 
+	  0, };
+uchar *loopstate5;
+
+short src_ln4 [] = {
+	  0,  22,  23,  24,  25,  26,  27,  28, 
+	 21,  31,  30,  31,   0, };
+S_F_MAP src_file4 [] = {
+	{ "-", 0, 0 },
+	{ "commit_timeout.pml", 1, 8 },
+	{ "pending_state.pml", 9, 10 },
+	{ "commit_timeout.pml", 11, 11 },
+	{ "-", 12, 13 }
+};
+uchar reached4 [] = {
+	  0,   1,   0,   0,   0,   0,   0,   0, 
+	  0,   1,   0,   0,   0, };
+uchar *loopstate4;
+
+short src_ln3 [] = {
+	  0,   9,   9,  10,  11,  12,  13,  13, 
+	  8,  15,  15,   0, };
+S_F_MAP src_file3 [] = {
+	{ "-", 0, 0 },
+	{ "commit_timeout.pml", 1, 10 },
+	{ "-", 11, 12 }
+};
+uchar reached3 [] = {
+	  0,   1,   0,   1,   1,   0,   0,   0, 
+	  0,   1,   0,   0, };
 uchar *loopstate3;
 
 short src_ln2 [] = {
-	  0,  87,  88,  89,  48,  47,  94,  95, 
-	 96,  97, 103, 104, 105, 106, 107, 109, 
-	110, 111, 113, 114, 115, 116, 112, 118, 
-	108, 119, 102, 120,  93, 122, 123, 124, 
-	130,  48,  47, 132, 133, 134,  48,  47, 
-	122, 137, 137,  86, 139,  86, 139,   0, };
+	  0,  70,  71,  72,  31,  30,  77,  78, 
+	 79,  80,  86,  87,  88,  89,  90,  92, 
+	 93,  94,  96,  97,  98,  99,  95, 101, 
+	 91, 102,  85, 103,  76, 105, 106, 107, 
+	113,  31,  30, 115, 116, 117,  31,  30, 
+	105, 120, 120,  69, 122,  69, 122,   0, };
 S_F_MAP src_file2 [] = {
 	{ "-", 0, 0 },
 	{ "pending_state.pml", 1, 46 },
@@ -697,7 +735,7 @@ uchar reached2 [] = {
 uchar *loopstate2;
 
 short src_ln1 [] = {
-	  0,  75,  76,  77,  74,  79,  74,  79, 
+	  0,  58,  59,  60,  57,  62,  57,  62, 
 	  0, };
 S_F_MAP src_file1 [] = {
 	{ "-", 0, 0 },
@@ -710,8 +748,8 @@ uchar reached1 [] = {
 uchar *loopstate1;
 
 short src_ln0 [] = {
-	  0,  57,  58,  59,  60,  61,  62,  63, 
-	 48,  47,  56,  66,  67,   0, };
+	  0,  40,  41,  42,  43,  44,  45,  46, 
+	 31,  30,  39,  49,  50,   0, };
 S_F_MAP src_file0 [] = {
 	{ "-", 0, 0 },
 	{ "pending_state.pml", 1, 12 },
@@ -721,11 +759,13 @@ uchar reached0 [] = {
 	  0,   1,   0,   0,   0,   0,   0,   0, 
 	  1,   0,   0,   0,   0,   0, };
 uchar *loopstate0;
-uchar reached12[3];  /* np_ */
-uchar *loopstate12;  /* np_ */
+uchar reached14[3];  /* np_ */
+uchar *loopstate14;  /* np_ */
 struct {
 	int tp; short *src;
 } src_all[] = {
+	{ 13, &src_ln13[0] },
+	{ 12, &src_ln12[0] },
 	{ 11, &src_ln11[0] },
 	{ 10, &src_ln10[0] },
 	{ 9, &src_ln9[0] },
@@ -741,6 +781,8 @@ struct {
 	{ 0, (short *) 0 }
 };
 S_F_MAP *flref[] = {
+	src_file13,
+	src_file12,
 	src_file11,
 	src_file10,
 	src_file9,
@@ -761,18 +803,20 @@ struct {
 	{ (char *) 0, "" }
 };
 
-short Air[] = {  (short) Air0, (short) Air1, (short) Air2, (short) Air3, (short) Air4, (short) Air5, (short) Air6, (short) Air7, (short) Air8, (short) Air9, (short) Air10, (short) Air11, (short) Air12
+short Air[] = {  (short) Air0, (short) Air1, (short) Air2, (short) Air3, (short) Air4, (short) Air5, (short) Air6, (short) Air7, (short) Air8, (short) Air9, (short) Air10, (short) Air11, (short) Air12, (short) Air13, (short) Air14
 #ifndef NOCLAIM
-	, (short) Air13
+	, (short) Air15
 #endif
 	 };
 char *procname[] = {
    "Withdraw_request",
    "ATM",
    "Account_validation",
+   "Confirm_client",
+   "Watchdog",
+   "Bank",
    "reserve_account_funds",
    "reserve_ATM_cash",
-   "commit_transaction",
    "ATM_Dispensing",
    "Result_Confirmation",
    ":init:",
@@ -789,9 +833,11 @@ int Btypes[] = {
    4,	/* Withdraw_request */
    4,	/* ATM */
    4,	/* Account_validation */
+   4,	/* Confirm_client */
+   4,	/* Watchdog */
+   4,	/* Bank */
    4,	/* reserve_account_funds */
    4,	/* reserve_ATM_cash */
-   4,	/* commit_transaction */
    4,	/* ATM_Dispensing */
    4,	/* Result_Confirmation */
    2,	/* :init: */
@@ -804,15 +850,15 @@ int Btypes[] = {
 #ifndef NOCLAIM
 uchar spin_c_typ[NCLAIMS]; /* claim-types */
 #endif
-uchar *accpstate[13];
-uchar *progstate[13];
-uchar *loopstate[13];
-uchar *reached[13];
-uchar *stopstate[13];
-uchar *visstate[13];
-short *mapstate[13];
+uchar *accpstate[15];
+uchar *progstate[15];
+uchar *loopstate[15];
+uchar *reached[15];
+uchar *stopstate[15];
+uchar *visstate[15];
+short *mapstate[15];
 #ifdef HAS_CODE
-	int NrStates[13];
+	int NrStates[15];
 #endif
 #ifdef TRIX
 int what_p_size(int);
@@ -980,8 +1026,10 @@ addproc(int calling_pid, int priority, int n, int par0, int par1, int par2, int 
 	case 10: j = sizeof(P10); break;
 	case 11: j = sizeof(P11); break;
 	case 12: j = sizeof(P12); break;
-#ifndef NOCLAIM
 	case 13: j = sizeof(P13); break;
+	case 14: j = sizeof(P14); break;
+#ifndef NOCLAIM
+	case 15: j = sizeof(P15); break;
 #endif
 	default: Uerror("bad proc - addproc");
 	}
@@ -1076,20 +1124,20 @@ addproc(int calling_pid, int priority, int n, int par0, int par1, int par2, int 
 	}
 	switch (n) {
 #ifndef NOCLAIM
-	case 13:	/* claim select */
-		spin_c_typ[0] = 11; /* cash_ok */
-		((P13 *)pptr(h))->c_cur[0] = 6;
-		reached11[6]=1;
-		spin_c_typ[1] = 10; /* funds_ok */
-		((P13 *)pptr(h))->c_cur[1] = 6;
-		reached10[6]=1;
-		spin_c_typ[2] = 9; /* requests_checked */
-		((P13 *)pptr(h))->c_cur[2] = 3;
-		reached9[3]=1;
-		((P13 *)pptr(h))->_t = 9;
-		((P13 *)pptr(h))->_p = 3;
-		((P13 *)pptr(h))->_n = 2; /* requests_checked */
-		src_claim = src_ln9;
+	case 15:	/* claim select */
+		spin_c_typ[0] = 13; /* cash_ok */
+		((P15 *)pptr(h))->c_cur[0] = 6;
+		reached13[6]=1;
+		spin_c_typ[1] = 12; /* funds_ok */
+		((P15 *)pptr(h))->c_cur[1] = 6;
+		reached12[6]=1;
+		spin_c_typ[2] = 11; /* requests_checked */
+		((P15 *)pptr(h))->c_cur[2] = 3;
+		reached11[3]=1;
+		((P15 *)pptr(h))->_t = 11;
+		((P15 *)pptr(h))->_p = 3;
+		((P15 *)pptr(h))->_n = 2; /* requests_checked */
+		src_claim = src_ln11;
 #ifndef BFS
 		if (whichclaim == -1 && claimname == NULL)
 			printf("pan: ltl formula requests_checked\n");
@@ -1100,22 +1148,54 @@ addproc(int calling_pid, int priority, int n, int par0, int par1, int par2, int 
 		break;
 
 #endif
-	case 12:	/* np_ */
-		((P12 *)pptr(h))->_t = 12;
-		((P12 *)pptr(h))->_p = 0;
+	case 14:	/* np_ */
+		((P14 *)pptr(h))->_t = 14;
+		((P14 *)pptr(h))->_p = 0;
 #ifdef HAS_PRIORITY
-		((P12 *)pptr(h))->_priority = priority;
+		((P14 *)pptr(h))->_priority = priority;
 #endif
-		reached12[0] = 1;
-		accpstate[12][1] = 1;
+		reached14[0] = 1;
+		accpstate[14][1] = 1;
 		break;
-	case 11:	/* cash_ok */
+	case 13:	/* cash_ok */
+		((P13 *)pptr(h))->_t = 13;
+		((P13 *)pptr(h))->_p = 6;
+#ifdef HAS_PRIORITY
+		((P13 *)pptr(h))->_priority = priority; /* was: 1 */
+#endif
+		reached13[6]=1;
+		src_claim = src_ln13;
+		/* params: */
+		/* locals: */
+#ifdef VAR_RANGES
+#endif
+#ifdef HAS_CODE
+		locinit13(h);
+#endif
+		break;
+	case 12:	/* funds_ok */
+		((P12 *)pptr(h))->_t = 12;
+		((P12 *)pptr(h))->_p = 6;
+#ifdef HAS_PRIORITY
+		((P12 *)pptr(h))->_priority = priority; /* was: 1 */
+#endif
+		reached12[6]=1;
+		src_claim = src_ln12;
+		/* params: */
+		/* locals: */
+#ifdef VAR_RANGES
+#endif
+#ifdef HAS_CODE
+		locinit12(h);
+#endif
+		break;
+	case 11:	/* requests_checked */
 		((P11 *)pptr(h))->_t = 11;
-		((P11 *)pptr(h))->_p = 6;
+		((P11 *)pptr(h))->_p = 3;
 #ifdef HAS_PRIORITY
 		((P11 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached11[6]=1;
+		reached11[3]=1;
 		src_claim = src_ln11;
 		/* params: */
 		/* locals: */
@@ -1125,169 +1205,179 @@ addproc(int calling_pid, int priority, int n, int par0, int par1, int par2, int 
 		locinit11(h);
 #endif
 		break;
-	case 10:	/* funds_ok */
+	case 10:	/* :init: */
 		((P10 *)pptr(h))->_t = 10;
-		((P10 *)pptr(h))->_p = 6;
+		((P10 *)pptr(h))->_p = 48;
 #ifdef HAS_PRIORITY
 		((P10 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached10[6]=1;
-		src_claim = src_ln10;
+		reached10[48]=1;
 		/* params: */
 		/* locals: */
+		((P10 *)pptr(h))->i = 0;
 #ifdef VAR_RANGES
+		logval(":init::i", ((P10 *)pptr(h))->i);
 #endif
 #ifdef HAS_CODE
 		locinit10(h);
 #endif
 		break;
-	case 9:	/* requests_checked */
+	case 9:	/* Result_Confirmation */
 		((P9 *)pptr(h))->_t = 9;
-		((P9 *)pptr(h))->_p = 3;
+		((P9 *)pptr(h))->_p = 15;
 #ifdef HAS_PRIORITY
 		((P9 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached9[3]=1;
-		src_claim = src_ln9;
+		reached9[15]=1;
 		/* params: */
 		/* locals: */
+		((P9 *)pptr(h))->tx = 0;
+		((P9 *)pptr(h))->account_id = 0;
+		((P9 *)pptr(h))->dispensed = 0;
 #ifdef VAR_RANGES
+		logval("Result_Confirmation:dispensed", ((P9 *)pptr(h))->dispensed);
+		logval("Result_Confirmation:tx", ((P9 *)pptr(h))->tx);
+		logval("Result_Confirmation:account_id", ((P9 *)pptr(h))->account_id);
 #endif
 #ifdef HAS_CODE
 		locinit9(h);
 #endif
 		break;
-	case 8:	/* :init: */
+	case 8:	/* ATM_Dispensing */
 		((P8 *)pptr(h))->_t = 8;
-		((P8 *)pptr(h))->_p = 48;
+		((P8 *)pptr(h))->_p = 8;
 #ifdef HAS_PRIORITY
 		((P8 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached8[48]=1;
+		reached8[8]=1;
 		/* params: */
 		/* locals: */
-		((P8 *)pptr(h))->i = 0;
+		((P8 *)pptr(h))->tx = 0;
+		((P8 *)pptr(h))->account_id = 0;
+		((P8 *)pptr(h))->atm_id = 0;
+		((P8 *)pptr(h))->amount = 0;
+		((P8 *)pptr(h))->dispensed = 0;
 #ifdef VAR_RANGES
-		logval(":init::i", ((P8 *)pptr(h))->i);
+		logval("ATM_Dispensing:dispensed", ((P8 *)pptr(h))->dispensed);
+		logval("ATM_Dispensing:tx", ((P8 *)pptr(h))->tx);
+		logval("ATM_Dispensing:account_id", ((P8 *)pptr(h))->account_id);
+		logval("ATM_Dispensing:atm_id", ((P8 *)pptr(h))->atm_id);
+		logval("ATM_Dispensing:amount", ((P8 *)pptr(h))->amount);
 #endif
 #ifdef HAS_CODE
 		locinit8(h);
 #endif
 		break;
-	case 7:	/* Result_Confirmation */
+	case 7:	/* reserve_ATM_cash */
 		((P7 *)pptr(h))->_t = 7;
-		((P7 *)pptr(h))->_p = 15;
+		((P7 *)pptr(h))->_p = 25;
 #ifdef HAS_PRIORITY
 		((P7 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached7[15]=1;
+		reached7[25]=1;
 		/* params: */
 		/* locals: */
 		((P7 *)pptr(h))->tx = 0;
 		((P7 *)pptr(h))->account_id = 0;
-		((P7 *)pptr(h))->dispensed = 0;
+		((P7 *)pptr(h))->atm_id = 0;
+		((P7 *)pptr(h))->amount = 0;
+		((P7 *)pptr(h))->success = 0;
 #ifdef VAR_RANGES
-		logval("Result_Confirmation:dispensed", ((P7 *)pptr(h))->dispensed);
-		logval("Result_Confirmation:tx", ((P7 *)pptr(h))->tx);
-		logval("Result_Confirmation:account_id", ((P7 *)pptr(h))->account_id);
+		logval("reserve_ATM_cash:success", ((P7 *)pptr(h))->success);
+		logval("reserve_ATM_cash:tx", ((P7 *)pptr(h))->tx);
+		logval("reserve_ATM_cash:account_id", ((P7 *)pptr(h))->account_id);
+		logval("reserve_ATM_cash:atm_id", ((P7 *)pptr(h))->atm_id);
+		logval("reserve_ATM_cash:amount", ((P7 *)pptr(h))->amount);
 #endif
 #ifdef HAS_CODE
 		locinit7(h);
 #endif
 		break;
-	case 6:	/* ATM_Dispensing */
+	case 6:	/* reserve_account_funds */
 		((P6 *)pptr(h))->_t = 6;
-		((P6 *)pptr(h))->_p = 8;
+		((P6 *)pptr(h))->_p = 20;
 #ifdef HAS_PRIORITY
 		((P6 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached6[8]=1;
+		reached6[20]=1;
 		/* params: */
 		/* locals: */
 		((P6 *)pptr(h))->tx = 0;
 		((P6 *)pptr(h))->account_id = 0;
 		((P6 *)pptr(h))->atm_id = 0;
 		((P6 *)pptr(h))->amount = 0;
-		((P6 *)pptr(h))->dispensed = 0;
+		((P6 *)pptr(h))->success = 0;
 #ifdef VAR_RANGES
-		logval("ATM_Dispensing:dispensed", ((P6 *)pptr(h))->dispensed);
-		logval("ATM_Dispensing:tx", ((P6 *)pptr(h))->tx);
-		logval("ATM_Dispensing:account_id", ((P6 *)pptr(h))->account_id);
-		logval("ATM_Dispensing:atm_id", ((P6 *)pptr(h))->atm_id);
-		logval("ATM_Dispensing:amount", ((P6 *)pptr(h))->amount);
+		logval("reserve_account_funds:success", ((P6 *)pptr(h))->success);
+		logval("reserve_account_funds:tx", ((P6 *)pptr(h))->tx);
+		logval("reserve_account_funds:account_id", ((P6 *)pptr(h))->account_id);
+		logval("reserve_account_funds:atm_id", ((P6 *)pptr(h))->atm_id);
+		logval("reserve_account_funds:amount", ((P6 *)pptr(h))->amount);
 #endif
 #ifdef HAS_CODE
 		locinit6(h);
 #endif
 		break;
-	case 5:	/* commit_transaction */
+	case 5:	/* Bank */
 		((P5 *)pptr(h))->_t = 5;
-		((P5 *)pptr(h))->_p = 18;
+		((P5 *)pptr(h))->_p = 28;
 #ifdef HAS_PRIORITY
 		((P5 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached5[18]=1;
+		reached5[28]=1;
 		/* params: */
 		/* locals: */
 		((P5 *)pptr(h))->tx = 0;
 		((P5 *)pptr(h))->account_id = 0;
 		((P5 *)pptr(h))->atm_id = 0;
 		((P5 *)pptr(h))->amount = 0;
+		((P5 *)pptr(h))->granted = 0;
 #ifdef VAR_RANGES
-		logval("commit_transaction:tx", ((P5 *)pptr(h))->tx);
-		logval("commit_transaction:account_id", ((P5 *)pptr(h))->account_id);
-		logval("commit_transaction:atm_id", ((P5 *)pptr(h))->atm_id);
-		logval("commit_transaction:amount", ((P5 *)pptr(h))->amount);
+		logval("Bank:granted", ((P5 *)pptr(h))->granted);
+		logval("Bank:tx", ((P5 *)pptr(h))->tx);
+		logval("Bank:account_id", ((P5 *)pptr(h))->account_id);
+		logval("Bank:atm_id", ((P5 *)pptr(h))->atm_id);
+		logval("Bank:amount", ((P5 *)pptr(h))->amount);
 #endif
 #ifdef HAS_CODE
 		locinit5(h);
 #endif
 		break;
-	case 4:	/* reserve_ATM_cash */
+	case 4:	/* Watchdog */
 		((P4 *)pptr(h))->_t = 4;
-		((P4 *)pptr(h))->_p = 24;
+		((P4 *)pptr(h))->_p = 8;
 #ifdef HAS_PRIORITY
 		((P4 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached4[24]=1;
+		reached4[8]=1;
 		/* params: */
+		((P4 *)pptr(h))->tx = par0;
 		/* locals: */
-		((P4 *)pptr(h))->tx = 0;
 		((P4 *)pptr(h))->account_id = 0;
 		((P4 *)pptr(h))->atm_id = 0;
 		((P4 *)pptr(h))->amount = 0;
-		((P4 *)pptr(h))->success = 0;
 #ifdef VAR_RANGES
-		logval("reserve_ATM_cash:success", ((P4 *)pptr(h))->success);
-		logval("reserve_ATM_cash:tx", ((P4 *)pptr(h))->tx);
-		logval("reserve_ATM_cash:account_id", ((P4 *)pptr(h))->account_id);
-		logval("reserve_ATM_cash:atm_id", ((P4 *)pptr(h))->atm_id);
-		logval("reserve_ATM_cash:amount", ((P4 *)pptr(h))->amount);
+		logval("Watchdog:tx", ((P4 *)pptr(h))->tx);
+		logval("Watchdog:account_id", ((P4 *)pptr(h))->account_id);
+		logval("Watchdog:atm_id", ((P4 *)pptr(h))->atm_id);
+		logval("Watchdog:amount", ((P4 *)pptr(h))->amount);
 #endif
 #ifdef HAS_CODE
 		locinit4(h);
 #endif
 		break;
-	case 3:	/* reserve_account_funds */
+	case 3:	/* Confirm_client */
 		((P3 *)pptr(h))->_t = 3;
-		((P3 *)pptr(h))->_p = 20;
+		((P3 *)pptr(h))->_p = 8;
 #ifdef HAS_PRIORITY
 		((P3 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached3[20]=1;
+		reached3[8]=1;
 		/* params: */
+		((P3 *)pptr(h))->tx = par0;
 		/* locals: */
-		((P3 *)pptr(h))->tx = 0;
-		((P3 *)pptr(h))->account_id = 0;
-		((P3 *)pptr(h))->atm_id = 0;
-		((P3 *)pptr(h))->amount = 0;
-		((P3 *)pptr(h))->success = 0;
 #ifdef VAR_RANGES
-		logval("reserve_account_funds:success", ((P3 *)pptr(h))->success);
-		logval("reserve_account_funds:tx", ((P3 *)pptr(h))->tx);
-		logval("reserve_account_funds:account_id", ((P3 *)pptr(h))->account_id);
-		logval("reserve_account_funds:atm_id", ((P3 *)pptr(h))->atm_id);
-		logval("reserve_account_funds:amount", ((P3 *)pptr(h))->amount);
+		logval("Confirm_client:tx", ((P3 *)pptr(h))->tx);
 #endif
 #ifdef HAS_CODE
 		locinit3(h);
@@ -1402,6 +1492,8 @@ col_p(int i, char *z)
 	case 10: j = sizeof(P10); break;
 	case 11: j = sizeof(P11); break;
 	case 12: j = sizeof(P12); break;
+	case 13: j = sizeof(P13); break;
+	case 14: j = sizeof(P14); break;
 	default: Uerror("bad proctype - collapse");
 	}
 	if (z) x = z; else x = scratch;
@@ -1492,6 +1584,8 @@ run(void)
 	Maxbody = max(Maxbody, ((int) sizeof(P10)));
 	Maxbody = max(Maxbody, ((int) sizeof(P11)));
 	Maxbody = max(Maxbody, ((int) sizeof(P12)));
+	Maxbody = max(Maxbody, ((int) sizeof(P13)));
+	Maxbody = max(Maxbody, ((int) sizeof(P14)));
 	reached[0] = reached0;
 	reached[1] = reached1;
 	reached[2] = reached2;
@@ -1505,6 +1599,8 @@ run(void)
 	reached[10] = reached10;
 	reached[11] = reached11;
 	reached[12] = reached12;
+	reached[13] = reached13;
+	reached[14] = reached14;
 	accpstate[0] = (uchar *) emalloc(_nstates0);
 	accpstate[1] = (uchar *) emalloc(_nstates1);
 	accpstate[2] = (uchar *) emalloc(_nstates2);
@@ -1518,6 +1614,8 @@ run(void)
 	accpstate[10] = (uchar *) emalloc(_nstates10);
 	accpstate[11] = (uchar *) emalloc(_nstates11);
 	accpstate[12] = (uchar *) emalloc(_nstates12);
+	accpstate[13] = (uchar *) emalloc(_nstates13);
+	accpstate[14] = (uchar *) emalloc(_nstates14);
 	progstate[0] = (uchar *) emalloc(_nstates0);
 	progstate[1] = (uchar *) emalloc(_nstates1);
 	progstate[2] = (uchar *) emalloc(_nstates2);
@@ -1531,6 +1629,8 @@ run(void)
 	progstate[10] = (uchar *) emalloc(_nstates10);
 	progstate[11] = (uchar *) emalloc(_nstates11);
 	progstate[12] = (uchar *) emalloc(_nstates12);
+	progstate[13] = (uchar *) emalloc(_nstates13);
+	progstate[14] = (uchar *) emalloc(_nstates14);
 	loopstate0 = loopstate[0] = (uchar *) emalloc(_nstates0);
 	loopstate1 = loopstate[1] = (uchar *) emalloc(_nstates1);
 	loopstate2 = loopstate[2] = (uchar *) emalloc(_nstates2);
@@ -1544,6 +1644,8 @@ run(void)
 	loopstate10 = loopstate[10] = (uchar *) emalloc(_nstates10);
 	loopstate11 = loopstate[11] = (uchar *) emalloc(_nstates11);
 	loopstate12 = loopstate[12] = (uchar *) emalloc(_nstates12);
+	loopstate13 = loopstate[13] = (uchar *) emalloc(_nstates13);
+	loopstate14 = loopstate[14] = (uchar *) emalloc(_nstates14);
 	stopstate[0] = (uchar *) emalloc(_nstates0);
 	stopstate[1] = (uchar *) emalloc(_nstates1);
 	stopstate[2] = (uchar *) emalloc(_nstates2);
@@ -1557,6 +1659,8 @@ run(void)
 	stopstate[10] = (uchar *) emalloc(_nstates10);
 	stopstate[11] = (uchar *) emalloc(_nstates11);
 	stopstate[12] = (uchar *) emalloc(_nstates12);
+	stopstate[13] = (uchar *) emalloc(_nstates13);
+	stopstate[14] = (uchar *) emalloc(_nstates14);
 	visstate[0] = (uchar *) emalloc(_nstates0);
 	visstate[1] = (uchar *) emalloc(_nstates1);
 	visstate[2] = (uchar *) emalloc(_nstates2);
@@ -1570,6 +1674,8 @@ run(void)
 	visstate[10] = (uchar *) emalloc(_nstates10);
 	visstate[11] = (uchar *) emalloc(_nstates11);
 	visstate[12] = (uchar *) emalloc(_nstates12);
+	visstate[13] = (uchar *) emalloc(_nstates13);
+	visstate[14] = (uchar *) emalloc(_nstates14);
 	mapstate[0] = (short *) emalloc(_nstates0 * sizeof(short));
 	mapstate[1] = (short *) emalloc(_nstates1 * sizeof(short));
 	mapstate[2] = (short *) emalloc(_nstates2 * sizeof(short));
@@ -1583,6 +1689,8 @@ run(void)
 	mapstate[10] = (short *) emalloc(_nstates10 * sizeof(short));
 	mapstate[11] = (short *) emalloc(_nstates11 * sizeof(short));
 	mapstate[12] = (short *) emalloc(_nstates12 * sizeof(short));
+	mapstate[13] = (short *) emalloc(_nstates13 * sizeof(short));
+	mapstate[14] = (short *) emalloc(_nstates14 * sizeof(short));
 	stopstate[0][_endstate0] = 1;
 	stopstate[1][_endstate1] = 1;
 	stopstate[2][_endstate2] = 1;
@@ -1596,6 +1704,8 @@ run(void)
 	stopstate[10][_endstate10] = 1;
 	stopstate[11][_endstate11] = 1;
 	stopstate[12][_endstate12] = 1;
+	stopstate[13][_endstate13] = 1;
+	stopstate[14][_endstate14] = 1;
 #ifdef HAS_CODE
 	NrStates[0] = _nstates0;
 	NrStates[1] = _nstates1;
@@ -1610,6 +1720,8 @@ run(void)
 	NrStates[10] = _nstates10;
 	NrStates[11] = _nstates11;
 	NrStates[12] = _nstates12;
+	NrStates[13] = _nstates13;
+	NrStates[14] = _nstates14;
 #endif
 
 	Maxbody = max(Maxbody, ((int) sizeof(Q1)));
@@ -1619,13 +1731,16 @@ run(void)
 	Maxbody = max(Maxbody, ((int) sizeof(Q5)));
 	Maxbody = max(Maxbody, ((int) sizeof(Q6)));
 	Maxbody = max(Maxbody, ((int) sizeof(Q7)));
+	Maxbody = max(Maxbody, ((int) sizeof(Q8)));
 	Maxbody = max(Maxbody, sizeof(State)-VECTORSZ);
 	if ((Maxbody % WS) != 0)
 		Maxbody += WS - (Maxbody % WS);
 
-	accpstate[11][9] = 1;
-	accpstate[10][9] = 1;
-	accpstate[9][3] = 1;
+	accpstate[13][9] = 1;
+	accpstate[12][9] = 1;
+	accpstate[11][3] = 1;
+	stopstate[5][28] = 1;
+	stopstate[4][8] = 1;
 	stopstate[2][43] = 1;
 	stopstate[1][4] = 1;
 	retrans(0, _nstates0, _start0, src_ln0, reached0, loopstate0);
@@ -1640,6 +1755,8 @@ run(void)
 	retrans(9, _nstates9, _start9, src_ln9, reached9, loopstate9);
 	retrans(10, _nstates10, _start10, src_ln10, reached10, loopstate10);
 	retrans(11, _nstates11, _start11, src_ln11, reached11, loopstate11);
+	retrans(12, _nstates12, _start12, src_ln12, reached12, loopstate12);
+	retrans(13, _nstates13, _start13, src_ln13, reached13, loopstate13);
 	if (state_tables)
 	{ if (dodot) exit(0);
 	  printf("\nTransition Type: ");
@@ -12991,6 +13108,8 @@ do_reach(void)
 	r_ck(reached9, _nstates9, 9, src_ln9, src_file9);
 	r_ck(reached10, _nstates10, 10, src_ln10, src_file10);
 	r_ck(reached11, _nstates11, 11, src_ln11, src_file11);
+	r_ck(reached12, _nstates12, 12, src_ln12, src_file12);
+	r_ck(reached13, _nstates13, 13, src_ln13, src_file13);
 }
 
 void
@@ -13001,10 +13120,15 @@ iniglobals(int calling_pid)
 		now.atm_request[1] = addqueue(calling_pid, 2, 1);
 		now.bank_request = addqueue(calling_pid, 3, 1);
 		now.pending_request = addqueue(calling_pid, 4, 0);
-		now.reserve_cash = addqueue(calling_pid, 5, 1);
-		now.transaction_reserve = addqueue(calling_pid, 6, 1);
-		now.dispense_request = addqueue(calling_pid, 7, 1);
-		now.dispense_result = addqueue(calling_pid, 8, 1);
+		now.dispense_request = addqueue(calling_pid, 5, 1);
+		now.commit_request = addqueue(calling_pid, 6, 0);
+		now.commit_reply[0] = addqueue(calling_pid, 7, 0);
+		now.commit_reply[1] = addqueue(calling_pid, 8, 0);
+		now.commit_reply[2] = addqueue(calling_pid, 9, 0);
+		now.commit_reply[3] = addqueue(calling_pid, 10, 0);
+		now.commit_reply[4] = addqueue(calling_pid, 11, 0);
+		now.reserve_cash = addqueue(calling_pid, 12, 1);
+		now.dispense_result = addqueue(calling_pid, 13, 1);
 	{	int l_in; /* 2 */
 		for (l_in = 0; l_in < 2; l_in++)
 		{
@@ -13063,16 +13187,6 @@ iniglobals(int calling_pid)
 		now.transactions[4].amount = 0;
 		now.transactions[4].status = 0;
 		now.transactions[4].reason = 0;
-		now.transactions[5].account_id = 0;
-		now.transactions[5].atm_id = 0;
-		now.transactions[5].amount = 0;
-		now.transactions[5].status = 0;
-		now.transactions[5].reason = 0;
-		now.transactions[6].account_id = 0;
-		now.transactions[6].atm_id = 0;
-		now.transactions[6].amount = 0;
-		now.transactions[6].status = 0;
-		now.transactions[6].reason = 0;
 #ifdef VAR_RANGES
 		logval("checked_count", now.checked_count);
 	{	int l_in; /* 2 */
@@ -13133,16 +13247,6 @@ iniglobals(int calling_pid)
 		logval("transactions[4].amount", now.transactions[4].amount);
 		logval("transactions[4].status", now.transactions[4].status);
 		logval("transactions[4].reason", now.transactions[4].reason);
-		logval("transactions[5].account_id", now.transactions[5].account_id);
-		logval("transactions[5].atm_id", now.transactions[5].atm_id);
-		logval("transactions[5].amount", now.transactions[5].amount);
-		logval("transactions[5].status", now.transactions[5].status);
-		logval("transactions[5].reason", now.transactions[5].reason);
-		logval("transactions[6].account_id", now.transactions[6].account_id);
-		logval("transactions[6].atm_id", now.transactions[6].atm_id);
-		logval("transactions[6].amount", now.transactions[6].amount);
-		logval("transactions[6].status", now.transactions[6].status);
-		logval("transactions[6].reason", now.transactions[6].reason);
 #endif
 }
 
@@ -13159,11 +13263,16 @@ addqueue(int calling_pid, int n, int is_rv)
 	printf("%4d: add queue %d\n", depth, i);
 #endif
 	switch (n) {
-	case 8: j = sizeof(Q8); q_flds[8] = 2; q_max[8] = 1; break;
-	case 7: j = sizeof(Q7); q_flds[7] = 4; q_max[7] = 1; break;
-	case 6: j = sizeof(Q6); q_flds[6] = 4; q_max[6] = 1; break;
+	case 13: j = sizeof(Q13); q_flds[13] = 2; q_max[13] = 1; break;
+	case 12: j = sizeof(Q12); q_flds[12] = 4; q_max[12] = 1; break;
+	case 11: j = sizeof(Q11); q_flds[11] = 1; q_max[11] = 1; break;
+	case 10: j = sizeof(Q10); q_flds[10] = 1; q_max[10] = 1; break;
+	case 9: j = sizeof(Q9); q_flds[9] = 1; q_max[9] = 1; break;
+	case 8: j = sizeof(Q8); q_flds[8] = 1; q_max[8] = 1; break;
+	case 7: j = sizeof(Q7); q_flds[7] = 1; q_max[7] = 1; break;
+	case 6: j = sizeof(Q6); q_flds[6] = 1; q_max[6] = 5; break;
 	case 5: j = sizeof(Q5); q_flds[5] = 4; q_max[5] = 1; break;
-	case 4: j = sizeof(Q4); q_flds[4] = 4; q_max[4] = 7; break;
+	case 4: j = sizeof(Q4); q_flds[4] = 4; q_max[4] = 5; break;
 	case 3: j = sizeof(Q3); q_flds[3] = 4; q_max[3] = 1; break;
 	case 2: j = sizeof(Q2); q_flds[2] = 4; q_max[2] = 1; break;
 	case 1: j = sizeof(Q1); q_flds[1] = 4; q_max[1] = 1; break;
@@ -13242,6 +13351,8 @@ what_p_size(int t)
 	case 10: j = sizeof(P10); break;
 	case 11: j = sizeof(P11); break;
 	case 12: j = sizeof(P12); break;
+	case 13: j = sizeof(P13); break;
+	case 14: j = sizeof(P14); break;
 	default: Uerror("bad proctype");
 	}
 	return j;
@@ -13260,6 +13371,11 @@ what_q_size(int t)
 	case 6: j = sizeof(Q6); break;
 	case 7: j = sizeof(Q7); break;
 	case 8: j = sizeof(Q8); break;
+	case 9: j = sizeof(Q9); break;
+	case 10: j = sizeof(Q10); break;
+	case 11: j = sizeof(Q11); break;
+	case 12: j = sizeof(Q12); break;
+	case 13: j = sizeof(Q13); break;
 	default: Uerror("bad qtype");
 	}
 	return j;
@@ -13294,14 +13410,14 @@ qsend(int into, int sorted, int fld0, int fld1, int fld2, int fld3, int args_giv
 	z = qptr(into);
 	j = ((Q0 *)qptr(into))->Qlen;
 	switch (((Q0 *)qptr(into))->_t) {
-	case 8: /* =rv= */
+	case 13: /* =rv= */
 		(trpt+2)->o_m = 0;
 #ifdef HAS_SORTED
 		(trpt+1)->ipt = j;
 #endif
-		((Q8 *)z)->Qlen = ((Q8 *)z)->Qlen + 1;
-		((Q8 *)z)->contents[j].fld0 = fld0;
-		((Q8 *)z)->contents[j].fld1 = fld1;
+		((Q13 *)z)->Qlen = ((Q13 *)z)->Qlen + 1;
+		((Q13 *)z)->contents[j].fld0 = fld0;
+		((Q13 *)z)->contents[j].fld1 = fld1;
 		if (args_given != 2)
 		{	if (args_given > 2)
 				uerror("too many parameters in send stmnt");
@@ -13309,16 +13425,16 @@ qsend(int into, int sorted, int fld0, int fld1, int fld2, int fld3, int args_giv
 				uerror("too few parameters in send stmnt");
 		}
 		break;
-	case 7: /* =rv= */
+	case 12: /* =rv= */
 		(trpt+2)->o_m = 0;
 #ifdef HAS_SORTED
 		(trpt+1)->ipt = j;
 #endif
-		((Q7 *)z)->Qlen = ((Q7 *)z)->Qlen + 1;
-		((Q7 *)z)->contents[j].fld0 = fld0;
-		((Q7 *)z)->contents[j].fld1 = fld1;
-		((Q7 *)z)->contents[j].fld2 = fld2;
-		((Q7 *)z)->contents[j].fld3 = fld3;
+		((Q12 *)z)->Qlen = ((Q12 *)z)->Qlen + 1;
+		((Q12 *)z)->contents[j].fld0 = fld0;
+		((Q12 *)z)->contents[j].fld1 = fld1;
+		((Q12 *)z)->contents[j].fld2 = fld2;
+		((Q12 *)z)->contents[j].fld3 = fld3;
 		if (args_given != 4)
 		{	if (args_given > 4)
 				uerror("too many parameters in send stmnt");
@@ -13326,18 +13442,79 @@ qsend(int into, int sorted, int fld0, int fld1, int fld2, int fld3, int args_giv
 				uerror("too few parameters in send stmnt");
 		}
 		break;
-	case 6: /* =rv= */
-		(trpt+2)->o_m = 0;
+	case 11:
+#ifdef HAS_SORTED
+		(trpt+1)->ipt = j;
+#endif
+		((Q11 *)z)->Qlen = ((Q11 *)z)->Qlen + 1;
+		((Q11 *)z)->contents[j].fld0 = fld0;	/* mtype _unnamed_ */
+		if (args_given != 1)
+		{	if (args_given > 1)
+				uerror("too many parameters in send stmnt");
+			else
+				uerror("too few parameters in send stmnt");
+		}
+		break;
+	case 10:
+#ifdef HAS_SORTED
+		(trpt+1)->ipt = j;
+#endif
+		((Q10 *)z)->Qlen = ((Q10 *)z)->Qlen + 1;
+		((Q10 *)z)->contents[j].fld0 = fld0;	/* mtype _unnamed_ */
+		if (args_given != 1)
+		{	if (args_given > 1)
+				uerror("too many parameters in send stmnt");
+			else
+				uerror("too few parameters in send stmnt");
+		}
+		break;
+	case 9:
+#ifdef HAS_SORTED
+		(trpt+1)->ipt = j;
+#endif
+		((Q9 *)z)->Qlen = ((Q9 *)z)->Qlen + 1;
+		((Q9 *)z)->contents[j].fld0 = fld0;	/* mtype _unnamed_ */
+		if (args_given != 1)
+		{	if (args_given > 1)
+				uerror("too many parameters in send stmnt");
+			else
+				uerror("too few parameters in send stmnt");
+		}
+		break;
+	case 8:
+#ifdef HAS_SORTED
+		(trpt+1)->ipt = j;
+#endif
+		((Q8 *)z)->Qlen = ((Q8 *)z)->Qlen + 1;
+		((Q8 *)z)->contents[j].fld0 = fld0;	/* mtype _unnamed_ */
+		if (args_given != 1)
+		{	if (args_given > 1)
+				uerror("too many parameters in send stmnt");
+			else
+				uerror("too few parameters in send stmnt");
+		}
+		break;
+	case 7:
+#ifdef HAS_SORTED
+		(trpt+1)->ipt = j;
+#endif
+		((Q7 *)z)->Qlen = ((Q7 *)z)->Qlen + 1;
+		((Q7 *)z)->contents[j].fld0 = fld0;	/* mtype _unnamed_ */
+		if (args_given != 1)
+		{	if (args_given > 1)
+				uerror("too many parameters in send stmnt");
+			else
+				uerror("too few parameters in send stmnt");
+		}
+		break;
+	case 6:
 #ifdef HAS_SORTED
 		(trpt+1)->ipt = j;
 #endif
 		((Q6 *)z)->Qlen = ((Q6 *)z)->Qlen + 1;
 		((Q6 *)z)->contents[j].fld0 = fld0;
-		((Q6 *)z)->contents[j].fld1 = fld1;
-		((Q6 *)z)->contents[j].fld2 = fld2;
-		((Q6 *)z)->contents[j].fld3 = fld3;
-		if (args_given != 4)
-		{	if (args_given > 4)
+		if (args_given != 1)
+		{	if (args_given > 1)
 				uerror("too many parameters in send stmnt");
 			else
 				uerror("too few parameters in send stmnt");
@@ -13445,9 +13622,14 @@ q_zero(int from)
 		return 0;
 	}
 	switch(((Q0 *)qptr(from))->_t) {
-	case 8: return 1;
-	case 7: return 1;
-	case 6: return 1;
+	case 13: return 1;
+	case 12: return 1;
+	case 11: return 0;
+	case 10: return 0;
+	case 9: return 0;
+	case 8: return 0;
+	case 7: return 0;
+	case 6: return 0;
 	case 5: return 1;
 	case 4: return 0;
 	case 3: return 1;
@@ -13554,11 +13736,16 @@ q_full(int from)
 {	if (!from--)
 	uerror("ref to uninitialized chan name (qfull)");
 	switch(((Q0 *)qptr(from))->_t) {
+	case 13: return (q_sz(from) == 1);
+	case 12: return (q_sz(from) == 1);
+	case 11: return (q_sz(from) == 1);
+	case 10: return (q_sz(from) == 1);
+	case 9: return (q_sz(from) == 1);
 	case 8: return (q_sz(from) == 1);
 	case 7: return (q_sz(from) == 1);
-	case 6: return (q_sz(from) == 1);
+	case 6: return (q_sz(from) == 5);
 	case 5: return (q_sz(from) == 1);
-	case 4: return (q_sz(from) == 7);
+	case 4: return (q_sz(from) == 5);
 	case 3: return (q_sz(from) == 1);
 	case 2: return (q_sz(from) == 1);
 	case 1: return (q_sz(from) == 1);
@@ -13604,56 +13791,127 @@ qrecv(int from, int slot, int fld, int done)
 		require('r', from);
 #endif
 	switch (((Q0 *)qptr(from))->_t) {
-	case 8: /* =rv= */
+	case 13: /* =rv= */
 		switch (fld) {
-		case 0: r = ((Q8 *)z)->contents[slot].fld0; break;
-		case 1: r = ((Q8 *)z)->contents[slot].fld1; break;
+		case 0: r = ((Q13 *)z)->contents[slot].fld0; break;
+		case 1: r = ((Q13 *)z)->contents[slot].fld1; break;
 		default: Uerror("too many fields in recv");
 		}
 		if (done)
-		{	j = ((Q8 *)z)->Qlen - 1;
-			((Q8 *)z)->Qlen = 0;
-			((Q8 *)z)->contents[j].fld0 = 0;
-			((Q8 *)z)->contents[j].fld1 = 0;
+		{	j = ((Q13 *)z)->Qlen - 1;
+			((Q13 *)z)->Qlen = 0;
+			((Q13 *)z)->contents[j].fld0 = 0;
+			((Q13 *)z)->contents[j].fld1 = 0;
 			if (fld+1 != 2)
 				uerror("missing pars in receive");
 		}
 		break;
-	case 7: /* =rv= */
+	case 12: /* =rv= */
 		switch (fld) {
-		case 0: r = ((Q7 *)z)->contents[slot].fld0; break;
-		case 1: r = ((Q7 *)z)->contents[slot].fld1; break;
-		case 2: r = ((Q7 *)z)->contents[slot].fld2; break;
-		case 3: r = ((Q7 *)z)->contents[slot].fld3; break;
+		case 0: r = ((Q12 *)z)->contents[slot].fld0; break;
+		case 1: r = ((Q12 *)z)->contents[slot].fld1; break;
+		case 2: r = ((Q12 *)z)->contents[slot].fld2; break;
+		case 3: r = ((Q12 *)z)->contents[slot].fld3; break;
 		default: Uerror("too many fields in recv");
 		}
 		if (done)
-		{	j = ((Q7 *)z)->Qlen - 1;
-			((Q7 *)z)->Qlen = 0;
-			((Q7 *)z)->contents[j].fld0 = 0;
-			((Q7 *)z)->contents[j].fld1 = 0;
-			((Q7 *)z)->contents[j].fld2 = 0;
-			((Q7 *)z)->contents[j].fld3 = 0;
+		{	j = ((Q12 *)z)->Qlen - 1;
+			((Q12 *)z)->Qlen = 0;
+			((Q12 *)z)->contents[j].fld0 = 0;
+			((Q12 *)z)->contents[j].fld1 = 0;
+			((Q12 *)z)->contents[j].fld2 = 0;
+			((Q12 *)z)->contents[j].fld3 = 0;
 			if (fld+1 != 4)
 				uerror("missing pars in receive");
 		}
 		break;
-	case 6: /* =rv= */
-		switch (fld) {
-		case 0: r = ((Q6 *)z)->contents[slot].fld0; break;
-		case 1: r = ((Q6 *)z)->contents[slot].fld1; break;
-		case 2: r = ((Q6 *)z)->contents[slot].fld2; break;
-		case 3: r = ((Q6 *)z)->contents[slot].fld3; break;
-		default: Uerror("too many fields in recv");
-		}
+	case 11:
+		if (fld == 0) r = ((Q11 *)z)->contents[slot].fld0;
 		if (done)
-		{	j = ((Q6 *)z)->Qlen - 1;
-			((Q6 *)z)->Qlen = 0;
+		{	j = ((Q11 *)z)->Qlen;
+			((Q11 *)z)->Qlen = --j;
+			for (k=slot; k<j; k++)
+			{
+				((Q11 *)z)->contents[k].fld0 = 
+					((Q11 *)z)->contents[k+1].fld0;
+			}
+			((Q11 *)z)->contents[j].fld0 = 0;
+			if (fld+1 != 1)
+				uerror("missing pars in receive");
+		}
+		break;
+	case 10:
+		if (fld == 0) r = ((Q10 *)z)->contents[slot].fld0;
+		if (done)
+		{	j = ((Q10 *)z)->Qlen;
+			((Q10 *)z)->Qlen = --j;
+			for (k=slot; k<j; k++)
+			{
+				((Q10 *)z)->contents[k].fld0 = 
+					((Q10 *)z)->contents[k+1].fld0;
+			}
+			((Q10 *)z)->contents[j].fld0 = 0;
+			if (fld+1 != 1)
+				uerror("missing pars in receive");
+		}
+		break;
+	case 9:
+		if (fld == 0) r = ((Q9 *)z)->contents[slot].fld0;
+		if (done)
+		{	j = ((Q9 *)z)->Qlen;
+			((Q9 *)z)->Qlen = --j;
+			for (k=slot; k<j; k++)
+			{
+				((Q9 *)z)->contents[k].fld0 = 
+					((Q9 *)z)->contents[k+1].fld0;
+			}
+			((Q9 *)z)->contents[j].fld0 = 0;
+			if (fld+1 != 1)
+				uerror("missing pars in receive");
+		}
+		break;
+	case 8:
+		if (fld == 0) r = ((Q8 *)z)->contents[slot].fld0;
+		if (done)
+		{	j = ((Q8 *)z)->Qlen;
+			((Q8 *)z)->Qlen = --j;
+			for (k=slot; k<j; k++)
+			{
+				((Q8 *)z)->contents[k].fld0 = 
+					((Q8 *)z)->contents[k+1].fld0;
+			}
+			((Q8 *)z)->contents[j].fld0 = 0;
+			if (fld+1 != 1)
+				uerror("missing pars in receive");
+		}
+		break;
+	case 7:
+		if (fld == 0) r = ((Q7 *)z)->contents[slot].fld0;
+		if (done)
+		{	j = ((Q7 *)z)->Qlen;
+			((Q7 *)z)->Qlen = --j;
+			for (k=slot; k<j; k++)
+			{
+				((Q7 *)z)->contents[k].fld0 = 
+					((Q7 *)z)->contents[k+1].fld0;
+			}
+			((Q7 *)z)->contents[j].fld0 = 0;
+			if (fld+1 != 1)
+				uerror("missing pars in receive");
+		}
+		break;
+	case 6:
+		if (fld == 0) r = ((Q6 *)z)->contents[slot].fld0;
+		if (done)
+		{	j = ((Q6 *)z)->Qlen;
+			((Q6 *)z)->Qlen = --j;
+			for (k=slot; k<j; k++)
+			{
+				((Q6 *)z)->contents[k].fld0 = 
+					((Q6 *)z)->contents[k+1].fld0;
+			}
 			((Q6 *)z)->contents[j].fld0 = 0;
-			((Q6 *)z)->contents[j].fld1 = 0;
-			((Q6 *)z)->contents[j].fld2 = 0;
-			((Q6 *)z)->contents[j].fld3 = 0;
-			if (fld+1 != 4)
+			if (fld+1 != 1)
 				uerror("missing pars in receive");
 		}
 		break;
@@ -13778,6 +14036,11 @@ col_q(int i, char *z)
 	char *x, *y;
 	Q0 *ptr = (Q0 *) qptr(i);
 	switch (ptr->_t) {
+	case 13: j = sizeof(Q13); break;
+	case 12: j = sizeof(Q12); break;
+	case 11: j = sizeof(Q11); break;
+	case 10: j = sizeof(Q10); break;
+	case 9: j = sizeof(Q9); break;
 	case 8: j = sizeof(Q8); break;
 	case 7: j = sizeof(Q7); break;
 	case 6: j = sizeof(Q6); break;
@@ -13837,30 +14100,45 @@ unsend(int into)
 	j = ((Q0 *)z)->Qlen;
 	((Q0 *)z)->Qlen = --j;
 	switch (((Q0 *)qptr(into))->_t) {
-	case 8:
-		((Q8 *)z)->contents[j].fld0 = 0;
-		((Q8 *)z)->contents[j].fld1 = 0;
+	case 13:
+		((Q13 *)z)->contents[j].fld0 = 0;
+		((Q13 *)z)->contents[j].fld1 = 0;
 		_m = (trpt+1)->o_m;
 		if (_m) (trpt-1)->o_pm |= 1;
 		UnBlock;
+		break;
+	case 12:
+		((Q12 *)z)->contents[j].fld0 = 0;
+		((Q12 *)z)->contents[j].fld1 = 0;
+		((Q12 *)z)->contents[j].fld2 = 0;
+		((Q12 *)z)->contents[j].fld3 = 0;
+		_m = (trpt+1)->o_m;
+		if (_m) (trpt-1)->o_pm |= 1;
+		UnBlock;
+		break;
+	case 11:
+		((Q11 *)z)->contents[j].fld0 = 0;
+		_m = trpt->o_m;
+		break;
+	case 10:
+		((Q10 *)z)->contents[j].fld0 = 0;
+		_m = trpt->o_m;
+		break;
+	case 9:
+		((Q9 *)z)->contents[j].fld0 = 0;
+		_m = trpt->o_m;
+		break;
+	case 8:
+		((Q8 *)z)->contents[j].fld0 = 0;
+		_m = trpt->o_m;
 		break;
 	case 7:
 		((Q7 *)z)->contents[j].fld0 = 0;
-		((Q7 *)z)->contents[j].fld1 = 0;
-		((Q7 *)z)->contents[j].fld2 = 0;
-		((Q7 *)z)->contents[j].fld3 = 0;
-		_m = (trpt+1)->o_m;
-		if (_m) (trpt-1)->o_pm |= 1;
-		UnBlock;
+		_m = trpt->o_m;
 		break;
 	case 6:
 		((Q6 *)z)->contents[j].fld0 = 0;
-		((Q6 *)z)->contents[j].fld1 = 0;
-		((Q6 *)z)->contents[j].fld2 = 0;
-		((Q6 *)z)->contents[j].fld3 = 0;
-		_m = (trpt+1)->o_m;
-		if (_m) (trpt-1)->o_pm |= 1;
-		UnBlock;
+		_m = trpt->o_m;
 		break;
 	case 5:
 		((Q5 *)z)->contents[j].fld0 = 0;
@@ -13934,46 +14212,73 @@ unrecv(int from, int slot, int fld, int fldvar, int strt)
 	j = ((Q0 *)z)->Qlen;
 	if (strt) ((Q0 *)z)->Qlen = j+1;
 	switch (((Q0 *)qptr(from))->_t) {
-	case 8:
+	case 13:
 		if (strt) boq = from+1;
+		if (strt) {
+			((Q13 *)z)->contents[slot].fld0 = 0;
+			((Q13 *)z)->contents[slot].fld1 = 0;
+		}
+		switch (fld) {
+		case 0:	((Q13 *)z)->contents[slot].fld0 = fldvar; break;
+		case 1:	((Q13 *)z)->contents[slot].fld1 = fldvar; break;
+		}
+		break;
+	case 12:
+		if (strt) boq = from+1;
+		if (strt) {
+			((Q12 *)z)->contents[slot].fld0 = 0;
+			((Q12 *)z)->contents[slot].fld1 = 0;
+			((Q12 *)z)->contents[slot].fld2 = 0;
+			((Q12 *)z)->contents[slot].fld3 = 0;
+		}
+		switch (fld) {
+		case 0:	((Q12 *)z)->contents[slot].fld0 = fldvar; break;
+		case 1:	((Q12 *)z)->contents[slot].fld1 = fldvar; break;
+		case 2:	((Q12 *)z)->contents[slot].fld2 = fldvar; break;
+		case 3:	((Q12 *)z)->contents[slot].fld3 = fldvar; break;
+		}
+		break;
+	case 11:
+		if (strt) {
+			((Q11 *)z)->contents[slot].fld0 = 0;
+		}
+		if (fld == 0) ((Q11 *)z)->contents[slot].fld0 = fldvar;
+		break;
+	case 10:
+		if (strt) {
+			((Q10 *)z)->contents[slot].fld0 = 0;
+		}
+		if (fld == 0) ((Q10 *)z)->contents[slot].fld0 = fldvar;
+		break;
+	case 9:
+		if (strt) {
+			((Q9 *)z)->contents[slot].fld0 = 0;
+		}
+		if (fld == 0) ((Q9 *)z)->contents[slot].fld0 = fldvar;
+		break;
+	case 8:
 		if (strt) {
 			((Q8 *)z)->contents[slot].fld0 = 0;
-			((Q8 *)z)->contents[slot].fld1 = 0;
 		}
-		switch (fld) {
-		case 0:	((Q8 *)z)->contents[slot].fld0 = fldvar; break;
-		case 1:	((Q8 *)z)->contents[slot].fld1 = fldvar; break;
-		}
+		if (fld == 0) ((Q8 *)z)->contents[slot].fld0 = fldvar;
 		break;
 	case 7:
-		if (strt) boq = from+1;
 		if (strt) {
 			((Q7 *)z)->contents[slot].fld0 = 0;
-			((Q7 *)z)->contents[slot].fld1 = 0;
-			((Q7 *)z)->contents[slot].fld2 = 0;
-			((Q7 *)z)->contents[slot].fld3 = 0;
 		}
-		switch (fld) {
-		case 0:	((Q7 *)z)->contents[slot].fld0 = fldvar; break;
-		case 1:	((Q7 *)z)->contents[slot].fld1 = fldvar; break;
-		case 2:	((Q7 *)z)->contents[slot].fld2 = fldvar; break;
-		case 3:	((Q7 *)z)->contents[slot].fld3 = fldvar; break;
-		}
+		if (fld == 0) ((Q7 *)z)->contents[slot].fld0 = fldvar;
 		break;
 	case 6:
-		if (strt) boq = from+1;
+		if (strt && slot<4)
+		{	for (j--; j>=slot; j--)
+			{	((Q6 *)z)->contents[j+1].fld0 =
+				((Q6 *)z)->contents[j].fld0;
+			}
+		}
 		if (strt) {
 			((Q6 *)z)->contents[slot].fld0 = 0;
-			((Q6 *)z)->contents[slot].fld1 = 0;
-			((Q6 *)z)->contents[slot].fld2 = 0;
-			((Q6 *)z)->contents[slot].fld3 = 0;
 		}
-		switch (fld) {
-		case 0:	((Q6 *)z)->contents[slot].fld0 = fldvar; break;
-		case 1:	((Q6 *)z)->contents[slot].fld1 = fldvar; break;
-		case 2:	((Q6 *)z)->contents[slot].fld2 = fldvar; break;
-		case 3:	((Q6 *)z)->contents[slot].fld3 = fldvar; break;
-		}
+		if (fld == 0) ((Q6 *)z)->contents[slot].fld0 = fldvar;
 		break;
 	case 5:
 		if (strt) boq = from+1;
@@ -13991,7 +14296,7 @@ unrecv(int from, int slot, int fld, int fldvar, int strt)
 		}
 		break;
 	case 4:
-		if (strt && slot<6)
+		if (strt && slot<4)
 		{	for (j--; j>=slot; j--)
 			{	((Q4 *)z)->contents[j+1].fld0 =
 				((Q4 *)z)->contents[j].fld0;
@@ -14068,7 +14373,7 @@ int
 q_cond(short II, Trans *t)
 {	int i = 0;
 	for (i = 0; i < 6; i++)
-	{	if (t->ty[i] == TIMEOUT_F) return 1;
+	{	if (t->ty[i] == TIMEOUT_F) return (!(trpt->tau&1));
 		if (t->ty[i] == ALPHA_F)
 #ifdef GLOB_ALPHA
 			return 0;
@@ -14096,22 +14401,43 @@ q_cond(short II, Trans *t)
 			 || 	(t->ty[i] == Q_EMPT_F && ( !q_len((int) ( now.pending_request) )))
 			 || 	(t->ty[i] == Q_EMPT_T && (  q_len((int) ( now.pending_request) )))
 			    ) return 0; break;
-		case 4: if (	(t->ty[i] == Q_FULL_F && ( q_full((int) ( now.reserve_cash) )))
-			 || 	(t->ty[i] == Q_FULL_T && (!q_full((int) ( now.reserve_cash) )))
-			 || 	(t->ty[i] == Q_EMPT_F && ( !q_len((int) ( now.reserve_cash) )))
-			 || 	(t->ty[i] == Q_EMPT_T && (  q_len((int) ( now.reserve_cash) )))
-			    ) return 0; break;
-		case 5: if (	(t->ty[i] == Q_FULL_F && ( q_full((int) ( now.transaction_reserve) )))
-			 || 	(t->ty[i] == Q_FULL_T && (!q_full((int) ( now.transaction_reserve) )))
-			 || 	(t->ty[i] == Q_EMPT_F && ( !q_len((int) ( now.transaction_reserve) )))
-			 || 	(t->ty[i] == Q_EMPT_T && (  q_len((int) ( now.transaction_reserve) )))
-			    ) return 0; break;
-		case 6: if (	(t->ty[i] == Q_FULL_F && ( q_full((int) ( now.dispense_request) )))
+		case 4: if (	(t->ty[i] == Q_FULL_F && ( q_full((int) ( now.dispense_request) )))
 			 || 	(t->ty[i] == Q_FULL_T && (!q_full((int) ( now.dispense_request) )))
 			 || 	(t->ty[i] == Q_EMPT_F && ( !q_len((int) ( now.dispense_request) )))
 			 || 	(t->ty[i] == Q_EMPT_T && (  q_len((int) ( now.dispense_request) )))
 			    ) return 0; break;
-		case 7: if (	(t->ty[i] == Q_FULL_F && ( q_full((int) ( now.dispense_result) )))
+		case 5: if (	(t->ty[i] == Q_FULL_F && ( q_full((int) ( now.commit_request) )))
+			 || 	(t->ty[i] == Q_FULL_T && (!q_full((int) ( now.commit_request) )))
+			 || 	(t->ty[i] == Q_EMPT_F && ( !q_len((int) ( now.commit_request) )))
+			 || 	(t->ty[i] == Q_EMPT_T && (  q_len((int) ( now.commit_request) )))
+			    ) return 0; break;
+		case 6: if (	(t->ty[i] == Q_FULL_F && ( q_full((int) ( now.commit_reply[0]) )
+			 ||     q_full((int) ( now.commit_reply[1]) )
+			 ||     q_full((int) ( now.commit_reply[2]) )
+			 ||     q_full((int) ( now.commit_reply[3]) )
+			 ||     q_full((int) ( now.commit_reply[4]) )))
+			 || 	(t->ty[i] == Q_FULL_T && (!q_full((int) ( now.commit_reply[0]) )
+			 ||    !q_full((int) ( now.commit_reply[1]) )
+			 ||    !q_full((int) ( now.commit_reply[2]) )
+			 ||    !q_full((int) ( now.commit_reply[3]) )
+			 ||    !q_full((int) ( now.commit_reply[4]) )))
+			 || 	(t->ty[i] == Q_EMPT_F && ( !q_len((int) ( now.commit_reply[0]) )
+			 ||     !q_len((int) ( now.commit_reply[1]) )
+			 ||     !q_len((int) ( now.commit_reply[2]) )
+			 ||     !q_len((int) ( now.commit_reply[3]) )
+			 ||     !q_len((int) ( now.commit_reply[4]) )))
+			 || 	(t->ty[i] == Q_EMPT_T && (  q_len((int) ( now.commit_reply[0]) )
+			 ||      q_len((int) ( now.commit_reply[1]) )
+			 ||      q_len((int) ( now.commit_reply[2]) )
+			 ||      q_len((int) ( now.commit_reply[3]) )
+			 ||      q_len((int) ( now.commit_reply[4]) )))
+			    ) return 0; break;
+		case 7: if (	(t->ty[i] == Q_FULL_F && ( q_full((int) ( now.reserve_cash) )))
+			 || 	(t->ty[i] == Q_FULL_T && (!q_full((int) ( now.reserve_cash) )))
+			 || 	(t->ty[i] == Q_EMPT_F && ( !q_len((int) ( now.reserve_cash) )))
+			 || 	(t->ty[i] == Q_EMPT_T && (  q_len((int) ( now.reserve_cash) )))
+			    ) return 0; break;
+		case 8: if (	(t->ty[i] == Q_FULL_F && ( q_full((int) ( now.dispense_result) )))
 			 || 	(t->ty[i] == Q_FULL_T && (!q_full((int) ( now.dispense_result) )))
 			 || 	(t->ty[i] == Q_EMPT_F && ( !q_len((int) ( now.dispense_result) )))
 			 || 	(t->ty[i] == Q_EMPT_T && (  q_len((int) ( now.dispense_result) )))
@@ -14298,9 +14624,9 @@ void
 active_procs(void)
 {
 	if (reversing == 0) {
-		Addproc(8, 1);
+		Addproc(10, 1);
 	} else {
-		Addproc(8, 1);
+		Addproc(10, 1);
 	}
 }
 #ifdef MA
@@ -15452,13 +15778,15 @@ c_globals(void)
 	printf("	mtype  CANCELLED:	10\n");
 	printf("	mtype  COMPLETED:	9\n");
 	printf("	mtype  REFUNDED:	8\n");
-	printf("	mtype  NONE:	22\n");
-	printf("	mtype  VALIDATED:	21\n");
-	printf("	mtype  INVALID_ACCOUNT:	20\n");
-	printf("	mtype  INVALID_AMOUNT:	19\n");
-	printf("	mtype  LIMIT_EXCEEDED:	18\n");
-	printf("	mtype  INSUFFICIENT_FUNDS:	17\n");
-	printf("	mtype  INSUFFICIENT_CASH:	16\n");
+	printf("	mtype  NONE:	24\n");
+	printf("	mtype  VALIDATED:	23\n");
+	printf("	mtype  INVALID_ACCOUNT:	22\n");
+	printf("	mtype  INVALID_AMOUNT:	21\n");
+	printf("	mtype  LIMIT_EXCEEDED:	20\n");
+	printf("	mtype  INSUFFICIENT_FUNDS:	19\n");
+	printf("	mtype  INSUFFICIENT_CASH:	18\n");
+	printf("	mtype  COMMIT_OK:	17\n");
+	printf("	mtype  COMMIT_DENIED:	16\n");
 		printf("	(struct transactions)\n");
 	printf("	byte   account_id:	%d\n", now.transactions[ 0 ].account_id);
 	printf("	byte   atm_id:	%d\n", now.transactions[ 0 ].atm_id);
@@ -15485,16 +15813,6 @@ c_globals(void)
 	printf("	int    amount:	%d\n", now.transactions[ 4 ].amount);
 	printf("	mtype  status:	%d\n", now.transactions[ 4 ].status);
 	printf("	mtype  reason:	%d\n", now.transactions[ 4 ].reason);
-	printf("	byte   account_id:	%d\n", now.transactions[ 5 ].account_id);
-	printf("	byte   atm_id:	%d\n", now.transactions[ 5 ].atm_id);
-	printf("	int    amount:	%d\n", now.transactions[ 5 ].amount);
-	printf("	mtype  status:	%d\n", now.transactions[ 5 ].status);
-	printf("	mtype  reason:	%d\n", now.transactions[ 5 ].reason);
-	printf("	byte   account_id:	%d\n", now.transactions[ 6 ].account_id);
-	printf("	byte   atm_id:	%d\n", now.transactions[ 6 ].atm_id);
-	printf("	int    amount:	%d\n", now.transactions[ 6 ].amount);
-	printf("	mtype  status:	%d\n", now.transactions[ 6 ].status);
-	printf("	mtype  reason:	%d\n", now.transactions[ 6 ].reason);
 	{	int l_in; /* 1 */
 		for (l_in = 0; l_in < 2; l_in++)
 		{
@@ -15516,12 +15834,22 @@ c_globals(void)
 	c_chandump(now.bank_request);
 	printf("	chan pending_request (=%d):	len %d:\t", now.pending_request, q_len(now.pending_request));
 	c_chandump(now.pending_request);
-	printf("	chan reserve_cash (=%d):	len %d:\t", now.reserve_cash, q_len(now.reserve_cash));
-	c_chandump(now.reserve_cash);
-	printf("	chan transaction_reserve (=%d):	len %d:\t", now.transaction_reserve, q_len(now.transaction_reserve));
-	c_chandump(now.transaction_reserve);
 	printf("	chan dispense_request (=%d):	len %d:\t", now.dispense_request, q_len(now.dispense_request));
 	c_chandump(now.dispense_request);
+	printf("	chan commit_request (=%d):	len %d:\t", now.commit_request, q_len(now.commit_request));
+	c_chandump(now.commit_request);
+	printf("	chan commit_reply[0] (=%d):	len %d:\t", now.commit_reply[0], q_len(now.commit_reply[0]));
+	c_chandump(now.commit_reply[0]);
+	printf("	chan commit_reply[1] (=%d):	len %d:\t", now.commit_reply[1], q_len(now.commit_reply[1]));
+	c_chandump(now.commit_reply[1]);
+	printf("	chan commit_reply[2] (=%d):	len %d:\t", now.commit_reply[2], q_len(now.commit_reply[2]));
+	c_chandump(now.commit_reply[2]);
+	printf("	chan commit_reply[3] (=%d):	len %d:\t", now.commit_reply[3], q_len(now.commit_reply[3]));
+	c_chandump(now.commit_reply[3]);
+	printf("	chan commit_reply[4] (=%d):	len %d:\t", now.commit_reply[4], q_len(now.commit_reply[4]));
+	c_chandump(now.commit_reply[4]);
+	printf("	chan reserve_cash (=%d):	len %d:\t", now.reserve_cash, q_len(now.reserve_cash));
+	c_chandump(now.reserve_cash);
 	printf("	chan dispense_result (=%d):	len %d:\t", now.dispense_result, q_len(now.dispense_result));
 	c_chandump(now.dispense_result);
 }
@@ -15529,55 +15857,67 @@ void
 c_locals(int pid, int tp)
 {	/* int i; */
 	switch(tp) {
+	case 13:
+		/* none */
+		break;
+	case 12:
+		/* none */
+		break;
 	case 11:
 		/* none */
 		break;
 	case 10:
-		/* none */
+		printf("local vars proc %d (:init:):\n", pid);
+	printf("	byte   i:	%d\n", ((P10 *)pptr(pid))->i);
 		break;
 	case 9:
-		/* none */
+		printf("local vars proc %d (Result_Confirmation):\n", pid);
+	printf("	byte   tx:	%d\n", ((P9 *)pptr(pid))->tx);
+	printf("	byte   account_id:	%d\n", ((P9 *)pptr(pid))->account_id);
+	printf("	bit    dispensed:	%d\n", ((P9 *)pptr(pid))->dispensed);
 		break;
 	case 8:
-		printf("local vars proc %d (:init:):\n", pid);
-	printf("	byte   i:	%d\n", ((P8 *)pptr(pid))->i);
+		printf("local vars proc %d (ATM_Dispensing):\n", pid);
+	printf("	byte   tx:	%d\n", ((P8 *)pptr(pid))->tx);
+	printf("	byte   account_id:	%d\n", ((P8 *)pptr(pid))->account_id);
+	printf("	byte   atm_id:	%d\n", ((P8 *)pptr(pid))->atm_id);
+	printf("	int    amount:	%d\n", ((P8 *)pptr(pid))->amount);
+	printf("	bit    dispensed:	%d\n", ((P8 *)pptr(pid))->dispensed);
 		break;
 	case 7:
-		printf("local vars proc %d (Result_Confirmation):\n", pid);
+		printf("local vars proc %d (reserve_ATM_cash):\n", pid);
 	printf("	byte   tx:	%d\n", ((P7 *)pptr(pid))->tx);
 	printf("	byte   account_id:	%d\n", ((P7 *)pptr(pid))->account_id);
-	printf("	bit    dispensed:	%d\n", ((P7 *)pptr(pid))->dispensed);
+	printf("	byte   atm_id:	%d\n", ((P7 *)pptr(pid))->atm_id);
+	printf("	int    amount:	%d\n", ((P7 *)pptr(pid))->amount);
+	printf("	bit    success:	%d\n", ((P7 *)pptr(pid))->success);
 		break;
 	case 6:
-		printf("local vars proc %d (ATM_Dispensing):\n", pid);
+		printf("local vars proc %d (reserve_account_funds):\n", pid);
 	printf("	byte   tx:	%d\n", ((P6 *)pptr(pid))->tx);
 	printf("	byte   account_id:	%d\n", ((P6 *)pptr(pid))->account_id);
 	printf("	byte   atm_id:	%d\n", ((P6 *)pptr(pid))->atm_id);
 	printf("	int    amount:	%d\n", ((P6 *)pptr(pid))->amount);
-	printf("	bit    dispensed:	%d\n", ((P6 *)pptr(pid))->dispensed);
+	printf("	bit    success:	%d\n", ((P6 *)pptr(pid))->success);
 		break;
 	case 5:
-		printf("local vars proc %d (commit_transaction):\n", pid);
+		printf("local vars proc %d (Bank):\n", pid);
 	printf("	byte   tx:	%d\n", ((P5 *)pptr(pid))->tx);
 	printf("	byte   account_id:	%d\n", ((P5 *)pptr(pid))->account_id);
 	printf("	byte   atm_id:	%d\n", ((P5 *)pptr(pid))->atm_id);
 	printf("	int    amount:	%d\n", ((P5 *)pptr(pid))->amount);
+	printf("	bit    granted:	%d\n", ((P5 *)pptr(pid))->granted);
 		break;
 	case 4:
-		printf("local vars proc %d (reserve_ATM_cash):\n", pid);
+		printf("local vars proc %d (Watchdog):\n", pid);
 	printf("	byte   tx:	%d\n", ((P4 *)pptr(pid))->tx);
 	printf("	byte   account_id:	%d\n", ((P4 *)pptr(pid))->account_id);
 	printf("	byte   atm_id:	%d\n", ((P4 *)pptr(pid))->atm_id);
 	printf("	int    amount:	%d\n", ((P4 *)pptr(pid))->amount);
-	printf("	bit    success:	%d\n", ((P4 *)pptr(pid))->success);
 		break;
 	case 3:
-		printf("local vars proc %d (reserve_account_funds):\n", pid);
+		printf("local vars proc %d (Confirm_client):\n", pid);
 	printf("	byte   tx:	%d\n", ((P3 *)pptr(pid))->tx);
-	printf("	byte   account_id:	%d\n", ((P3 *)pptr(pid))->account_id);
-	printf("	byte   atm_id:	%d\n", ((P3 *)pptr(pid))->atm_id);
-	printf("	int    amount:	%d\n", ((P3 *)pptr(pid))->amount);
-	printf("	bit    success:	%d\n", ((P3 *)pptr(pid))->success);
 		break;
 	case 2:
 		printf("local vars proc %d (Account_validation):\n", pid);
@@ -15624,13 +15964,15 @@ printm(int x, char *s)
 	case 13: Printf("RESERVED"); return;
 	case 14: Printf("PENDING"); return;
 	case 15: Printf("NEWREQ"); return;
-	case 16: Printf("INSUFFICIENT_CASH"); return;
-	case 17: Printf("INSUFFICIENT_FUNDS"); return;
-	case 18: Printf("LIMIT_EXCEEDED"); return;
-	case 19: Printf("INVALID_AMOUNT"); return;
-	case 20: Printf("INVALID_ACCOUNT"); return;
-	case 21: Printf("VALIDATED"); return;
-	case 22: Printf("NONE"); return;
+	case 16: Printf("COMMIT_DENIED"); return;
+	case 17: Printf("COMMIT_OK"); return;
+	case 18: Printf("INSUFFICIENT_CASH"); return;
+	case 19: Printf("INSUFFICIENT_FUNDS"); return;
+	case 20: Printf("LIMIT_EXCEEDED"); return;
+	case 21: Printf("INVALID_AMOUNT"); return;
+	case 22: Printf("INVALID_ACCOUNT"); return;
+	case 23: Printf("VALIDATED"); return;
+	case 24: Printf("NONE"); return;
 	default: Printf("%d", x); return;
 	}
 }
@@ -15644,21 +15986,56 @@ c_chandump(int from)
 	}
 	z = qptr(from);
 	switch (((Q0 *)z)->_t) {
+	case 13:
+		for (slot = 0; slot < ((Q13 *)z)->Qlen; slot++)
+		{	printf(" [");
+			printf("%d,", ((Q13 *)z)->contents[slot].fld0);
+			printf("%d,", ((Q13 *)z)->contents[slot].fld1);
+			printf("],");
+		}
+		break;
+	case 12:
+		for (slot = 0; slot < ((Q12 *)z)->Qlen; slot++)
+		{	printf(" [");
+			printf("%d,", ((Q12 *)z)->contents[slot].fld0);
+			printf("%d,", ((Q12 *)z)->contents[slot].fld1);
+			printf("%d,", ((Q12 *)z)->contents[slot].fld2);
+			printf("%d,", ((Q12 *)z)->contents[slot].fld3);
+			printf("],");
+		}
+		break;
+	case 11:
+		for (slot = 0; slot < ((Q11 *)z)->Qlen; slot++)
+		{	printf(" [");
+			printm(((Q11 *)z)->contents[slot].fld0, 0);
+			printf("],");
+		}
+		break;
+	case 10:
+		for (slot = 0; slot < ((Q10 *)z)->Qlen; slot++)
+		{	printf(" [");
+			printm(((Q10 *)z)->contents[slot].fld0, 0);
+			printf("],");
+		}
+		break;
+	case 9:
+		for (slot = 0; slot < ((Q9 *)z)->Qlen; slot++)
+		{	printf(" [");
+			printm(((Q9 *)z)->contents[slot].fld0, 0);
+			printf("],");
+		}
+		break;
 	case 8:
 		for (slot = 0; slot < ((Q8 *)z)->Qlen; slot++)
 		{	printf(" [");
-			printf("%d,", ((Q8 *)z)->contents[slot].fld0);
-			printf("%d,", ((Q8 *)z)->contents[slot].fld1);
+			printm(((Q8 *)z)->contents[slot].fld0, 0);
 			printf("],");
 		}
 		break;
 	case 7:
 		for (slot = 0; slot < ((Q7 *)z)->Qlen; slot++)
 		{	printf(" [");
-			printf("%d,", ((Q7 *)z)->contents[slot].fld0);
-			printf("%d,", ((Q7 *)z)->contents[slot].fld1);
-			printf("%d,", ((Q7 *)z)->contents[slot].fld2);
-			printf("%d,", ((Q7 *)z)->contents[slot].fld3);
+			printm(((Q7 *)z)->contents[slot].fld0, 0);
 			printf("],");
 		}
 		break;
@@ -15666,9 +16043,6 @@ c_chandump(int from)
 		for (slot = 0; slot < ((Q6 *)z)->Qlen; slot++)
 		{	printf(" [");
 			printf("%d,", ((Q6 *)z)->contents[slot].fld0);
-			printf("%d,", ((Q6 *)z)->contents[slot].fld1);
-			printf("%d,", ((Q6 *)z)->contents[slot].fld2);
-			printf("%d,", ((Q6 *)z)->contents[slot].fld3);
 			printf("],");
 		}
 		break;
@@ -15726,7 +16100,7 @@ c_chandump(int from)
 	printf("\n");
 }
 
-Trans *t_id_lkup[240];
+Trans *t_id_lkup[272];
 
 
 #ifdef BFS_PAR

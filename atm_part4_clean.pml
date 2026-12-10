@@ -1,10 +1,10 @@
 /* PART 4 (Khai): TIMEOUT WITH ERROR AND DEADLOCK PROCESS   -- lecture style
  *
  *
-
+*/
 #define N_TXN 3
 #define AMT   30
-*/
+
 mtype = { RESERVED, COMMITTED, CANCELLED, COMMIT_REQ, COMMIT_OK, COMMIT_DENIED };
 
 int   acc_total = 100, acc_res = 0;      /* one account (stub) */

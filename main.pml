@@ -1,4 +1,5 @@
 #include "pending_state.pml"
+#include "commit_timeout.pml"
 #include "reserve_request.pml"
 #include "result.pml"
 init {
@@ -29,7 +30,7 @@ init {
         run Account_validation();
         run reserve_account_funds();
         run reserve_ATM_cash();
-        run commit_transaction();
+        run Bank();
         run ATM_Dispensing();
         run Result_Confirmation();
 
