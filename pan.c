@@ -570,13 +570,13 @@ short src_ln8 [] = {
 	  9,  11,  12,  14,  15,  15,  10,  18, 
 	 10,  18,  20,  21,  22,  23,  24,  24, 
 	 19,  27,  19,  27,  28,  29,  30,  31, 
-	 32,  33,  34,  40,  41,  42,  43,  44, 
-	 45,  46,   7,  48,   0, };
+	 32,  33,  34,  40,  42,  43,  44,  45, 
+	  7,  49,   0, };
 S_F_MAP src_file8 [] = {
 	{ "-", 0, 0 },
 	{ "accounts.pml", 1, 15 },
-	{ "main.pml", 16, 51 },
-	{ "-", 52, 53 }
+	{ "main.pml", 16, 49 },
+	{ "-", 50, 51 }
 };
 uchar reached8 [] = {
 	  0,   1,   0,   0,   0,   0,   0,   0, 
@@ -585,7 +585,7 @@ uchar reached8 [] = {
 	  1,   0,   1,   0,   0,   0,   1,   1, 
 	  0,   1,   1,   0,   0,   0,   0,   0, 
 	  0,   0,   0,   0,   0,   0,   0,   0, 
-	  0,   0,   0,   0,   0, };
+	  0,   0,   0, };
 uchar *loopstate8;
 
 short src_ln7 [] = {
@@ -617,71 +617,83 @@ uchar reached6 [] = {
 uchar *loopstate6;
 
 short src_ln5 [] = {
-	  0,  75,  78,  79,  81,  82,  83,  77, 
-	 85,  76,  74,  87,  74,  87,   0, };
+	  0,  82,  86,  87,  88,  89,  90,  85, 
+	 48,  47,  96,  99, 100, 101,  48,  47, 
+	 83, 104,  81, 105,  81, 105,   0, };
 S_F_MAP src_file5 [] = {
 	{ "-", 0, 0 },
-	{ "reserve_request.pml", 1, 13 },
-	{ "-", 14, 15 }
+	{ "reserve_request.pml", 1, 7 },
+	{ "pending_state.pml", 8, 9 },
+	{ "reserve_request.pml", 10, 13 },
+	{ "pending_state.pml", 14, 15 },
+	{ "reserve_request.pml", 16, 21 },
+	{ "-", 22, 23 }
 };
 uchar reached5 [] = {
-	  0,   1,   1,   0,   1,   0,   0,   1, 
-	  1,   0,   0,   1,   1,   0,   0, };
+	  0,   1,   1,   0,   0,   0,   0,   1, 
+	  1,   0,   0,   1,   0,   0,   1,   0, 
+	  0,   1,   0,   1,   1,   0,   0, };
 uchar *loopstate5;
 
 short src_ln4 [] = {
-	  0,  49,  52,  53,  54,  55,  56,  57, 
-	 58,  59,  60,  51,  62,  50,  65,  65, 
-	 66,  66,  64,  68,  48,  69,  48,  69, 
-	  0, };
+	  0,  52,  55,  56,  57,  58,  59,  54, 
+	 61,  53,  64,  65,  48,  47,  67,  68, 
+	 69,  70,  71,  48,  47,  73,  63,  75, 
+	 51,  76,  51,  76,   0, };
 S_F_MAP src_file4 [] = {
 	{ "-", 0, 0 },
-	{ "reserve_request.pml", 1, 23 },
-	{ "-", 24, 25 }
+	{ "reserve_request.pml", 1, 11 },
+	{ "pending_state.pml", 12, 13 },
+	{ "reserve_request.pml", 14, 18 },
+	{ "pending_state.pml", 19, 20 },
+	{ "reserve_request.pml", 21, 27 },
+	{ "-", 28, 29 }
 };
 uchar reached4 [] = {
-	  0,   1,   1,   0,   0,   0,   1,   0, 
-	  0,   0,   0,   1,   1,   0,   1,   0, 
-	  1,   1,   0,   1,   0,   1,   1,   0, 
-	  0, };
+	  0,   1,   1,   0,   0,   1,   0,   1, 
+	  1,   0,   1,   0,   1,   0,   0,   1, 
+	  0,   0,   0,   1,   0,   0,   0,   1, 
+	  0,   1,   1,   0,   0, };
 uchar *loopstate4;
 
 short src_ln3 [] = {
-	  0,  23,  26,  27,  28,  29,  30,  31, 
-	 32,  25,  34,  24,  37,  37,  38,  38, 
-	 36,  40,  22,  41,  22,  41,   0, };
+	  0,  23,  26,  27,  28,  29,  30,  25, 
+	 32,  24,  35,  36,  37,  38,  39,  40, 
+	 48,  47,  34,  43,  22,  44,  22,  44, 
+	  0, };
 S_F_MAP src_file3 [] = {
 	{ "-", 0, 0 },
-	{ "reserve_request.pml", 1, 21 },
-	{ "-", 22, 23 }
+	{ "reserve_request.pml", 1, 15 },
+	{ "pending_state.pml", 16, 17 },
+	{ "reserve_request.pml", 18, 23 },
+	{ "-", 24, 25 }
 };
 uchar reached3 [] = {
-	  0,   1,   1,   0,   0,   1,   0,   0, 
-	  0,   1,   1,   0,   1,   0,   1,   1, 
-	  0,   1,   0,   1,   1,   0,   0, };
+	  0,   1,   1,   0,   0,   1,   0,   1, 
+	  1,   0,   1,   0,   0,   1,   0,   0, 
+	  1,   0,   0,   1,   0,   1,   1,   0, 
+	  0, };
 uchar *loopstate3;
 
 short src_ln2 [] = {
-	  0,  87,  89,  90,  48,  47,  95,  96, 
-	 97,  98, 104, 105, 106, 107, 108, 110, 
-	111, 112, 114, 115, 116, 117, 113, 119, 
-	109, 120, 103, 121,  94, 123, 124, 125, 
-	126, 127, 128,  48,  47, 130, 131, 132, 
-	 48,  47, 123, 135, 135,  88,  86, 138, 
-	 86, 138,   0, };
+	  0,  87,  88,  89,  48,  47,  94,  95, 
+	 96,  97, 103, 104, 105, 106, 107, 109, 
+	110, 111, 113, 114, 115, 116, 112, 118, 
+	108, 119, 102, 120,  93, 122, 123, 124, 
+	130,  48,  47, 132, 133, 134,  48,  47, 
+	122, 137, 137,  86, 139,  86, 139,   0, };
 S_F_MAP src_file2 [] = {
 	{ "-", 0, 0 },
-	{ "pending_state.pml", 1, 49 },
-	{ "-", 50, 51 }
+	{ "pending_state.pml", 1, 46 },
+	{ "-", 47, 48 }
 };
 uchar reached2 [] = {
-	  0,   1,   1,   0,   1,   0,   1,   0, 
+	  0,   1,   0,   0,   1,   0,   1,   0, 
 	  1,   0,   1,   0,   1,   0,   1,   1, 
 	  0,   1,   1,   0,   1,   0,   0,   1, 
 	  0,   1,   0,   1,   0,   1,   1,   0, 
-	  0,   0,   0,   1,   0,   0,   1,   0, 
-	  1,   0,   0,   1,   0,   0,   0,   1, 
-	  1,   0,   0, };
+	  0,   1,   0,   0,   1,   0,   1,   0, 
+	  0,   1,   0,   0,   1,   1,   0,   0, };
 uchar *loopstate2;
 
 short src_ln1 [] = {
@@ -1147,11 +1159,11 @@ addproc(int calling_pid, int priority, int n, int par0, int par1, int par2, int 
 		break;
 	case 8:	/* :init: */
 		((P8 *)pptr(h))->_t = 8;
-		((P8 *)pptr(h))->_p = 50;
+		((P8 *)pptr(h))->_p = 48;
 #ifdef HAS_PRIORITY
 		((P8 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached8[50]=1;
+		reached8[48]=1;
 		/* params: */
 		/* locals: */
 		((P8 *)pptr(h))->i = 0;
@@ -1172,12 +1184,12 @@ addproc(int calling_pid, int priority, int n, int par0, int par1, int par2, int 
 		/* params: */
 		/* locals: */
 		((P7 *)pptr(h))->tx = 0;
-		((P7 *)pptr(h))->acc_id = 0;
+		((P7 *)pptr(h))->account_id = 0;
 		((P7 *)pptr(h))->dispensed = 0;
 #ifdef VAR_RANGES
 		logval("Result_Confirmation:dispensed", ((P7 *)pptr(h))->dispensed);
 		logval("Result_Confirmation:tx", ((P7 *)pptr(h))->tx);
-		logval("Result_Confirmation:acc_id", ((P7 *)pptr(h))->acc_id);
+		logval("Result_Confirmation:account_id", ((P7 *)pptr(h))->account_id);
 #endif
 #ifdef HAS_CODE
 		locinit7(h);
@@ -1193,14 +1205,14 @@ addproc(int calling_pid, int priority, int n, int par0, int par1, int par2, int 
 		/* params: */
 		/* locals: */
 		((P6 *)pptr(h))->tx = 0;
-		((P6 *)pptr(h))->acc_id = 0;
+		((P6 *)pptr(h))->account_id = 0;
 		((P6 *)pptr(h))->atm_id = 0;
 		((P6 *)pptr(h))->amount = 0;
 		((P6 *)pptr(h))->dispensed = 0;
 #ifdef VAR_RANGES
 		logval("ATM_Dispensing:dispensed", ((P6 *)pptr(h))->dispensed);
 		logval("ATM_Dispensing:tx", ((P6 *)pptr(h))->tx);
-		logval("ATM_Dispensing:acc_id", ((P6 *)pptr(h))->acc_id);
+		logval("ATM_Dispensing:account_id", ((P6 *)pptr(h))->account_id);
 		logval("ATM_Dispensing:atm_id", ((P6 *)pptr(h))->atm_id);
 		logval("ATM_Dispensing:amount", ((P6 *)pptr(h))->amount);
 #endif
@@ -1210,20 +1222,20 @@ addproc(int calling_pid, int priority, int n, int par0, int par1, int par2, int 
 		break;
 	case 5:	/* commit_transaction */
 		((P5 *)pptr(h))->_t = 5;
-		((P5 *)pptr(h))->_p = 10;
+		((P5 *)pptr(h))->_p = 18;
 #ifdef HAS_PRIORITY
 		((P5 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached5[10]=1;
+		reached5[18]=1;
 		/* params: */
 		/* locals: */
 		((P5 *)pptr(h))->tx = 0;
-		((P5 *)pptr(h))->acc_id = 0;
+		((P5 *)pptr(h))->account_id = 0;
 		((P5 *)pptr(h))->atm_id = 0;
 		((P5 *)pptr(h))->amount = 0;
 #ifdef VAR_RANGES
 		logval("commit_transaction:tx", ((P5 *)pptr(h))->tx);
-		logval("commit_transaction:acc_id", ((P5 *)pptr(h))->acc_id);
+		logval("commit_transaction:account_id", ((P5 *)pptr(h))->account_id);
 		logval("commit_transaction:atm_id", ((P5 *)pptr(h))->atm_id);
 		logval("commit_transaction:amount", ((P5 *)pptr(h))->amount);
 #endif
@@ -1233,22 +1245,22 @@ addproc(int calling_pid, int priority, int n, int par0, int par1, int par2, int 
 		break;
 	case 4:	/* reserve_ATM_cash */
 		((P4 *)pptr(h))->_t = 4;
-		((P4 *)pptr(h))->_p = 20;
+		((P4 *)pptr(h))->_p = 24;
 #ifdef HAS_PRIORITY
 		((P4 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached4[20]=1;
+		reached4[24]=1;
 		/* params: */
 		/* locals: */
 		((P4 *)pptr(h))->tx = 0;
-		((P4 *)pptr(h))->acc_id = 0;
+		((P4 *)pptr(h))->account_id = 0;
 		((P4 *)pptr(h))->atm_id = 0;
 		((P4 *)pptr(h))->amount = 0;
 		((P4 *)pptr(h))->success = 0;
 #ifdef VAR_RANGES
 		logval("reserve_ATM_cash:success", ((P4 *)pptr(h))->success);
 		logval("reserve_ATM_cash:tx", ((P4 *)pptr(h))->tx);
-		logval("reserve_ATM_cash:acc_id", ((P4 *)pptr(h))->acc_id);
+		logval("reserve_ATM_cash:account_id", ((P4 *)pptr(h))->account_id);
 		logval("reserve_ATM_cash:atm_id", ((P4 *)pptr(h))->atm_id);
 		logval("reserve_ATM_cash:amount", ((P4 *)pptr(h))->amount);
 #endif
@@ -1258,22 +1270,22 @@ addproc(int calling_pid, int priority, int n, int par0, int par1, int par2, int 
 		break;
 	case 3:	/* reserve_account_funds */
 		((P3 *)pptr(h))->_t = 3;
-		((P3 *)pptr(h))->_p = 18;
+		((P3 *)pptr(h))->_p = 20;
 #ifdef HAS_PRIORITY
 		((P3 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached3[18]=1;
+		reached3[20]=1;
 		/* params: */
 		/* locals: */
 		((P3 *)pptr(h))->tx = 0;
-		((P3 *)pptr(h))->acc_id = 0;
+		((P3 *)pptr(h))->account_id = 0;
 		((P3 *)pptr(h))->atm_id = 0;
 		((P3 *)pptr(h))->amount = 0;
 		((P3 *)pptr(h))->success = 0;
 #ifdef VAR_RANGES
 		logval("reserve_account_funds:success", ((P3 *)pptr(h))->success);
 		logval("reserve_account_funds:tx", ((P3 *)pptr(h))->tx);
-		logval("reserve_account_funds:acc_id", ((P3 *)pptr(h))->acc_id);
+		logval("reserve_account_funds:account_id", ((P3 *)pptr(h))->account_id);
 		logval("reserve_account_funds:atm_id", ((P3 *)pptr(h))->atm_id);
 		logval("reserve_account_funds:amount", ((P3 *)pptr(h))->amount);
 #endif
@@ -1283,11 +1295,11 @@ addproc(int calling_pid, int priority, int n, int par0, int par1, int par2, int 
 		break;
 	case 2:	/* Account_validation */
 		((P2 *)pptr(h))->_t = 2;
-		((P2 *)pptr(h))->_p = 46;
+		((P2 *)pptr(h))->_p = 43;
 #ifdef HAS_PRIORITY
 		((P2 *)pptr(h))->_priority = priority; /* was: 1 */
 #endif
-		reached2[46]=1;
+		reached2[43]=1;
 		/* params: */
 		/* locals: */
 		((P2 *)pptr(h))->tx = 0;
@@ -1614,7 +1626,7 @@ run(void)
 	accpstate[11][9] = 1;
 	accpstate[10][9] = 1;
 	accpstate[9][3] = 1;
-	stopstate[2][46] = 1;
+	stopstate[2][43] = 1;
 	stopstate[1][4] = 1;
 	retrans(0, _nstates0, _start0, src_ln0, reached0, loopstate0);
 	retrans(1, _nstates1, _start1, src_ln1, reached1, loopstate1);
@@ -15533,13 +15545,13 @@ c_locals(int pid, int tp)
 	case 7:
 		printf("local vars proc %d (Result_Confirmation):\n", pid);
 	printf("	byte   tx:	%d\n", ((P7 *)pptr(pid))->tx);
-	printf("	byte   acc_id:	%d\n", ((P7 *)pptr(pid))->acc_id);
+	printf("	byte   account_id:	%d\n", ((P7 *)pptr(pid))->account_id);
 	printf("	bit    dispensed:	%d\n", ((P7 *)pptr(pid))->dispensed);
 		break;
 	case 6:
 		printf("local vars proc %d (ATM_Dispensing):\n", pid);
 	printf("	byte   tx:	%d\n", ((P6 *)pptr(pid))->tx);
-	printf("	byte   acc_id:	%d\n", ((P6 *)pptr(pid))->acc_id);
+	printf("	byte   account_id:	%d\n", ((P6 *)pptr(pid))->account_id);
 	printf("	byte   atm_id:	%d\n", ((P6 *)pptr(pid))->atm_id);
 	printf("	int    amount:	%d\n", ((P6 *)pptr(pid))->amount);
 	printf("	bit    dispensed:	%d\n", ((P6 *)pptr(pid))->dispensed);
@@ -15547,14 +15559,14 @@ c_locals(int pid, int tp)
 	case 5:
 		printf("local vars proc %d (commit_transaction):\n", pid);
 	printf("	byte   tx:	%d\n", ((P5 *)pptr(pid))->tx);
-	printf("	byte   acc_id:	%d\n", ((P5 *)pptr(pid))->acc_id);
+	printf("	byte   account_id:	%d\n", ((P5 *)pptr(pid))->account_id);
 	printf("	byte   atm_id:	%d\n", ((P5 *)pptr(pid))->atm_id);
 	printf("	int    amount:	%d\n", ((P5 *)pptr(pid))->amount);
 		break;
 	case 4:
 		printf("local vars proc %d (reserve_ATM_cash):\n", pid);
 	printf("	byte   tx:	%d\n", ((P4 *)pptr(pid))->tx);
-	printf("	byte   acc_id:	%d\n", ((P4 *)pptr(pid))->acc_id);
+	printf("	byte   account_id:	%d\n", ((P4 *)pptr(pid))->account_id);
 	printf("	byte   atm_id:	%d\n", ((P4 *)pptr(pid))->atm_id);
 	printf("	int    amount:	%d\n", ((P4 *)pptr(pid))->amount);
 	printf("	bit    success:	%d\n", ((P4 *)pptr(pid))->success);
@@ -15562,7 +15574,7 @@ c_locals(int pid, int tp)
 	case 3:
 		printf("local vars proc %d (reserve_account_funds):\n", pid);
 	printf("	byte   tx:	%d\n", ((P3 *)pptr(pid))->tx);
-	printf("	byte   acc_id:	%d\n", ((P3 *)pptr(pid))->acc_id);
+	printf("	byte   account_id:	%d\n", ((P3 *)pptr(pid))->account_id);
 	printf("	byte   atm_id:	%d\n", ((P3 *)pptr(pid))->atm_id);
 	printf("	int    amount:	%d\n", ((P3 *)pptr(pid))->amount);
 	printf("	bit    success:	%d\n", ((P3 *)pptr(pid))->success);
@@ -15714,7 +15726,7 @@ c_chandump(int from)
 	printf("\n");
 }
 
-Trans *t_id_lkup[231];
+Trans *t_id_lkup[240];
 
 
 #ifdef BFS_PAR

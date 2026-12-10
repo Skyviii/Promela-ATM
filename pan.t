@@ -28,61 +28,61 @@ settable(void)
 
 	trans[11] = (Trans **) emalloc(11*sizeof(Trans *));
 
-	trans[11][7]	= settr(227,0,6,1,0,".(goto)", 0, 2, 0);
-	T = trans[11][6] = settr(226,0,0,0,0,"DO", 0, 2, 0);
-	T = T->nxt	= settr(226,0,3,0,0,"DO", 0, 2, 0);
-	    T->nxt	= settr(226,0,4,0,0,"DO", 0, 2, 0);
-	T = trans[ 11][3] = settr(223,2,0,0,0,"ATOMIC", 1, 2, 0);
-	T->nxt	= settr(223,2,1,0,0,"ATOMIC", 1, 2, 0);
-	trans[11][1]	= settr(221,0,6,3,3,"(!(((((((atm_cash[0]>=0)&&(reserved_cash[0]>=0))&&(reserved_cash[0]<=atm_cash[0]))&&(atm_cash[1]>=0))&&(reserved_cash[1]>=0))&&(reserved_cash[1]<=atm_cash[1]))))", 1, 2, 0); /* m: 2 -> 6,0 */
+	trans[11][7]	= settr(236,0,6,1,0,".(goto)", 0, 2, 0);
+	T = trans[11][6] = settr(235,0,0,0,0,"DO", 0, 2, 0);
+	T = T->nxt	= settr(235,0,3,0,0,"DO", 0, 2, 0);
+	    T->nxt	= settr(235,0,4,0,0,"DO", 0, 2, 0);
+	T = trans[ 11][3] = settr(232,2,0,0,0,"ATOMIC", 1, 2, 0);
+	T->nxt	= settr(232,2,1,0,0,"ATOMIC", 1, 2, 0);
+	trans[11][1]	= settr(230,0,6,3,3,"(!(((((((atm_cash[0]>=0)&&(reserved_cash[0]>=0))&&(reserved_cash[0]<=atm_cash[0]))&&(atm_cash[1]>=0))&&(reserved_cash[1]>=0))&&(reserved_cash[1]<=atm_cash[1]))))", 1, 2, 0); /* m: 2 -> 6,0 */
 	reached11[2] = 1;
 	trans[11][2]	= settr(0,0,0,0,0,"assert(!(!(((((((atm_cash[0]>=0)&&(reserved_cash[0]>=0))&&(reserved_cash[0]<=atm_cash[0]))&&(atm_cash[1]>=0))&&(reserved_cash[1]>=0))&&(reserved_cash[1]<=atm_cash[1])))))",0,0,0);
-	trans[11][4]	= settr(224,0,6,1,0,"(1)", 0, 2, 0);
-	trans[11][5]	= settr(225,0,6,1,0,"goto T0_init", 0, 2, 0);
-	trans[11][8]	= settr(228,0,9,1,0,"break", 0, 2, 0);
-	trans[11][9]	= settr(229,0,10,1,0,"(1)", 0, 2, 0);
-	trans[11][10]	= settr(230,0,0,4,4,"-end-", 0, 3500, 0);
+	trans[11][4]	= settr(233,0,6,1,0,"(1)", 0, 2, 0);
+	trans[11][5]	= settr(234,0,6,1,0,"goto T0_init", 0, 2, 0);
+	trans[11][8]	= settr(237,0,9,1,0,"break", 0, 2, 0);
+	trans[11][9]	= settr(238,0,10,1,0,"(1)", 0, 2, 0);
+	trans[11][10]	= settr(239,0,0,4,4,"-end-", 0, 3500, 0);
 
 	/* proctype 10: funds_ok */
 
 	trans[10] = (Trans **) emalloc(11*sizeof(Trans *));
 
-	trans[10][7]	= settr(217,0,6,1,0,".(goto)", 0, 2, 0);
-	T = trans[10][6] = settr(216,0,0,0,0,"DO", 0, 2, 0);
-	T = T->nxt	= settr(216,0,3,0,0,"DO", 0, 2, 0);
-	    T->nxt	= settr(216,0,4,0,0,"DO", 0, 2, 0);
-	T = trans[ 10][3] = settr(213,2,0,0,0,"ATOMIC", 1, 2, 0);
-	T->nxt	= settr(213,2,1,0,0,"ATOMIC", 1, 2, 0);
-	trans[10][1]	= settr(211,0,6,5,5,"(!((((((((((accounts[0].balance>=0)&&(accounts[0].reserved>=0))&&(accounts[0].reserved<=accounts[0].balance))&&(((accounts[1].balance>=0)&&(accounts[1].reserved>=0))&&(accounts[1].reserved<=accounts[1].balance)))&&(((accounts[2].balance>=0)&&(accounts[2].reserved>=0))&&(accounts[2].reserved<=accounts[2].balance)))&&(((accounts[3].balance>=0)&&(accounts[3].reserved>=0))&&(accounts[3].reserved<=accounts[3].balance)))&&(((accounts[4].balance>=0)&&(accounts[4].reserved>=0))&&(accounts[4].reserved<=accounts[4].balance)))&&(((accounts[5].balance>=0)&&(accounts[5].reserved>=0))&&(accounts[5].reserved<=accounts[5].balance)))&&(((accounts[6].balance>=0)&&(accounts[6].reserved>=0))&&(accounts[6].reserved<=accounts[6].balance)))))", 1, 2, 0); /* m: 2 -> 6,0 */
+	trans[10][7]	= settr(226,0,6,1,0,".(goto)", 0, 2, 0);
+	T = trans[10][6] = settr(225,0,0,0,0,"DO", 0, 2, 0);
+	T = T->nxt	= settr(225,0,3,0,0,"DO", 0, 2, 0);
+	    T->nxt	= settr(225,0,4,0,0,"DO", 0, 2, 0);
+	T = trans[ 10][3] = settr(222,2,0,0,0,"ATOMIC", 1, 2, 0);
+	T->nxt	= settr(222,2,1,0,0,"ATOMIC", 1, 2, 0);
+	trans[10][1]	= settr(220,0,6,5,5,"(!((((((((((accounts[0].balance>=0)&&(accounts[0].reserved>=0))&&(accounts[0].reserved<=accounts[0].balance))&&(((accounts[1].balance>=0)&&(accounts[1].reserved>=0))&&(accounts[1].reserved<=accounts[1].balance)))&&(((accounts[2].balance>=0)&&(accounts[2].reserved>=0))&&(accounts[2].reserved<=accounts[2].balance)))&&(((accounts[3].balance>=0)&&(accounts[3].reserved>=0))&&(accounts[3].reserved<=accounts[3].balance)))&&(((accounts[4].balance>=0)&&(accounts[4].reserved>=0))&&(accounts[4].reserved<=accounts[4].balance)))&&(((accounts[5].balance>=0)&&(accounts[5].reserved>=0))&&(accounts[5].reserved<=accounts[5].balance)))&&(((accounts[6].balance>=0)&&(accounts[6].reserved>=0))&&(accounts[6].reserved<=accounts[6].balance)))))", 1, 2, 0); /* m: 2 -> 6,0 */
 	reached10[2] = 1;
 	trans[10][2]	= settr(0,0,0,0,0,"assert(!(!((((((((((accounts[0].balance>=0)&&(accounts[0].reserved>=0))&&(accounts[0].reserved<=accounts[0].balance))&&(((accounts[1].balance>=0)&&(accounts[1].reserved>=0))&&(accounts[1].reserved<=accounts[1].balance)))&&(((accounts[2].balance>=0)&&(accounts[2].reserved>=0))&&(accounts[2].reserved<=accounts[2].balance)))&&(((accounts[3].balance>=0)&&(accounts[3].reserved>=0))&&(accounts[3].reserved<=accounts[3].balance)))&&(((accounts[4].balance>=0)&&(accounts[4].reserved>=0))&&(accounts[4].reserved<=accounts[4].balance)))&&(((accounts[5].balance>=0)&&(accounts[5].reserved>=0))&&(accounts[5].reserved<=accounts[5].balance)))&&(((accounts[6].balance>=0)&&(accounts[6].reserved>=0))&&(accounts[6].reserved<=accounts[6].balance))))))",0,0,0);
-	trans[10][4]	= settr(214,0,6,1,0,"(1)", 0, 2, 0);
-	trans[10][5]	= settr(215,0,6,1,0,"goto T0_init", 0, 2, 0);
-	trans[10][8]	= settr(218,0,9,1,0,"break", 0, 2, 0);
-	trans[10][9]	= settr(219,0,10,1,0,"(1)", 0, 2, 0);
-	trans[10][10]	= settr(220,0,0,6,6,"-end-", 0, 3500, 0);
+	trans[10][4]	= settr(223,0,6,1,0,"(1)", 0, 2, 0);
+	trans[10][5]	= settr(224,0,6,1,0,"goto T0_init", 0, 2, 0);
+	trans[10][8]	= settr(227,0,9,1,0,"break", 0, 2, 0);
+	trans[10][9]	= settr(228,0,10,1,0,"(1)", 0, 2, 0);
+	trans[10][10]	= settr(229,0,0,6,6,"-end-", 0, 3500, 0);
 
 	/* proctype 9: requests_checked */
 
 	trans[9] = (Trans **) emalloc(7*sizeof(Trans *));
 
-	trans[9][4]	= settr(208,0,3,1,0,".(goto)", 0, 2, 0);
-	T = trans[9][3] = settr(207,0,0,0,0,"DO", 0, 2, 0);
-	    T->nxt	= settr(207,0,1,0,0,"DO", 0, 2, 0);
-	trans[9][1]	= settr(205,0,3,7,0,"(!((checked_count==7)))", 1, 2, 0);
-	trans[9][2]	= settr(206,0,3,1,0,"goto T0_init", 0, 2, 0);
-	trans[9][5]	= settr(209,0,6,1,0,"break", 0, 2, 0);
-	trans[9][6]	= settr(210,0,0,8,8,"-end-", 0, 3500, 0);
+	trans[9][4]	= settr(217,0,3,1,0,".(goto)", 0, 2, 0);
+	T = trans[9][3] = settr(216,0,0,0,0,"DO", 0, 2, 0);
+	    T->nxt	= settr(216,0,1,0,0,"DO", 0, 2, 0);
+	trans[9][1]	= settr(214,0,3,7,0,"(!((checked_count==7)))", 1, 2, 0);
+	trans[9][2]	= settr(215,0,3,1,0,"goto T0_init", 0, 2, 0);
+	trans[9][5]	= settr(218,0,6,1,0,"break", 0, 2, 0);
+	trans[9][6]	= settr(219,0,0,8,8,"-end-", 0, 3500, 0);
 
 	/* proctype 8: :init: */
 
-	trans[8] = (Trans **) emalloc(52*sizeof(Trans *));
+	trans[8] = (Trans **) emalloc(50*sizeof(Trans *));
 
-	T = trans[ 8][50] = settr(203,2,0,0,0,"ATOMIC", 1, 2, 0);
-	T->nxt	= settr(203,2,15,0,0,"ATOMIC", 1, 2, 0);
-	T = trans[ 8][15] = settr(168,0,0,0,0,"sub-sequence", 1, 2, 0);
-	T->nxt	= settr(168,0,1,0,0,"sub-sequence", 1, 2, 0);
-	trans[8][1]	= settr(154,2,22,9,9,"accounts[0].owner = Bach", 1, 2, 0); /* m: 2 -> 0,22 */
+	T = trans[ 8][48] = settr(212,2,0,0,0,"ATOMIC", 1, 2, 0);
+	T->nxt	= settr(212,2,15,0,0,"ATOMIC", 1, 2, 0);
+	T = trans[ 8][15] = settr(179,0,0,0,0,"sub-sequence", 1, 2, 0);
+	T->nxt	= settr(179,0,1,0,0,"sub-sequence", 1, 2, 0);
+	trans[8][1]	= settr(165,2,22,9,9,"accounts[0].owner = Bach", 1, 2, 0); /* m: 2 -> 0,22 */
 	reached8[2] = 1;
 	trans[8][2]	= settr(0,0,0,0,0,"accounts[0].balance = 1200",0,0,0);
 	trans[8][3]	= settr(0,0,0,0,0,"accounts[1].owner = Khanh",0,0,0);
@@ -98,269 +98,273 @@ settable(void)
 	trans[8][13]	= settr(0,0,0,0,0,"accounts[6].owner = Khoa",0,0,0);
 	trans[8][14]	= settr(0,0,0,0,0,"accounts[6].balance = 1000",0,0,0);
 	trans[8][16]	= settr(0,0,0,0,0,"i = 0",0,0,0);
-	trans[8][23]	= settr(176,2,22,1,0,".(goto)", 1, 2, 0);
-	T = trans[8][22] = settr(175,2,0,0,0,"DO", 1, 2, 0);
-	T = T->nxt	= settr(175,2,17,0,0,"DO", 1, 2, 0);
-	    T->nxt	= settr(175,2,20,0,0,"DO", 1, 2, 0);
-	trans[8][17]	= settr(170,2,22,10,10,"((i<7))", 1, 2, 0); /* m: 18 -> 22,0 */
+	trans[8][23]	= settr(187,2,22,1,0,".(goto)", 1, 2, 0);
+	T = trans[8][22] = settr(186,2,0,0,0,"DO", 1, 2, 0);
+	T = T->nxt	= settr(186,2,17,0,0,"DO", 1, 2, 0);
+	    T->nxt	= settr(186,2,20,0,0,"DO", 1, 2, 0);
+	trans[8][17]	= settr(181,2,22,10,10,"((i<7))", 1, 2, 0); /* m: 18 -> 22,0 */
 	reached8[18] = 1;
 	trans[8][18]	= settr(0,0,0,0,0,"printf('[INIT] account=%d owner=%e balance=%d reserved=%d\\n',i,accounts[i].owner,accounts[i].balance,accounts[i].reserved)",0,0,0);
 	trans[8][19]	= settr(0,0,0,0,0,"i = (i+1)",0,0,0);
-	trans[8][20]	= settr(173,2,25,2,0,"else", 1, 2, 0);
-	trans[8][21]	= settr(174,2,25,1,0,"goto :b7", 1, 2, 0); /* m: 25 -> 0,32 */
+	trans[8][20]	= settr(184,2,25,2,0,"else", 1, 2, 0);
+	trans[8][21]	= settr(185,2,25,1,0,"goto :b7", 1, 2, 0); /* m: 25 -> 0,32 */
 	reached8[25] = 1;
-	trans[8][24]	= settr(177,2,25,1,0,"break", 1, 2, 0);
-	trans[8][25]	= settr(178,2,32,11,11,"i = 0", 1, 2, 0);
-	trans[8][33]	= settr(186,2,32,1,0,".(goto)", 1, 2, 0);
-	T = trans[8][32] = settr(185,2,0,0,0,"DO", 1, 2, 0);
-	T = T->nxt	= settr(185,2,26,0,0,"DO", 1, 2, 0);
-	    T->nxt	= settr(185,2,30,0,0,"DO", 1, 2, 0);
-	trans[8][26]	= settr(179,2,32,12,12,"((i<2))", 1, 2, 0); /* m: 27 -> 32,0 */
+	trans[8][24]	= settr(188,2,25,1,0,"break", 1, 2, 0);
+	trans[8][25]	= settr(189,2,32,11,11,"i = 0", 1, 2, 0);
+	trans[8][33]	= settr(197,2,32,1,0,".(goto)", 1, 2, 0);
+	T = trans[8][32] = settr(196,2,0,0,0,"DO", 1, 2, 0);
+	T = T->nxt	= settr(196,2,26,0,0,"DO", 1, 2, 0);
+	    T->nxt	= settr(196,2,30,0,0,"DO", 1, 2, 0);
+	trans[8][26]	= settr(190,2,32,12,12,"((i<2))", 1, 2, 0); /* m: 27 -> 32,0 */
 	reached8[27] = 1;
 	trans[8][27]	= settr(0,0,0,0,0,"atm_cash[i] = 1000",0,0,0);
 	trans[8][28]	= settr(0,0,0,0,0,"printf('[INIT] ATM=%d cash=%d reserved=%d\\n',i,atm_cash[i],reserved_cash[i])",0,0,0);
 	trans[8][29]	= settr(0,0,0,0,0,"i = (i+1)",0,0,0);
-	trans[8][30]	= settr(183,2,35,2,0,"else", 1, 2, 0);
-	trans[8][31]	= settr(184,2,35,1,0,"goto :b8", 1, 2, 0);
-	trans[8][34]	= settr(187,2,35,1,0,"break", 1, 2, 0);
-	trans[8][35]	= settr(188,2,36,13,13,"(run ATM(0))", 1, 2, 0);
-	trans[8][36]	= settr(189,2,37,14,14,"(run ATM(1))", 1, 2, 0);
-	trans[8][37]	= settr(190,2,38,15,15,"(run Account_validation())", 1, 2, 0);
-	trans[8][38]	= settr(191,2,39,16,16,"(run reserve_account_funds())", 1, 2, 0);
-	trans[8][39]	= settr(192,2,40,17,17,"(run reserve_ATM_cash())", 1, 2, 0);
-	trans[8][40]	= settr(193,2,41,18,18,"(run commit_transaction())", 1, 2, 0);
-	trans[8][41]	= settr(194,2,42,19,19,"(run ATM_Dispensing())", 1, 2, 0);
-	trans[8][42]	= settr(195,2,43,20,20,"(run Result_Confirmation())", 1, 2, 0);
-	trans[8][43]	= settr(196,2,44,21,21,"(run Withdraw_request(0,0,0,500))", 1, 2, 0);
-	trans[8][44]	= settr(197,2,45,22,22,"(run Withdraw_request(1,1,1,200))", 1, 2, 0);
-	trans[8][45]	= settr(198,2,46,23,23,"(run Withdraw_request(2,2,0,100))", 1, 2, 0);
-	trans[8][46]	= settr(199,2,47,24,24,"(run Withdraw_request(3,3,1,1000))", 1, 2, 0);
-	trans[8][47]	= settr(200,2,48,25,25,"(run Withdraw_request(4,4,0,400))", 1, 2, 0);
-	trans[8][48]	= settr(201,2,49,26,26,"(run Withdraw_request(5,5,1,300))", 1, 2, 0);
-	trans[8][49]	= settr(202,0,51,27,27,"(run Withdraw_request(6,6,0,500))", 1, 2, 0);
-	trans[8][51]	= settr(204,0,0,28,28,"-end-", 0, 3500, 0);
+	trans[8][30]	= settr(194,2,35,2,0,"else", 1, 2, 0);
+	trans[8][31]	= settr(195,2,35,1,0,"goto :b8", 1, 2, 0);
+	trans[8][34]	= settr(198,2,35,1,0,"break", 1, 2, 0);
+	trans[8][35]	= settr(199,2,36,13,13,"(run ATM(0))", 1, 2, 0);
+	trans[8][36]	= settr(200,2,37,14,14,"(run ATM(1))", 1, 2, 0);
+	trans[8][37]	= settr(201,2,38,15,15,"(run Account_validation())", 1, 2, 0);
+	trans[8][38]	= settr(202,2,39,16,16,"(run reserve_account_funds())", 1, 2, 0);
+	trans[8][39]	= settr(203,2,40,17,17,"(run reserve_ATM_cash())", 1, 2, 0);
+	trans[8][40]	= settr(204,2,41,18,18,"(run commit_transaction())", 1, 2, 0);
+	trans[8][41]	= settr(205,2,42,19,19,"(run ATM_Dispensing())", 1, 2, 0);
+	trans[8][42]	= settr(206,2,43,20,20,"(run Result_Confirmation())", 1, 2, 0);
+	trans[8][43]	= settr(207,2,44,21,21,"(run Withdraw_request(0,0,0,700))", 1, 2, 0);
+	trans[8][44]	= settr(208,2,45,22,22,"(run Withdraw_request(1,2,1,400))", 1, 2, 0);
+	trans[8][45]	= settr(209,2,46,23,23,"(run Withdraw_request(2,2,0,400))", 1, 2, 0);
+	trans[8][46]	= settr(210,2,47,24,24,"(run Withdraw_request(3,3,1,1000))", 1, 2, 0);
+	trans[8][47]	= settr(211,0,49,25,25,"(run Withdraw_request(4,4,0,400))", 1, 2, 0);
+	trans[8][49]	= settr(213,0,0,26,26,"-end-", 0, 3500, 0);
 
 	/* proctype 7: Result_Confirmation */
 
 	trans[7] = (Trans **) emalloc(19*sizeof(Trans *));
 
-	trans[7][16]	= settr(151,0,15,1,0,".(goto)", 0, 2, 0);
-	T = trans[7][15] = settr(150,0,0,0,0,"DO", 0, 2, 0);
-	    T->nxt	= settr(150,0,1,0,0,"DO", 0, 2, 0);
-	trans[7][1]	= settr(136,0,2,29,29,"dispense_result?tx,dispensed", 1, 509, 0);
-	trans[7][2]	= settr(137,0,13,30,30,"acc_id = transactions[tx].account_id", 1, 2, 0);
-	T = trans[7][13] = settr(148,0,0,0,0,"IF", 0, 2, 0);
-	T = T->nxt	= settr(148,0,3,0,0,"IF", 0, 2, 0);
-	    T->nxt	= settr(148,0,7,0,0,"IF", 0, 2, 0);
-	trans[7][3]	= settr(138,0,5,31,31,"((dispensed==1))", 0, 2, 0);
-	T = trans[ 7][5] = settr(140,2,0,0,0,"ATOMIC", 1, 2, 0);
-	T->nxt	= settr(140,2,4,0,0,"ATOMIC", 1, 2, 0);
-	trans[7][4]	= settr(139,0,15,32,32,"transactions[tx].status = COMPLETED", 1, 2, 0); /* m: 6 -> 0,15 */
+	trans[7][16]	= settr(162,0,15,1,0,".(goto)", 0, 2, 0);
+	T = trans[7][15] = settr(161,0,0,0,0,"DO", 0, 2, 0);
+	    T->nxt	= settr(161,0,1,0,0,"DO", 0, 2, 0);
+	trans[7][1]	= settr(147,0,2,27,27,"dispense_result?tx,dispensed", 1, 509, 0);
+	trans[7][2]	= settr(148,0,13,28,28,"account_id = transactions[tx].account_id", 1, 2, 0);
+	T = trans[7][13] = settr(159,0,0,0,0,"IF", 0, 2, 0);
+	T = T->nxt	= settr(159,0,3,0,0,"IF", 0, 2, 0);
+	    T->nxt	= settr(159,0,7,0,0,"IF", 0, 2, 0);
+	trans[7][3]	= settr(149,0,5,29,29,"((dispensed==1))", 0, 2, 0);
+	T = trans[ 7][5] = settr(151,2,0,0,0,"ATOMIC", 1, 2, 0);
+	T->nxt	= settr(151,2,4,0,0,"ATOMIC", 1, 2, 0);
+	trans[7][4]	= settr(150,0,15,30,30,"transactions[tx].status = COMPLETED", 1, 2, 0); /* m: 6 -> 0,15 */
 	reached7[6] = 1;
 	trans[7][6]	= settr(0,0,0,0,0,"printf('[TX %d] COMPLETED - Cash dispensed successfully\\n',tx)",0,0,0);
-	trans[7][14]	= settr(149,0,15,1,0,".(goto)", 0, 2, 0);
-	trans[7][7]	= settr(142,0,11,33,33,"((dispensed==0))", 0, 2, 0);
-	T = trans[ 7][11] = settr(146,2,0,0,0,"ATOMIC", 1, 2, 0);
-	T->nxt	= settr(146,2,8,0,0,"ATOMIC", 1, 2, 0);
-	trans[7][8]	= settr(143,0,15,34,34,"accounts[acc_id].balance = (accounts[acc_id].balance+transactions[tx].amount)", 1, 2, 0); /* m: 9 -> 0,15 */
+	trans[7][14]	= settr(160,0,15,1,0,".(goto)", 0, 2, 0);
+	trans[7][7]	= settr(153,0,11,31,31,"((dispensed==0))", 0, 2, 0);
+	T = trans[ 7][11] = settr(157,2,0,0,0,"ATOMIC", 1, 2, 0);
+	T->nxt	= settr(157,2,8,0,0,"ATOMIC", 1, 2, 0);
+	trans[7][8]	= settr(154,0,15,32,32,"accounts[account_id].balance = (accounts[account_id].balance+transactions[tx].amount)", 1, 2, 0); /* m: 9 -> 0,15 */
 	reached7[9] = 1;
 	trans[7][9]	= settr(0,0,0,0,0,"atm_cash[transactions[tx].atm_id] = (atm_cash[transactions[tx].atm_id]+transactions[tx].amount)",0,0,0);
 	trans[7][10]	= settr(0,0,0,0,0,"transactions[tx].status = REFUNDED",0,0,0);
 	trans[7][12]	= settr(0,0,0,0,0,"printf('[TX %d] REFUNDED - Cash not dispensed, balance restored\\n',tx)",0,0,0);
-	trans[7][17]	= settr(152,0,18,1,0,"break", 0, 2, 0);
-	trans[7][18]	= settr(153,0,0,35,35,"-end-", 0, 3500, 0);
+	trans[7][17]	= settr(163,0,18,1,0,"break", 0, 2, 0);
+	trans[7][18]	= settr(164,0,0,33,33,"-end-", 0, 3500, 0);
 
 	/* proctype 6: ATM_Dispensing */
 
 	trans[6] = (Trans **) emalloc(12*sizeof(Trans *));
 
-	trans[6][9]	= settr(133,0,8,1,0,".(goto)", 0, 2, 0);
-	T = trans[6][8] = settr(132,0,0,0,0,"DO", 0, 2, 0);
-	    T->nxt	= settr(132,0,1,0,0,"DO", 0, 2, 0);
-	trans[6][1]	= settr(125,0,2,36,36,"dispense_request?tx,acc_id,atm_id,amount", 1, 508, 0);
-	trans[6][2]	= settr(126,0,5,37,0,"printf('[TX %d] ATM %d: Checking dispensing result...\\n',tx,atm_id)", 0, 2, 0);
-	T = trans[6][5] = settr(129,0,0,0,0,"IF", 0, 2, 0);
-	T = T->nxt	= settr(129,0,3,0,0,"IF", 0, 2, 0);
-	    T->nxt	= settr(129,0,4,0,0,"IF", 0, 2, 0);
-	trans[6][3]	= settr(127,0,7,38,38,"dispensed = 1", 0, 2, 0);
-	trans[6][6]	= settr(130,0,7,1,0,".(goto)", 0, 2, 0);
-	trans[6][4]	= settr(128,0,7,39,39,"dispensed = 0", 0, 2, 0);
-	trans[6][7]	= settr(131,0,8,40,40,"dispense_result!tx,dispensed", 1, 9, 0);
-	trans[6][10]	= settr(134,0,11,1,0,"break", 0, 2, 0);
-	trans[6][11]	= settr(135,0,0,41,41,"-end-", 0, 3500, 0);
+	trans[6][9]	= settr(144,0,8,1,0,".(goto)", 0, 2, 0);
+	T = trans[6][8] = settr(143,0,0,0,0,"DO", 0, 2, 0);
+	    T->nxt	= settr(143,0,1,0,0,"DO", 0, 2, 0);
+	trans[6][1]	= settr(136,0,2,34,34,"dispense_request?tx,account_id,atm_id,amount", 1, 508, 0);
+	trans[6][2]	= settr(137,0,5,35,0,"printf('[TX %d] ATM %d: Checking dispensing result...\\n',tx,atm_id)", 0, 2, 0);
+	T = trans[6][5] = settr(140,0,0,0,0,"IF", 0, 2, 0);
+	T = T->nxt	= settr(140,0,3,0,0,"IF", 0, 2, 0);
+	    T->nxt	= settr(140,0,4,0,0,"IF", 0, 2, 0);
+	trans[6][3]	= settr(138,0,7,36,36,"dispensed = 1", 0, 2, 0);
+	trans[6][6]	= settr(141,0,7,1,0,".(goto)", 0, 2, 0);
+	trans[6][4]	= settr(139,0,7,37,37,"dispensed = 0", 0, 2, 0);
+	trans[6][7]	= settr(142,0,8,38,38,"dispense_result!tx,dispensed", 1, 9, 0);
+	trans[6][10]	= settr(145,0,11,1,0,"break", 0, 2, 0);
+	trans[6][11]	= settr(146,0,0,39,39,"-end-", 0, 3500, 0);
 
 	/* proctype 5: commit_transaction */
 
-	trans[5] = (Trans **) emalloc(14*sizeof(Trans *));
+	trans[5] = (Trans **) emalloc(22*sizeof(Trans *));
 
-	trans[5][11]	= settr(122,0,10,1,0,".(goto)", 0, 2, 0);
-	T = trans[5][10] = settr(121,0,0,0,0,"DO", 0, 2, 0);
-	    T->nxt	= settr(121,0,1,0,0,"DO", 0, 2, 0);
-	trans[5][1]	= settr(112,0,9,42,42,"transaction_reserve?tx,acc_id,atm_id,amount", 1, 507, 0);
-	T = trans[ 5][9] = settr(120,2,0,0,0,"ATOMIC", 1, 2, 0);
-	T->nxt	= settr(120,2,7,0,0,"ATOMIC", 1, 8, 0);
-	T = trans[5][7] = settr(118,2,0,0,0,"IF", 1, 8, 0);
-	T = T->nxt	= settr(118,2,2,0,0,"IF", 1, 8, 0);
-	    T->nxt	= settr(118,2,4,0,0,"IF", 1, 8, 0);
-	trans[5][2]	= settr(113,2,3,43,43,"transactions[tx].status = COMMITTED", 1, 8, 0);
-	trans[5][3]	= settr(114,2,8,44,44,"dispense_request!tx,acc_id,atm_id,amount", 1, 8, 0);
-	trans[5][8]	= settr(119,0,10,45,45,".(goto)", 1, 8, 0);
-	trans[5][4]	= settr(115,0,10,46,46,"accounts[acc_id].reserved = (accounts[acc_id].reserved-amount)", 1, 8, 0); /* m: 5 -> 0,10 */
-	reached5[5] = 1;
-	trans[5][5]	= settr(0,0,0,0,0,"reserved_cash[atm_id] = (reserved_cash[atm_id]-amount)",0,0,0);
-	trans[5][6]	= settr(0,0,0,0,0,"transactions[tx].status = CANCELLED",0,0,0);
-	trans[5][12]	= settr(123,0,13,1,0,"break", 0, 2, 0);
-	trans[5][13]	= settr(124,0,0,47,47,"-end-", 0, 3500, 0);
+	trans[5][19]	= settr(133,0,18,1,0,".(goto)", 0, 2, 0);
+	T = trans[5][18] = settr(132,0,0,0,0,"DO", 0, 2, 0);
+	    T->nxt	= settr(132,0,1,0,0,"DO", 0, 2, 0);
+	trans[5][1]	= settr(115,0,16,40,40,"transaction_reserve?tx,account_id,atm_id,amount", 1, 507, 0);
+	T = trans[5][16] = settr(130,0,0,0,0,"IF", 0, 2, 0);
+	T = T->nxt	= settr(130,0,7,0,0,"IF", 0, 2, 0);
+	    T->nxt	= settr(130,0,11,0,0,"IF", 0, 2, 0);
+	T = trans[ 5][7] = settr(121,2,0,0,0,"ATOMIC", 1, 2, 0);
+	T->nxt	= settr(121,2,2,0,0,"ATOMIC", 1, 2, 0);
+	trans[5][2]	= settr(116,4,9,41,41,"accounts[account_id].reserved = (accounts[account_id].reserved-amount)", 1, 2, 0); /* m: 3 -> 0,9 */
+	reached5[3] = 1;
+	trans[5][3]	= settr(0,0,0,0,0,"accounts[account_id].balance = (accounts[account_id].balance-amount)",0,0,0);
+	trans[5][4]	= settr(0,0,0,0,0,"reserved_cash[atm_id] = (reserved_cash[atm_id]-amount)",0,0,0);
+	trans[5][5]	= settr(0,0,0,0,0,"atm_cash[atm_id] = (atm_cash[atm_id]-amount)",0,0,0);
+	trans[5][6]	= settr(0,0,0,0,0,"transactions[tx].status = COMMITTED",0,0,0);
+	T = trans[ 5][9] = settr(123,0,0,0,0,"sub-sequence", 0, 2, 0);
+	T->nxt	= settr(123,0,8,0,0,"sub-sequence", 0, 2, 0);
+	trans[5][8]	= settr(122,0,10,42,0,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 2, 0);
+	trans[5][10]	= settr(124,0,18,43,43,"dispense_request!tx,account_id,atm_id,amount", 1, 8, 0);
+	trans[5][17]	= settr(131,0,18,1,0,".(goto)", 0, 2, 0);
+	trans[5][11]	= settr(125,0,12,44,44,"accounts[account_id].reserved = (accounts[account_id].reserved-amount)", 1, 2, 0);
+	trans[5][12]	= settr(126,0,13,45,45,"reserved_cash[atm_id] = (reserved_cash[atm_id]-amount)", 1, 2, 0);
+	trans[5][13]	= settr(127,0,15,46,46,"transactions[tx].status = CANCELLED", 1, 2, 0);
+	T = trans[ 5][15] = settr(129,0,0,0,0,"sub-sequence", 0, 2, 0);
+	T->nxt	= settr(129,0,14,0,0,"sub-sequence", 0, 2, 0);
+	trans[5][14]	= settr(128,0,18,47,0,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 2, 0);
+	trans[5][20]	= settr(134,0,21,1,0,"break", 0, 2, 0);
+	trans[5][21]	= settr(135,0,0,48,48,"-end-", 0, 3500, 0);
 
 	/* proctype 4: reserve_ATM_cash */
 
-	trans[4] = (Trans **) emalloc(24*sizeof(Trans *));
+	trans[4] = (Trans **) emalloc(28*sizeof(Trans *));
 
-	trans[4][21]	= settr(109,0,20,1,0,".(goto)", 0, 2, 0);
-	T = trans[4][20] = settr(108,0,0,0,0,"DO", 0, 2, 0);
-	    T->nxt	= settr(108,0,1,0,0,"DO", 0, 2, 0);
-	trans[4][1]	= settr(89,0,13,48,48,"reserve_cash?tx,acc_id,atm_id,amount", 1, 506, 0);
-	T = trans[ 4][13] = settr(101,2,0,0,0,"ATOMIC", 1, 2, 0);
-	T->nxt	= settr(101,2,11,0,0,"ATOMIC", 1, 2, 0);
-	T = trans[4][11] = settr(99,2,0,0,0,"IF", 1, 2, 0);
-	T = T->nxt	= settr(99,2,2,0,0,"IF", 1, 2, 0);
-	    T->nxt	= settr(99,2,6,0,0,"IF", 1, 2, 0);
-	trans[4][2]	= settr(90,4,18,49,49,"((amount<=(atm_cash[atm_id]-reserved_cash[atm_id])))", 1, 2, 0); /* m: 3 -> 18,0 */
+	trans[4][25]	= settr(112,0,24,1,0,".(goto)", 0, 2, 0);
+	T = trans[4][24] = settr(111,0,0,0,0,"DO", 0, 2, 0);
+	    T->nxt	= settr(111,0,1,0,0,"DO", 0, 2, 0);
+	trans[4][1]	= settr(88,0,9,49,49,"reserve_cash?tx,account_id,atm_id,amount", 1, 506, 0);
+	T = trans[ 4][9] = settr(96,2,0,0,0,"ATOMIC", 1, 2, 0);
+	T->nxt	= settr(96,2,7,0,0,"ATOMIC", 1, 2, 0);
+	T = trans[4][7] = settr(94,2,0,0,0,"IF", 1, 2, 0);
+	T = T->nxt	= settr(94,2,2,0,0,"IF", 1, 2, 0);
+	    T->nxt	= settr(94,2,5,0,0,"IF", 1, 2, 0);
+	trans[4][2]	= settr(89,4,22,50,50,"((amount<=(atm_cash[atm_id]-reserved_cash[atm_id])))", 1, 2, 0); /* m: 3 -> 22,0 */
 	reached4[3] = 1;
 	trans[4][3]	= settr(0,0,0,0,0,"reserved_cash[atm_id] = (reserved_cash[atm_id]+amount)",0,0,0);
-	trans[4][4]	= settr(0,0,0,0,0,"transactions[tx].status = RESERVED",0,0,0);
-	trans[4][5]	= settr(0,0,0,0,0,"success = 1",0,0,0);
-	trans[4][12]	= settr(100,0,18,50,50,".(goto)", 1, 2, 0);
-	trans[4][6]	= settr(94,2,7,2,0,"else", 1, 2, 0);
-	trans[4][7]	= settr(95,4,18,51,51,"accounts[acc_id].reserved = (accounts[acc_id].reserved-amount)", 1, 2, 0); /* m: 8 -> 0,18 */
+	trans[4][4]	= settr(0,0,0,0,0,"success = 1",0,0,0);
+	trans[4][8]	= settr(95,0,22,51,51,".(goto)", 1, 2, 0);
+	trans[4][5]	= settr(92,2,6,2,0,"else", 1, 2, 0);
+	trans[4][6]	= settr(93,4,22,52,52,"success = 0", 1, 2, 0); /* m: 8 -> 0,22 */
 	reached4[8] = 1;
-	trans[4][8]	= settr(0,0,0,0,0,"transactions[tx].status = REJECTED",0,0,0);
-	trans[4][9]	= settr(0,0,0,0,0,"transactions[tx].reason = INSUFFICIENT_CASH",0,0,0);
-	trans[4][10]	= settr(0,0,0,0,0,"success = 0",0,0,0);
-	T = trans[4][18] = settr(106,0,0,0,0,"IF", 0, 2, 0);
-	T = T->nxt	= settr(106,0,14,0,0,"IF", 0, 2, 0);
-	    T->nxt	= settr(106,0,16,0,0,"IF", 0, 2, 0);
-	trans[4][14]	= settr(102,0,15,52,52,"(success)", 0, 2, 0);
-	trans[4][15]	= settr(103,0,20,53,53,"transaction_reserve!tx,acc_id,atm_id,amount", 1, 7, 0);
-	trans[4][19]	= settr(107,0,20,1,0,".(goto)", 0, 2, 0);
-	trans[4][16]	= settr(104,0,17,2,0,"else", 0, 2, 0);
-	trans[4][17]	= settr(105,0,20,1,0,"(1)", 0, 2, 0);
-	trans[4][22]	= settr(110,0,23,1,0,"break", 0, 2, 0);
-	trans[4][23]	= settr(111,0,0,54,54,"-end-", 0, 3500, 0);
+	T = trans[4][22] = settr(109,0,0,0,0,"IF", 0, 2, 0);
+	T = T->nxt	= settr(109,0,10,0,0,"IF", 0, 2, 0);
+	    T->nxt	= settr(109,0,15,0,0,"IF", 0, 2, 0);
+	trans[4][10]	= settr(97,0,11,53,53,"(success)", 0, 2, 0);
+	trans[4][11]	= settr(98,0,13,54,54,"transactions[tx].status = RESERVED", 1, 2, 0);
+	T = trans[ 4][13] = settr(100,0,0,0,0,"sub-sequence", 0, 2, 0);
+	T->nxt	= settr(100,0,12,0,0,"sub-sequence", 0, 2, 0);
+	trans[4][12]	= settr(99,0,14,55,0,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 2, 0);
+	trans[4][14]	= settr(101,0,24,56,56,"transaction_reserve!tx,account_id,atm_id,amount", 1, 7, 0);
+	trans[4][23]	= settr(110,0,24,1,0,".(goto)", 0, 2, 0);
+	trans[4][15]	= settr(102,0,16,2,0,"else", 0, 2, 0);
+	trans[4][16]	= settr(103,0,17,57,57,"accounts[account_id].reserved = (accounts[account_id].reserved-amount)", 1, 2, 0);
+	trans[4][17]	= settr(104,0,18,58,58,"transactions[tx].status = REJECTED", 1, 2, 0);
+	trans[4][18]	= settr(105,0,20,59,59,"transactions[tx].reason = INSUFFICIENT_CASH", 1, 2, 0);
+	T = trans[ 4][20] = settr(107,0,0,0,0,"sub-sequence", 0, 2, 0);
+	T->nxt	= settr(107,0,19,0,0,"sub-sequence", 0, 2, 0);
+	trans[4][19]	= settr(106,0,21,60,0,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 2, 0);
+	trans[4][21]	= settr(108,0,24,61,0,"printf('[TX %d] Released account funds\\n',tx)", 0, 2, 0);
+	trans[4][26]	= settr(113,0,27,1,0,"break", 0, 2, 0);
+	trans[4][27]	= settr(114,0,0,62,62,"-end-", 0, 3500, 0);
 
 	/* proctype 3: reserve_account_funds */
 
-	trans[3] = (Trans **) emalloc(22*sizeof(Trans *));
+	trans[3] = (Trans **) emalloc(24*sizeof(Trans *));
 
-	trans[3][19]	= settr(86,0,18,1,0,".(goto)", 0, 2, 0);
-	T = trans[3][18] = settr(85,0,0,0,0,"DO", 0, 2, 0);
-	    T->nxt	= settr(85,0,1,0,0,"DO", 0, 2, 0);
-	trans[3][1]	= settr(68,0,11,55,55,"pending_request?tx,acc_id,atm_id,amount", 1, 505, 0);
-	T = trans[ 3][11] = settr(78,2,0,0,0,"ATOMIC", 1, 2, 0);
-	T->nxt	= settr(78,2,9,0,0,"ATOMIC", 1, 2, 0);
-	T = trans[3][9] = settr(76,2,0,0,0,"IF", 1, 2, 0);
-	T = T->nxt	= settr(76,2,2,0,0,"IF", 1, 2, 0);
-	    T->nxt	= settr(76,2,5,0,0,"IF", 1, 2, 0);
-	trans[3][2]	= settr(69,4,16,56,56,"((amount<=(accounts[acc_id].balance-accounts[acc_id].reserved)))", 1, 2, 0); /* m: 3 -> 16,0 */
+	trans[3][21]	= settr(85,0,20,1,0,".(goto)", 0, 2, 0);
+	T = trans[3][20] = settr(84,0,0,0,0,"DO", 0, 2, 0);
+	    T->nxt	= settr(84,0,1,0,0,"DO", 0, 2, 0);
+	trans[3][1]	= settr(65,0,9,63,63,"pending_request?tx,account_id,atm_id,amount", 1, 505, 0);
+	T = trans[ 3][9] = settr(73,2,0,0,0,"ATOMIC", 1, 2, 0);
+	T->nxt	= settr(73,2,7,0,0,"ATOMIC", 1, 2, 0);
+	T = trans[3][7] = settr(71,2,0,0,0,"IF", 1, 2, 0);
+	T = T->nxt	= settr(71,2,2,0,0,"IF", 1, 2, 0);
+	    T->nxt	= settr(71,2,5,0,0,"IF", 1, 2, 0);
+	trans[3][2]	= settr(66,4,18,64,64,"((amount<=(accounts[account_id].balance-accounts[account_id].reserved)))", 1, 2, 0); /* m: 3 -> 18,0 */
 	reached3[3] = 1;
-	trans[3][3]	= settr(0,0,0,0,0,"accounts[acc_id].reserved = (accounts[acc_id].reserved+amount)",0,0,0);
+	trans[3][3]	= settr(0,0,0,0,0,"accounts[account_id].reserved = (accounts[account_id].reserved+amount)",0,0,0);
 	trans[3][4]	= settr(0,0,0,0,0,"success = 1",0,0,0);
-	trans[3][10]	= settr(77,0,16,57,57,".(goto)", 1, 2, 0);
-	trans[3][5]	= settr(72,2,6,2,0,"else", 1, 2, 0);
-	trans[3][6]	= settr(73,4,16,58,58,"transactions[tx].status = REJECTED", 1, 2, 0); /* m: 7 -> 0,16 */
-	reached3[7] = 1;
-	trans[3][7]	= settr(0,0,0,0,0,"transactions[tx].reason = INSUFFICIENT_FUNDS",0,0,0);
-	trans[3][8]	= settr(0,0,0,0,0,"success = 0",0,0,0);
-	T = trans[3][16] = settr(83,0,0,0,0,"IF", 0, 2, 0);
-	T = T->nxt	= settr(83,0,12,0,0,"IF", 0, 2, 0);
-	    T->nxt	= settr(83,0,14,0,0,"IF", 0, 2, 0);
-	trans[3][12]	= settr(79,0,13,59,59,"(success)", 0, 2, 0);
-	trans[3][13]	= settr(80,0,18,60,60,"reserve_cash!tx,acc_id,atm_id,amount", 1, 6, 0);
-	trans[3][17]	= settr(84,0,18,1,0,".(goto)", 0, 2, 0);
-	trans[3][14]	= settr(81,0,15,2,0,"else", 0, 2, 0);
-	trans[3][15]	= settr(82,0,18,1,0,"(1)", 0, 2, 0);
-	trans[3][20]	= settr(87,0,21,1,0,"break", 0, 2, 0);
-	trans[3][21]	= settr(88,0,0,61,61,"-end-", 0, 3500, 0);
+	trans[3][8]	= settr(72,0,18,65,65,".(goto)", 1, 2, 0);
+	trans[3][5]	= settr(69,2,6,2,0,"else", 1, 2, 0);
+	trans[3][6]	= settr(70,4,18,66,66,"success = 0", 1, 2, 0); /* m: 8 -> 0,18 */
+	reached3[8] = 1;
+	T = trans[3][18] = settr(82,0,0,0,0,"IF", 0, 2, 0);
+	T = T->nxt	= settr(82,0,10,0,0,"IF", 0, 2, 0);
+	    T->nxt	= settr(82,0,13,0,0,"IF", 0, 2, 0);
+	trans[3][10]	= settr(74,0,12,67,67,"(success)", 0, 2, 0); /* m: 11 -> 12,0 */
+	reached3[11] = 1;
+	trans[3][11]	= settr(0,0,0,0,0,"printf('[TX %d] Account funds reserved\\n',tx)",0,0,0);
+	trans[3][12]	= settr(76,0,20,68,68,"reserve_cash!tx,account_id,atm_id,amount", 1, 6, 0);
+	trans[3][19]	= settr(83,0,20,1,0,".(goto)", 0, 2, 0);
+	trans[3][13]	= settr(77,0,14,2,0,"else", 0, 2, 0);
+	trans[3][14]	= settr(78,0,15,69,69,"transactions[tx].status = REJECTED", 1, 2, 0);
+	trans[3][15]	= settr(79,0,17,70,70,"transactions[tx].reason = INSUFFICIENT_FUNDS", 1, 2, 0);
+	T = trans[ 3][17] = settr(81,0,0,0,0,"sub-sequence", 0, 2, 0);
+	T->nxt	= settr(81,0,16,0,0,"sub-sequence", 0, 2, 0);
+	trans[3][16]	= settr(80,0,20,71,0,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 2, 0);
+	trans[3][22]	= settr(86,0,23,1,0,"break", 0, 2, 0);
+	trans[3][23]	= settr(87,0,0,72,72,"-end-", 0, 3500, 0);
 
 	/* proctype 2: Account_validation */
 
-	trans[2] = (Trans **) emalloc(50*sizeof(Trans *));
+	trans[2] = (Trans **) emalloc(47*sizeof(Trans *));
 
-	trans[2][47]	= settr(65,0,46,1,0,".(goto)", 0, 2, 0);
-	T = trans[2][46] = settr(64,0,0,0,0,"DO", 0, 2, 0);
-	    T->nxt	= settr(64,0,1,0,0,"DO", 0, 2, 0);
-	trans[2][1]	= settr(19,0,45,62,62,"bank_request?tx,account_id,atm_id,amount", 1, 504, 0);
-	T = trans[ 2][45] = settr(63,2,0,0,0,"ATOMIC", 1, 2, 0);
-	T->nxt	= settr(63,2,2,0,0,"ATOMIC", 1, 5, 0);
-	trans[2][2]	= settr(20,2,5,63,63,"transactions[tx].status = PENDING", 1, 5, 0); /* m: 3 -> 0,5 */
-	reached2[3] = 1;
-	trans[2][3]	= settr(0,0,0,0,0,"printf('[TX %d] Bank received request; validation started\\n',tx)",0,0,0);
-	T = trans[ 2][5] = settr(23,0,0,0,0,"sub-sequence", 1, 5, 0);
-	T->nxt	= settr(23,0,4,0,0,"sub-sequence", 1, 5, 0);
-	trans[2][4]	= settr(22,2,28,64,0,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 5, 0);
-	T = trans[2][28] = settr(46,2,0,0,0,"IF", 1, 5, 0);
-	T = T->nxt	= settr(46,2,6,0,0,"IF", 1, 5, 0);
-	    T->nxt	= settr(46,2,8,0,0,"IF", 1, 5, 0);
-	trans[2][6]	= settr(24,2,42,65,65,"((account_id>=7))", 1, 5, 0); /* m: 7 -> 42,0 */
-	reached2[7] = 1;
-	trans[2][7]	= settr(0,0,0,0,0,"transactions[tx].reason = INVALID_ACCOUNT",0,0,0);
-	trans[2][29]	= settr(47,2,42,1,0,".(goto)", 1, 5, 0);
-	trans[2][8]	= settr(26,2,9,2,0,"else", 1, 5, 0);
-	trans[2][9]	= settr(27,2,26,66,0,"printf('[TX %d] owner=%e balance=%d reserved=%d ATM_cash=%d ATM_reserved=%d\\n',tx,accounts[account_id].owner,accounts[account_id].balance,accounts[account_id].reserved,atm_cash[atm_id],reserved_cash[atm_id])", 1, 5, 0);
-	T = trans[2][26] = settr(44,2,0,0,0,"IF", 1, 5, 0);
-	T = T->nxt	= settr(44,2,10,0,0,"IF", 1, 5, 0);
-	T = T->nxt	= settr(44,2,12,0,0,"IF", 1, 5, 0);
-	    T->nxt	= settr(44,2,14,0,0,"IF", 1, 5, 0);
-	trans[2][10]	= settr(28,2,42,67,67,"((amount<=0))", 1, 5, 0); /* m: 11 -> 42,0 */
-	reached2[11] = 1;
-	trans[2][11]	= settr(0,0,0,0,0,"transactions[tx].reason = INVALID_AMOUNT",0,0,0);
-	trans[2][27]	= settr(45,2,42,1,0,".(goto)", 1, 5, 0);
-	trans[2][12]	= settr(30,2,42,68,68,"((amount>1000))", 1, 5, 0); /* m: 13 -> 42,0 */
-	reached2[13] = 1;
-	trans[2][13]	= settr(0,0,0,0,0,"transactions[tx].reason = LIMIT_EXCEEDED",0,0,0);
-	trans[2][14]	= settr(32,2,24,2,0,"else", 1, 5, 0);
-	T = trans[2][24] = settr(42,2,0,0,0,"IF", 1, 5, 0);
-	T = T->nxt	= settr(42,2,15,0,0,"IF", 1, 5, 0);
-	    T->nxt	= settr(42,2,17,0,0,"IF", 1, 5, 0);
-	trans[2][15]	= settr(33,2,42,69,69,"((amount>(accounts[account_id].balance-accounts[account_id].reserved)))", 1, 5, 0); /* m: 16 -> 42,0 */
-	reached2[16] = 1;
-	trans[2][16]	= settr(0,0,0,0,0,"transactions[tx].reason = INSUFFICIENT_FUNDS",0,0,0);
-	trans[2][25]	= settr(43,2,42,1,0,".(goto)", 1, 5, 0);
-	trans[2][17]	= settr(35,2,22,2,0,"else", 1, 5, 0);
-	T = trans[2][22] = settr(40,2,0,0,0,"IF", 1, 5, 0);
-	T = T->nxt	= settr(40,2,18,0,0,"IF", 1, 5, 0);
-	    T->nxt	= settr(40,2,20,0,0,"IF", 1, 5, 0);
-	trans[2][18]	= settr(36,2,42,70,70,"((amount>(atm_cash[atm_id]-reserved_cash[atm_id])))", 1, 5, 0); /* m: 19 -> 42,0 */
-	reached2[19] = 1;
-	trans[2][19]	= settr(0,0,0,0,0,"transactions[tx].reason = INSUFFICIENT_CASH",0,0,0);
-	trans[2][23]	= settr(41,2,42,1,0,".(goto)", 1, 5, 0);
-	trans[2][20]	= settr(38,2,21,2,0,"else", 1, 5, 0);
-	trans[2][21]	= settr(39,2,42,71,71,"transactions[tx].reason = VALIDATED", 1, 5, 0);
-	T = trans[2][42] = settr(60,2,0,0,0,"IF", 1, 5, 0);
-	T = T->nxt	= settr(60,2,30,0,0,"IF", 1, 5, 0);
-	    T->nxt	= settr(60,2,38,0,0,"IF", 1, 5, 0);
-	trans[2][30]	= settr(48,2,34,72,72,"((transactions[tx].reason==VALIDATED))", 1, 5, 0); /* m: 31 -> 34,0 */
-	reached2[31] = 1;
-	trans[2][31]	= settr(0,0,0,0,0,"assert(((amount>0)&&(amount<=1000)))",0,0,0);
-	trans[2][32]	= settr(0,0,0,0,0,"assert((amount<=(accounts[account_id].balance-accounts[account_id].reserved)))",0,0,0);
-	trans[2][33]	= settr(0,0,0,0,0,"assert((amount<=(atm_cash[atm_id]-reserved_cash[atm_id])))",0,0,0);
-	trans[2][34]	= settr(52,2,36,73,73,"pending_request!tx,account_id,atm_id,amount", 1, 5, 0);
-	T = trans[ 2][36] = settr(54,0,0,0,0,"sub-sequence", 1, 5, 0);
-	T->nxt	= settr(54,0,35,0,0,"sub-sequence", 1, 5, 0);
-	trans[2][35]	= settr(53,0,46,74,74,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 5, 0); /* m: 37 -> 0,46 */
-	reached2[37] = 1;
-	trans[2][37]	= settr(0,0,0,0,0,"printf('[TX %d] Queued for reservation; balance and cash unchanged\\n',tx)",0,0,0);
-	trans[2][43]	= settr(61,0,46,75,75,".(goto)", 1, 5, 0); /* m: 44 -> 0,46 */
-	reached2[44] = 1;
-	trans[2][38]	= settr(56,2,39,2,0,"else", 1, 5, 0);
-	trans[2][39]	= settr(57,2,41,76,76,"transactions[tx].status = REJECTED", 1, 5, 0);
-	T = trans[ 2][41] = settr(59,0,0,0,0,"sub-sequence", 1, 5, 0);
-	T->nxt	= settr(59,0,40,0,0,"sub-sequence", 1, 5, 0);
-	trans[2][40]	= settr(58,0,46,77,77,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 5, 0); /* m: 43 -> 0,46 */
-	reached2[43] = 1;
-	trans[2][44]	= settr(0,0,0,0,0,"checked_count = (checked_count+1)",0,0,0);
-	trans[2][48]	= settr(66,0,49,1,0,"break", 0, 2, 0);
-	trans[2][49]	= settr(67,0,0,78,78,"-end-", 0, 3500, 0);
+	trans[2][44]	= settr(62,0,43,1,0,".(goto)", 0, 2, 0);
+	T = trans[2][43] = settr(61,0,0,0,0,"DO", 0, 2, 0);
+	    T->nxt	= settr(61,0,1,0,0,"DO", 0, 2, 0);
+	trans[2][1]	= settr(19,0,2,73,73,"bank_request?tx,account_id,atm_id,amount", 1, 504, 0);
+	trans[2][2]	= settr(20,0,3,74,74,"transactions[tx].status = PENDING", 1, 2, 0);
+	trans[2][3]	= settr(21,0,5,75,0,"printf('[TX %d] Bank received request; validation started\\n',tx)", 0, 2, 0);
+	T = trans[ 2][5] = settr(23,0,0,0,0,"sub-sequence", 0, 2, 0);
+	T->nxt	= settr(23,0,4,0,0,"sub-sequence", 0, 2, 0);
+	trans[2][4]	= settr(22,0,28,76,0,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 2, 0);
+	T = trans[2][28] = settr(46,0,0,0,0,"IF", 0, 2, 0);
+	T = T->nxt	= settr(46,0,6,0,0,"IF", 0, 2, 0);
+	    T->nxt	= settr(46,0,8,0,0,"IF", 0, 2, 0);
+	trans[2][6]	= settr(24,0,7,77,0,"((account_id>=7))", 0, 2, 0);
+	trans[2][7]	= settr(25,0,40,78,78,"transactions[tx].reason = INVALID_ACCOUNT", 1, 2, 0);
+	trans[2][29]	= settr(47,0,40,1,0,".(goto)", 0, 2, 0);
+	trans[2][8]	= settr(26,0,9,2,0,"else", 0, 2, 0);
+	trans[2][9]	= settr(27,0,26,79,0,"printf('[TX %d] owner=%e balance=%d reserved=%d ATM_cash=%d ATM_reserved=%d\\n',tx,accounts[account_id].owner,accounts[account_id].balance,accounts[account_id].reserved,atm_cash[atm_id],reserved_cash[atm_id])", 1, 2, 0);
+	T = trans[2][26] = settr(44,0,0,0,0,"IF", 0, 2, 0);
+	T = T->nxt	= settr(44,0,10,0,0,"IF", 0, 2, 0);
+	T = T->nxt	= settr(44,0,12,0,0,"IF", 0, 2, 0);
+	    T->nxt	= settr(44,0,14,0,0,"IF", 0, 2, 0);
+	trans[2][10]	= settr(28,0,11,80,0,"((amount<=0))", 0, 2, 0);
+	trans[2][11]	= settr(29,0,40,81,81,"transactions[tx].reason = INVALID_AMOUNT", 1, 2, 0);
+	trans[2][27]	= settr(45,0,40,1,0,".(goto)", 0, 2, 0);
+	trans[2][12]	= settr(30,0,13,82,0,"((amount>1000))", 0, 2, 0);
+	trans[2][13]	= settr(31,0,40,83,83,"transactions[tx].reason = LIMIT_EXCEEDED", 1, 2, 0);
+	trans[2][14]	= settr(32,0,24,2,0,"else", 0, 2, 0);
+	T = trans[2][24] = settr(42,0,0,0,0,"IF", 0, 2, 0);
+	T = T->nxt	= settr(42,0,15,0,0,"IF", 0, 2, 0);
+	    T->nxt	= settr(42,0,17,0,0,"IF", 0, 2, 0);
+	trans[2][15]	= settr(33,0,16,84,0,"((amount>(accounts[account_id].balance-accounts[account_id].reserved)))", 1, 2, 0);
+	trans[2][16]	= settr(34,0,40,85,85,"transactions[tx].reason = INSUFFICIENT_FUNDS", 1, 2, 0);
+	trans[2][25]	= settr(43,0,40,1,0,".(goto)", 0, 2, 0);
+	trans[2][17]	= settr(35,0,22,2,0,"else", 0, 2, 0);
+	T = trans[2][22] = settr(40,0,0,0,0,"IF", 0, 2, 0);
+	T = T->nxt	= settr(40,0,18,0,0,"IF", 0, 2, 0);
+	    T->nxt	= settr(40,0,20,0,0,"IF", 0, 2, 0);
+	trans[2][18]	= settr(36,0,19,86,0,"((amount>(atm_cash[atm_id]-reserved_cash[atm_id])))", 1, 2, 0);
+	trans[2][19]	= settr(37,0,40,87,87,"transactions[tx].reason = INSUFFICIENT_CASH", 1, 2, 0);
+	trans[2][23]	= settr(41,0,40,1,0,".(goto)", 0, 2, 0);
+	trans[2][20]	= settr(38,0,21,2,0,"else", 0, 2, 0);
+	trans[2][21]	= settr(39,0,40,88,88,"transactions[tx].reason = VALIDATED", 1, 2, 0);
+	T = trans[2][40] = settr(58,0,0,0,0,"IF", 0, 2, 0);
+	T = T->nxt	= settr(58,0,30,0,0,"IF", 0, 2, 0);
+	    T->nxt	= settr(58,0,36,0,0,"IF", 0, 2, 0);
+	trans[2][30]	= settr(48,0,31,89,0,"((transactions[tx].reason==VALIDATED))", 1, 2, 0);
+	trans[2][31]	= settr(49,0,32,90,0,"assert(((amount>0)&&(amount<=1000)))", 0, 2, 0);
+	trans[2][32]	= settr(50,0,34,91,91,"pending_request!tx,account_id,atm_id,amount", 1, 5, 0);
+	T = trans[ 2][34] = settr(52,0,0,0,0,"sub-sequence", 0, 2, 0);
+	T->nxt	= settr(52,0,33,0,0,"sub-sequence", 0, 2, 0);
+	trans[2][33]	= settr(51,0,35,92,0,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 2, 0);
+	trans[2][35]	= settr(53,0,42,93,0,"printf('[TX %d] Queued for reservation; balance and cash unchanged\\n',tx)", 0, 2, 0);
+	trans[2][41]	= settr(59,0,42,1,0,".(goto)", 0, 2, 0);
+	trans[2][36]	= settr(54,0,37,2,0,"else", 0, 2, 0);
+	trans[2][37]	= settr(55,0,39,94,94,"transactions[tx].status = REJECTED", 1, 2, 0);
+	T = trans[ 2][39] = settr(57,0,0,0,0,"sub-sequence", 0, 2, 0);
+	T->nxt	= settr(57,0,38,0,0,"sub-sequence", 0, 2, 0);
+	trans[2][38]	= settr(56,0,42,95,0,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 2, 0);
+	trans[2][42]	= settr(60,0,43,96,96,"checked_count = (checked_count+1)", 1, 2, 0);
+	trans[2][45]	= settr(63,0,46,1,0,"break", 0, 2, 0);
+	trans[2][46]	= settr(64,0,0,97,97,"-end-", 0, 3500, 0);
 
 	/* proctype 1: ATM */
 
@@ -369,11 +373,11 @@ settable(void)
 	trans[1][5]	= settr(16,0,4,1,0,".(goto)", 0, 2, 0);
 	T = trans[1][4] = settr(15,0,0,0,0,"DO", 0, 2, 0);
 	    T->nxt	= settr(15,0,1,0,0,"DO", 0, 2, 0);
-	trans[1][1]	= settr(12,0,2,79,79,"atm_request[id]?tx,account_id,atm_id,amount", 1, 503, 0);
-	trans[1][2]	= settr(13,0,3,80,0,"printf('[TX %d] ATM %d received request; forwarding to bank\\n',tx,id)", 0, 2, 0);
-	trans[1][3]	= settr(14,0,4,81,81,"bank_request!tx,account_id,atm_id,amount", 1, 4, 0);
+	trans[1][1]	= settr(12,0,2,98,98,"atm_request[id]?tx,account_id,atm_id,amount", 1, 503, 0);
+	trans[1][2]	= settr(13,0,3,99,0,"printf('[TX %d] ATM %d received request; forwarding to bank\\n',tx,id)", 0, 2, 0);
+	trans[1][3]	= settr(14,0,4,100,100,"bank_request!tx,account_id,atm_id,amount", 1, 4, 0);
 	trans[1][6]	= settr(17,0,7,1,0,"break", 0, 2, 0);
-	trans[1][7]	= settr(18,0,0,82,82,"-end-", 0, 3500, 0);
+	trans[1][7]	= settr(18,0,0,101,101,"-end-", 0, 3500, 0);
 
 	/* proctype 0: Withdraw_request */
 
@@ -381,7 +385,7 @@ settable(void)
 
 	T = trans[ 0][10] = settr(9,2,0,0,0,"ATOMIC", 1, 2, 0);
 	T->nxt	= settr(9,2,1,0,0,"ATOMIC", 1, 2, 0);
-	trans[0][1]	= settr(0,2,9,83,83,"assert((tx<7))", 1, 2, 0); /* m: 2 -> 0,9 */
+	trans[0][1]	= settr(0,2,9,102,102,"assert((tx<7))", 1, 2, 0); /* m: 2 -> 0,9 */
 	reached0[2] = 1;
 	trans[0][2]	= settr(0,0,0,0,0,"assert((atm_id<2))",0,0,0);
 	trans[0][3]	= settr(0,0,0,0,0,"transactions[tx].account_id = account_id",0,0,0);
@@ -391,9 +395,9 @@ settable(void)
 	trans[0][7]	= settr(0,0,0,0,0,"transactions[tx].reason = NONE",0,0,0);
 	T = trans[ 0][9] = settr(8,0,0,0,0,"sub-sequence", 1, 2, 0);
 	T->nxt	= settr(8,0,8,0,0,"sub-sequence", 1, 2, 0);
-	trans[0][8]	= settr(7,0,11,84,0,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 2, 0);
-	trans[0][11]	= settr(10,0,12,85,85,"atm_request[atm_id]!tx,account_id,atm_id,amount", 1, 3, 0);
-	trans[0][12]	= settr(11,0,0,86,86,"-end-", 0, 3500, 0);
+	trans[0][8]	= settr(7,0,11,103,0,"printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)", 1, 2, 0);
+	trans[0][11]	= settr(10,0,12,104,104,"atm_request[atm_id]!tx,account_id,atm_id,amount", 1, 3, 0);
+	trans[0][12]	= settr(11,0,0,105,105,"-end-", 0, 3500, 0);
 	/* np_ demon: */
 	trans[_NP_] = (Trans **) emalloc(3*sizeof(Trans *));
 	T = trans[_NP_][0] = settr(9997,0,1,_T5,0,"(np_)", 1,2,0);

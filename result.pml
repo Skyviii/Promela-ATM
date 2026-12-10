@@ -1,12 +1,12 @@
 chan dispense_result     = [0] of { byte, bool };
 proctype ATM_Dispensing()
 {
-    byte tx, acc_id, atm_id;
+    byte tx, account_id, atm_id;
     int amount;
     bool dispensed;
 
     do
-    :: dispense_request ? tx, acc_id, atm_id, amount ->
+    :: dispense_request ? tx, account_id, atm_id, amount ->
 
         printf("[TX %d] ATM %d: Checking dispensing result...\n", tx, atm_id);
 
@@ -21,13 +21,13 @@ proctype ATM_Dispensing()
 
 proctype Result_Confirmation()
 {
-    byte tx, acc_id;
+    byte tx, account_id;
     bool dispensed;
 
     do
     :: dispense_result ? tx, dispensed ->
 
-        acc_id = transactions[tx].account_id;
+        account_id = transactions[tx].account_id;
 
         if
         :: dispensed == true ->
@@ -38,8 +38,8 @@ proctype Result_Confirmation()
 
         :: dispensed == false ->
             atomic {
-                accounts[acc_id].balance =
-                    accounts[acc_id].balance + transactions[tx].amount;
+                accounts[account_id].balance =
+                    accounts[account_id].balance + transactions[tx].amount;
 
                 atm_cash[transactions[tx].atm_id] =
                     atm_cash[transactions[tx].atm_id] +

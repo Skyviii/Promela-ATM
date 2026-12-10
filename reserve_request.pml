@@ -19,74 +19,92 @@ chan dispense_request    = [0] of { byte, byte, byte, int };
          no: REJECTED*/
 
 proctype reserve_account_funds() {
-    byte tx, acc_id, atm_id;
+    byte tx, account_id, atm_id;
     int amount;
     bool success;
     
     do
-    :: pending_request ? tx, acc_id, atm_id, amount ->
+    :: pending_request ? tx, account_id, atm_id, amount ->
         atomic {
             if
-            :: amount <= accounts[acc_id].balance - accounts[acc_id].reserved ->
-                accounts[acc_id].reserved = accounts[acc_id].reserved + amount;
+            :: amount <= accounts[account_id].balance - accounts[account_id].reserved ->
+                accounts[account_id].reserved = accounts[account_id].reserved + amount;
                 success = true;
             :: else ->
-                transactions[tx].status = REJECTED;
-                transactions[tx].reason = INSUFFICIENT_FUNDS;
                 success = false;
             fi
         };
 
         if
-        :: success -> reserve_cash ! tx , acc_id, atm_id, amount;
-        :: else -> skip
+        :: success -> 
+            printf("[TX %d] Account funds reserved\n", tx);
+            reserve_cash ! tx , account_id, atm_id, amount;
+        :: else -> 
+            transactions[tx].status = REJECTED;
+            transactions[tx].reason = INSUFFICIENT_FUNDS;
+            log_transaction(tx);
         fi
     od
 }
 
 
 proctype reserve_ATM_cash() {
-    byte tx, acc_id, atm_id;
+    byte tx, account_id, atm_id;
     int amount;
     bool success;
     do
-    :: reserve_cash ? tx, acc_id, atm_id, amount ->
+    :: reserve_cash ? tx, account_id, atm_id, amount ->
         atomic {
             if
             :: amount <= atm_cash[atm_id] - reserved_cash[atm_id] ->
                 reserved_cash[atm_id] = reserved_cash[atm_id] + amount;
-                transactions[tx].status = RESERVED;
                 success = true;
             :: else -> 
-                accounts[acc_id].reserved = accounts[acc_id].reserved - amount;
-                transactions[tx].status = REJECTED;
-                transactions[tx].reason = INSUFFICIENT_CASH;
                 success = false;
             fi
         };
 
         if
-        :: success -> transaction_reserve ! tx , acc_id, atm_id, amount;
-        :: else -> skip
+        :: success ->
+            transactions[tx].status = RESERVED;
+            log_transaction(tx);
+            transaction_reserve ! tx , account_id, atm_id, amount;
+        :: else -> 
+            accounts[account_id].reserved = accounts[account_id].reserved - amount;
+            transactions[tx].status = REJECTED;
+            transactions[tx].reason = INSUFFICIENT_CASH;
+            log_transaction(tx);
+            printf("[TX %d] Released account funds\n", tx)
         fi
     od
 }
 
 proctype commit_transaction() {
-    byte tx, acc_id, atm_id;
+    byte tx, account_id, atm_id;
     int amount;
     do
-    :: transaction_reserve ? tx, acc_id, atm_id, amount ->
+    :: transaction_reserve ? tx, account_id, atm_id, amount ->
+        if  
+        ::  //COMMIT WIN
         atomic {
-            if  
-            ::  transactions[tx].status = COMMITTED;
-                dispense_request ! tx, acc_id, atm_id, amount;
-            
-            ::  accounts[acc_id].reserved = accounts[acc_id].reserved - amount;
-                reserved_cash[atm_id] = reserved_cash[atm_id] - amount;
-                transactions[tx].status = CANCELLED;        
-            fi
-        }
+            accounts[account_id].reserved = accounts[account_id].reserved - amount; //(1)
+            accounts[account_id].balance  = accounts[account_id].balance  - amount; //(2)
+            reserved_cash[atm_id] = reserved_cash[atm_id] - amount;
+            atm_cash[atm_id]      = atm_cash[atm_id]      - amount;
+            transactions[tx].status = COMMITTED;
+        }; /*NEED ATOMIC, ELSE VIOLATE FUNDS_OK IF 1 ACCOUNT DO 2 TRANSACTION AT SAME TIME
+        LIKE VU DOES 2 400 REQ, TRANSACTION 1 COMMITTING -> RESERVE BACK TO 0 (1), BALANCE STILL 500 (not done 2 yet)
+                    THEN  TRANSACTION 2 CHECK 400 < 500 SO RESERVE = 400 BUT BALANCE IS 100 (from step 2 of trans1)
+                    THEN RESERVE > BALANCE*/
+            log_transaction(tx);
+            dispense_request ! tx, account_id, atm_id, amount;
+        
+        ::  //TIMEOUT WIN
+            accounts[account_id].reserved = accounts[account_id].reserved - amount;
+            reserved_cash[atm_id] = reserved_cash[atm_id] - amount;
+            transactions[tx].status = CANCELLED;      
+            log_transaction(tx);  
+        fi
     od
 }
 

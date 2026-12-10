@@ -140,54 +140,54 @@ typedef struct S_F_MAP {
 } S_F_MAP;
 
 #define _nstates11	11	/* cash_ok */
-#define minseq11	221
-#define maxseq11	230
+#define minseq11	230
+#define maxseq11	239
 #define _endstate11	10
 
 #define _nstates10	11	/* funds_ok */
-#define minseq10	211
-#define maxseq10	220
+#define minseq10	220
+#define maxseq10	229
 #define _endstate10	10
 
 #define _nstates9	7	/* requests_checked */
-#define minseq9	205
-#define maxseq9	210
+#define minseq9	214
+#define maxseq9	219
 #define _endstate9	6
 
-#define _nstates8	52	/* :init: */
-#define minseq8	154
-#define maxseq8	204
-#define _endstate8	51
+#define _nstates8	50	/* :init: */
+#define minseq8	165
+#define maxseq8	213
+#define _endstate8	49
 
 #define _nstates7	19	/* Result_Confirmation */
-#define minseq7	136
-#define maxseq7	153
+#define minseq7	147
+#define maxseq7	164
 #define _endstate7	18
 
 #define _nstates6	12	/* ATM_Dispensing */
-#define minseq6	125
-#define maxseq6	135
+#define minseq6	136
+#define maxseq6	146
 #define _endstate6	11
 
-#define _nstates5	14	/* commit_transaction */
-#define minseq5	112
-#define maxseq5	124
-#define _endstate5	13
+#define _nstates5	22	/* commit_transaction */
+#define minseq5	115
+#define maxseq5	135
+#define _endstate5	21
 
-#define _nstates4	24	/* reserve_ATM_cash */
-#define minseq4	89
-#define maxseq4	111
-#define _endstate4	23
+#define _nstates4	28	/* reserve_ATM_cash */
+#define minseq4	88
+#define maxseq4	114
+#define _endstate4	27
 
-#define _nstates3	22	/* reserve_account_funds */
-#define minseq3	68
-#define maxseq3	88
-#define _endstate3	21
+#define _nstates3	24	/* reserve_account_funds */
+#define minseq3	65
+#define maxseq3	87
+#define _endstate3	23
 
-#define _nstates2	50	/* Account_validation */
+#define _nstates2	47	/* Account_validation */
 #define minseq2	19
-#define maxseq2	67
-#define _endstate2	49
+#define maxseq2	64
+#define _endstate2	46
 
 #define _nstates1	8	/* ATM */
 #define minseq1	12
@@ -225,8 +225,8 @@ extern S_F_MAP src_file1[];
 extern S_F_MAP src_file0[];
 
 #define T_ID	unsigned char
-#define _T5	87
-#define _T2	88
+#define _T5	106
+#define _T2	107
 #define WS		4 /* word size in bytes */
 #define SYNC	6
 #define ASYNC	1
@@ -305,9 +305,9 @@ typedef struct P7 { /* Result_Confirmation */
 #endif
 	unsigned dispensed : 1;
 	uchar tx;
-	uchar acc_id;
+	uchar account_id;
 } P7;
-#define Air7	(sizeof(P7) - Offsetof(P7, acc_id) - 1*sizeof(uchar))
+#define Air7	(sizeof(P7) - Offsetof(P7, account_id) - 1*sizeof(uchar))
 
 #define PATM_Dispensing	((P6 *)_this)
 typedef struct P6 { /* ATM_Dispensing */
@@ -319,7 +319,7 @@ typedef struct P6 { /* ATM_Dispensing */
 #endif
 	unsigned dispensed : 1;
 	uchar tx;
-	uchar acc_id;
+	uchar account_id;
 	uchar atm_id;
 	int amount;
 } P6;
@@ -334,7 +334,7 @@ typedef struct P5 { /* commit_transaction */
 	unsigned _priority : 8; /* 0..255 */
 #endif
 	uchar tx;
-	uchar acc_id;
+	uchar account_id;
 	uchar atm_id;
 	int amount;
 } P5;
@@ -350,7 +350,7 @@ typedef struct P4 { /* reserve_ATM_cash */
 #endif
 	unsigned success : 1;
 	uchar tx;
-	uchar acc_id;
+	uchar account_id;
 	uchar atm_id;
 	int amount;
 } P4;
@@ -366,7 +366,7 @@ typedef struct P3 { /* reserve_account_funds */
 #endif
 	unsigned success : 1;
 	uchar tx;
-	uchar acc_id;
+	uchar account_id;
 	uchar atm_id;
 	int amount;
 } P3;
@@ -676,13 +676,13 @@ typedef struct TRIX_v6 {
 #define _start11	6
 #define _start10	6
 #define _start9	3
-#define _start8	50
+#define _start8	48
 #define _start7	15
 #define _start6	8
-#define _start5	10
-#define _start4	20
-#define _start3	18
-#define _start2	46
+#define _start5	18
+#define _start4	24
+#define _start3	20
+#define _start2	43
 #define _start1	4
 #define _start0	10
 #ifdef NP
@@ -1122,7 +1122,7 @@ void qsend(int, int, int, int, int, int, int);
 #define GLOBAL	7
 #define BAD	8
 #define ALPHA_F	9
-#define NTRANS	89
+#define NTRANS	108
 #if defined(BFS_PAR) || NCORE>1
 	void e_critical(int);
 	void x_critical(int);

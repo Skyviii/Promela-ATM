@@ -85,55 +85,56 @@ proctype Account_validation() {
 end_bank:
     do
     :: bank_request ? tx, account_id, atm_id, amount ->
-        atomic {
-            transactions[tx].status = PENDING;
-            printf("[TX %d] Bank received request; validation started\n", tx);
-            log_transaction(tx);
+        transactions[tx].status = PENDING;
+        printf("[TX %d] Bank received request; validation started\n", tx);
+        log_transaction(tx);
 
-            /* Check the ID before accessing the accounts array. */
+        /* Check the ID before accessing the accounts array. */
+        if
+        :: account_id >= ACCOUNT_COUNT ->
+            transactions[tx].reason = INVALID_ACCOUNT;
+        :: else ->
+            printf("[TX %d] owner=%e balance=%d reserved=%d ATM_cash=%d ATM_reserved=%d\n",
+                    tx, accounts[account_id].owner,
+                    accounts[account_id].balance,
+                    accounts[account_id].reserved,
+                    atm_cash[atm_id], reserved_cash[atm_id]);
             if
-            :: account_id >= ACCOUNT_COUNT ->
-                transactions[tx].reason = INVALID_ACCOUNT;
+            :: amount <= 0 ->
+                transactions[tx].reason = INVALID_AMOUNT;
+            :: amount > MAX_WITHDRAWAL ->
+                transactions[tx].reason = LIMIT_EXCEEDED;
             :: else ->
-                printf("[TX %d] owner=%e balance=%d reserved=%d ATM_cash=%d ATM_reserved=%d\n",
-                       tx, accounts[account_id].owner,
-                       accounts[account_id].balance,
-                       accounts[account_id].reserved,
-                       atm_cash[atm_id], reserved_cash[atm_id]);
                 if
-                :: amount <= 0 ->
-                    transactions[tx].reason = INVALID_AMOUNT;
-                :: amount > MAX_WITHDRAWAL ->
-                    transactions[tx].reason = LIMIT_EXCEEDED;
+                :: amount > accounts[account_id].balance - accounts[account_id].reserved ->
+                    transactions[tx].reason = INSUFFICIENT_FUNDS;
                 :: else ->
                     if
-                    :: amount > accounts[account_id].balance - accounts[account_id].reserved ->
-                        transactions[tx].reason = INSUFFICIENT_FUNDS;
+                    :: amount > atm_cash[atm_id] - reserved_cash[atm_id] ->
+                        transactions[tx].reason = INSUFFICIENT_CASH;
                     :: else ->
-                        if
-                        :: amount > atm_cash[atm_id] - reserved_cash[atm_id] ->
-                            transactions[tx].reason = INSUFFICIENT_CASH;
-                        :: else ->
-                            transactions[tx].reason = VALIDATED;
-                        fi;
+                        transactions[tx].reason = VALIDATED;
                     fi;
                 fi;
             fi;
+        fi;
 
-            if
-            :: transactions[tx].reason == VALIDATED ->
-                assert(amount > 0 && amount <= MAX_WITHDRAWAL);
-                assert(amount <= accounts[account_id].balance - accounts[account_id].reserved);
-                assert(amount <= atm_cash[atm_id] - reserved_cash[atm_id]);
-                pending_request ! tx, account_id, atm_id, amount;
-                log_transaction(tx);
-                printf("[TX %d] Queued for reservation; balance and cash unchanged\n", tx);
-            :: else ->
-                transactions[tx].status = REJECTED;
-                log_transaction(tx);
-            fi;
-            checked_count++;
-        }
+        if
+        :: transactions[tx].reason == VALIDATED ->
+            assert(amount > 0 && amount <= MAX_WITHDRAWAL);
+            // assert(amount <= accounts[account_id].balance - accounts[account_id].reserved);
+            // assert(amount <= atm_cash[atm_id] - reserved_cash[atm_id]);
+            /* XOA ATOMIC ROI NEN KO DAM BAO ASSERT TRONG DO,
+             VD VU RUT 2 LAN 400 TRONG KHI CHI CO 500 TRONG TAI KHOAN
+              */
+            pending_request ! tx, account_id, atm_id, amount;
+            log_transaction(tx);
+            printf("[TX %d] Queued for reservation; balance and cash unchanged\n", tx);
+        :: else ->
+            transactions[tx].status = REJECTED;
+            log_transaction(tx);
+        fi;
+        checked_count++;
     od;
 }
 

@@ -427,56 +427,44 @@
 		if (!(addproc(II, 1, 7, 0, 0, 0, 0)))
 			continue;
 		_m = 3; goto P999; /* 0 */
-	case 21: // STATE 43 - main.pml:40 - [(run Withdraw_request(0,0,0,500))] (0:0:0 - 1)
+	case 21: // STATE 43 - main.pml:40 - [(run Withdraw_request(0,0,0,700))] (0:0:0 - 1)
 		IfNotBlocked
 		reached[8][43] = 1;
-		if (!(addproc(II, 1, 0, 0, 0, 0, 500)))
+		if (!(addproc(II, 1, 0, 0, 0, 0, 700)))
 			continue;
 		_m = 3; goto P999; /* 0 */
-	case 22: // STATE 44 - main.pml:41 - [(run Withdraw_request(1,1,1,200))] (0:0:0 - 1)
+	case 22: // STATE 44 - main.pml:42 - [(run Withdraw_request(1,2,1,400))] (0:0:0 - 1)
 		IfNotBlocked
 		reached[8][44] = 1;
-		if (!(addproc(II, 1, 0, 1, 1, 1, 200)))
+		if (!(addproc(II, 1, 0, 1, 2, 1, 400)))
 			continue;
 		_m = 3; goto P999; /* 0 */
-	case 23: // STATE 45 - main.pml:42 - [(run Withdraw_request(2,2,0,100))] (0:0:0 - 1)
+	case 23: // STATE 45 - main.pml:43 - [(run Withdraw_request(2,2,0,400))] (0:0:0 - 1)
 		IfNotBlocked
 		reached[8][45] = 1;
-		if (!(addproc(II, 1, 0, 2, 2, 0, 100)))
+		if (!(addproc(II, 1, 0, 2, 2, 0, 400)))
 			continue;
 		_m = 3; goto P999; /* 0 */
-	case 24: // STATE 46 - main.pml:43 - [(run Withdraw_request(3,3,1,1000))] (0:0:0 - 1)
+	case 24: // STATE 46 - main.pml:44 - [(run Withdraw_request(3,3,1,1000))] (0:0:0 - 1)
 		IfNotBlocked
 		reached[8][46] = 1;
 		if (!(addproc(II, 1, 0, 3, 3, 1, 1000)))
 			continue;
 		_m = 3; goto P999; /* 0 */
-	case 25: // STATE 47 - main.pml:44 - [(run Withdraw_request(4,4,0,400))] (0:0:0 - 1)
+	case 25: // STATE 47 - main.pml:45 - [(run Withdraw_request(4,4,0,400))] (0:0:0 - 1)
 		IfNotBlocked
 		reached[8][47] = 1;
 		if (!(addproc(II, 1, 0, 4, 4, 0, 400)))
 			continue;
 		_m = 3; goto P999; /* 0 */
-	case 26: // STATE 48 - main.pml:45 - [(run Withdraw_request(5,5,1,300))] (0:0:0 - 1)
-		IfNotBlocked
-		reached[8][48] = 1;
-		if (!(addproc(II, 1, 0, 5, 5, 1, 300)))
-			continue;
-		_m = 3; goto P999; /* 0 */
-	case 27: // STATE 49 - main.pml:46 - [(run Withdraw_request(6,6,0,500))] (0:0:0 - 1)
+	case 26: // STATE 49 - main.pml:49 - [-end-] (0:0:0 - 1)
 		IfNotBlocked
 		reached[8][49] = 1;
-		if (!(addproc(II, 1, 0, 6, 6, 0, 500)))
-			continue;
-		_m = 3; goto P999; /* 0 */
-	case 28: // STATE 51 - main.pml:48 - [-end-] (0:0:0 - 1)
-		IfNotBlocked
-		reached[8][51] = 1;
 		if (!delproc(1, II)) continue;
 		_m = 3; goto P999; /* 0 */
 
 		 /* PROC Result_Confirmation */
-	case 29: // STATE 1 - result.pml:28 - [dispense_result?tx,dispensed] (0:0:2 - 1)
+	case 27: // STATE 1 - result.pml:28 - [dispense_result?tx,dispensed] (0:0:2 - 1)
 		reached[7][1] = 1;
 		if (q_zero(now.dispense_result))
 		{	if (boq != now.dispense_result) continue;
@@ -533,17 +521,17 @@
 
 		};
 		_m = 4; goto P999; /* 0 */
-	case 30: // STATE 2 - result.pml:30 - [acc_id = transactions[tx].account_id] (0:0:1 - 1)
+	case 28: // STATE 2 - result.pml:30 - [account_id = transactions[tx].account_id] (0:0:1 - 1)
 		IfNotBlocked
 		reached[7][2] = 1;
-		(trpt+1)->bup.oval = ((int)((P7 *)_this)->acc_id);
-		((P7 *)_this)->acc_id = ((int)now.transactions[ Index(((int)((P7 *)_this)->tx), 7) ].account_id);
+		(trpt+1)->bup.oval = ((int)((P7 *)_this)->account_id);
+		((P7 *)_this)->account_id = ((int)now.transactions[ Index(((int)((P7 *)_this)->tx), 7) ].account_id);
 #ifdef VAR_RANGES
-		logval("Result_Confirmation:acc_id", ((int)((P7 *)_this)->acc_id));
+		logval("Result_Confirmation:account_id", ((int)((P7 *)_this)->account_id));
 #endif
 		;
 		_m = 3; goto P999; /* 0 */
-	case 31: // STATE 3 - result.pml:33 - [((dispensed==1))] (0:0:1 - 1)
+	case 29: // STATE 3 - result.pml:33 - [((dispensed==1))] (0:0:1 - 1)
 		IfNotBlocked
 		reached[7][3] = 1;
 		if (!((((int)((P7 *)_this)->dispensed)==1)))
@@ -555,7 +543,7 @@
 #endif
 			((P7 *)_this)->dispensed = 0;
 		_m = 3; goto P999; /* 0 */
-	case 32: // STATE 4 - result.pml:35 - [transactions[tx].status = COMPLETED] (0:15:1 - 1)
+	case 30: // STATE 4 - result.pml:35 - [transactions[tx].status = COMPLETED] (0:15:1 - 1)
 		IfNotBlocked
 		reached[7][4] = 1;
 		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P7 *)_this)->tx), 7) ].status;
@@ -574,7 +562,7 @@
 		reached[7][16] = 1;
 		;
 		_m = 3; goto P999; /* 3 */
-	case 33: // STATE 7 - result.pml:39 - [((dispensed==0))] (0:0:1 - 1)
+	case 31: // STATE 7 - result.pml:39 - [((dispensed==0))] (0:0:1 - 1)
 		IfNotBlocked
 		reached[7][7] = 1;
 		if (!((((int)((P7 *)_this)->dispensed)==0)))
@@ -586,14 +574,14 @@
 #endif
 			((P7 *)_this)->dispensed = 0;
 		_m = 3; goto P999; /* 0 */
-	case 34: // STATE 8 - result.pml:41 - [accounts[acc_id].balance = (accounts[acc_id].balance+transactions[tx].amount)] (0:15:3 - 1)
+	case 32: // STATE 8 - result.pml:41 - [accounts[account_id].balance = (accounts[account_id].balance+transactions[tx].amount)] (0:15:3 - 1)
 		IfNotBlocked
 		reached[7][8] = 1;
 		(trpt+1)->bup.ovals = grab_ints(3);
-		(trpt+1)->bup.ovals[0] = now.accounts[ Index(((int)((P7 *)_this)->acc_id), 7) ].balance;
-		now.accounts[ Index(((P7 *)_this)->acc_id, 7) ].balance = (now.accounts[ Index(((int)((P7 *)_this)->acc_id), 7) ].balance+now.transactions[ Index(((int)((P7 *)_this)->tx), 7) ].amount);
+		(trpt+1)->bup.ovals[0] = now.accounts[ Index(((int)((P7 *)_this)->account_id), 7) ].balance;
+		now.accounts[ Index(((P7 *)_this)->account_id, 7) ].balance = (now.accounts[ Index(((int)((P7 *)_this)->account_id), 7) ].balance+now.transactions[ Index(((int)((P7 *)_this)->tx), 7) ].amount);
 #ifdef VAR_RANGES
-		logval("accounts[Result_Confirmation:acc_id].balance", now.accounts[ Index(((int)((P7 *)_this)->acc_id), 7) ].balance);
+		logval("accounts[Result_Confirmation:account_id].balance", now.accounts[ Index(((int)((P7 *)_this)->account_id), 7) ].balance);
 #endif
 		;
 		/* merge: atm_cash[transactions[tx].atm_id] = (atm_cash[transactions[tx].atm_id]+transactions[tx].amount)(15, 9, 15) */
@@ -622,14 +610,14 @@
 		reached[7][16] = 1;
 		;
 		_m = 3; goto P999; /* 5 */
-	case 35: // STATE 18 - result.pml:53 - [-end-] (0:0:0 - 1)
+	case 33: // STATE 18 - result.pml:53 - [-end-] (0:0:0 - 1)
 		IfNotBlocked
 		reached[7][18] = 1;
 		if (!delproc(1, II)) continue;
 		_m = 3; goto P999; /* 0 */
 
 		 /* PROC ATM_Dispensing */
-	case 36: // STATE 1 - result.pml:9 - [dispense_request?tx,acc_id,atm_id,amount] (0:0:6 - 1)
+	case 34: // STATE 1 - result.pml:9 - [dispense_request?tx,account_id,atm_id,amount] (0:0:6 - 1)
 		reached[6][1] = 1;
 		if (q_zero(now.dispense_request))
 		{	if (boq != now.dispense_request) continue;
@@ -641,7 +629,7 @@
 		XX=1;
 		(trpt+1)->bup.ovals = grab_ints(6);
 		(trpt+1)->bup.ovals[0] = ((int)((P6 *)_this)->tx);
-		(trpt+1)->bup.ovals[1] = ((int)((P6 *)_this)->acc_id);
+		(trpt+1)->bup.ovals[1] = ((int)((P6 *)_this)->account_id);
 		(trpt+1)->bup.ovals[2] = ((int)((P6 *)_this)->atm_id);
 		(trpt+1)->bup.ovals[3] = ((P6 *)_this)->amount;
 		;
@@ -650,9 +638,9 @@
 		logval("ATM_Dispensing:tx", ((int)((P6 *)_this)->tx));
 #endif
 		;
-		((P6 *)_this)->acc_id = qrecv(now.dispense_request, XX-1, 1, 0);
+		((P6 *)_this)->account_id = qrecv(now.dispense_request, XX-1, 1, 0);
 #ifdef VAR_RANGES
-		logval("ATM_Dispensing:acc_id", ((int)((P6 *)_this)->acc_id));
+		logval("ATM_Dispensing:account_id", ((int)((P6 *)_this)->account_id));
 #endif
 		;
 		((P6 *)_this)->atm_id = qrecv(now.dispense_request, XX-1, 2, 0);
@@ -672,7 +660,7 @@
 			sprintf(simvals, "%d?", now.dispense_request);
 			sprintf(simtmp, "%d", ((int)((P6 *)_this)->tx)); strcat(simvals, simtmp);
 			strcat(simvals, ",");
-			sprintf(simtmp, "%d", ((int)((P6 *)_this)->acc_id)); strcat(simvals, simtmp);
+			sprintf(simtmp, "%d", ((int)((P6 *)_this)->account_id)); strcat(simvals, simtmp);
 			strcat(simvals, ",");
 			sprintf(simtmp, "%d", ((int)((P6 *)_this)->atm_id)); strcat(simvals, simtmp);
 			strcat(simvals, ",");
@@ -702,11 +690,11 @@
 
 		};
 		if (TstOnly) return 1; /* TT */
-		/* dead 2: acc_id */  (trpt+1)->bup.ovals[4] = ((P6 *)_this)->acc_id;
+		/* dead 2: account_id */  (trpt+1)->bup.ovals[4] = ((P6 *)_this)->account_id;
 #ifdef HAS_CODE
 		if (!readtrail)
 #endif
-			((P6 *)_this)->acc_id = 0;
+			((P6 *)_this)->account_id = 0;
 		if (TstOnly) return 1; /* TT */
 		/* dead 2: amount */  (trpt+1)->bup.ovals[5] = ((P6 *)_this)->amount;
 #ifdef HAS_CODE
@@ -714,12 +702,12 @@
 #endif
 			((P6 *)_this)->amount = 0;
 		_m = 4; goto P999; /* 0 */
-	case 37: // STATE 2 - result.pml:11 - [printf('[TX %d] ATM %d: Checking dispensing result...\\n',tx,atm_id)] (0:0:0 - 1)
+	case 35: // STATE 2 - result.pml:11 - [printf('[TX %d] ATM %d: Checking dispensing result...\\n',tx,atm_id)] (0:0:0 - 1)
 		IfNotBlocked
 		reached[6][2] = 1;
 		Printf("[TX %d] ATM %d: Checking dispensing result...\n", ((int)((P6 *)_this)->tx), ((int)((P6 *)_this)->atm_id));
 		_m = 3; goto P999; /* 0 */
-	case 38: // STATE 3 - result.pml:14 - [dispensed = 1] (0:0:1 - 1)
+	case 36: // STATE 3 - result.pml:14 - [dispensed = 1] (0:0:1 - 1)
 		IfNotBlocked
 		reached[6][3] = 1;
 		(trpt+1)->bup.oval = ((int)((P6 *)_this)->dispensed);
@@ -729,7 +717,7 @@
 #endif
 		;
 		_m = 3; goto P999; /* 0 */
-	case 39: // STATE 4 - result.pml:15 - [dispensed = 0] (0:0:1 - 1)
+	case 37: // STATE 4 - result.pml:15 - [dispensed = 0] (0:0:1 - 1)
 		IfNotBlocked
 		reached[6][4] = 1;
 		(trpt+1)->bup.oval = ((int)((P6 *)_this)->dispensed);
@@ -739,7 +727,7 @@
 #endif
 		;
 		_m = 3; goto P999; /* 0 */
-	case 40: // STATE 7 - result.pml:18 - [dispense_result!tx,dispensed] (0:0:0 - 3)
+	case 38: // STATE 7 - result.pml:18 - [dispense_result!tx,dispensed] (0:0:0 - 3)
 		IfNotBlocked
 		reached[6][7] = 1;
 		if (q_full(now.dispense_result))
@@ -755,14 +743,14 @@
 		qsend(now.dispense_result, 0, ((int)((P6 *)_this)->tx), ((int)((P6 *)_this)->dispensed), 0, 0, 2);
 		if (q_zero(now.dispense_result)) { boq = now.dispense_result; };
 		_m = 2; goto P999; /* 0 */
-	case 41: // STATE 11 - result.pml:20 - [-end-] (0:0:0 - 1)
+	case 39: // STATE 11 - result.pml:20 - [-end-] (0:0:0 - 1)
 		IfNotBlocked
 		reached[6][11] = 1;
 		if (!delproc(1, II)) continue;
 		_m = 3; goto P999; /* 0 */
 
 		 /* PROC commit_transaction */
-	case 42: // STATE 1 - reserve_request.pml:75 - [transaction_reserve?tx,acc_id,atm_id,amount] (0:0:4 - 1)
+	case 40: // STATE 1 - reserve_request.pml:82 - [transaction_reserve?tx,account_id,atm_id,amount] (0:0:4 - 1)
 		reached[5][1] = 1;
 		if (q_zero(now.transaction_reserve))
 		{	if (boq != now.transaction_reserve) continue;
@@ -774,7 +762,7 @@
 		XX=1;
 		(trpt+1)->bup.ovals = grab_ints(4);
 		(trpt+1)->bup.ovals[0] = ((int)((P5 *)_this)->tx);
-		(trpt+1)->bup.ovals[1] = ((int)((P5 *)_this)->acc_id);
+		(trpt+1)->bup.ovals[1] = ((int)((P5 *)_this)->account_id);
 		(trpt+1)->bup.ovals[2] = ((int)((P5 *)_this)->atm_id);
 		(trpt+1)->bup.ovals[3] = ((P5 *)_this)->amount;
 		;
@@ -783,9 +771,9 @@
 		logval("commit_transaction:tx", ((int)((P5 *)_this)->tx));
 #endif
 		;
-		((P5 *)_this)->acc_id = qrecv(now.transaction_reserve, XX-1, 1, 0);
+		((P5 *)_this)->account_id = qrecv(now.transaction_reserve, XX-1, 1, 0);
 #ifdef VAR_RANGES
-		logval("commit_transaction:acc_id", ((int)((P5 *)_this)->acc_id));
+		logval("commit_transaction:account_id", ((int)((P5 *)_this)->account_id));
 #endif
 		;
 		((P5 *)_this)->atm_id = qrecv(now.transaction_reserve, XX-1, 2, 0);
@@ -805,7 +793,7 @@
 			sprintf(simvals, "%d?", now.transaction_reserve);
 			sprintf(simtmp, "%d", ((int)((P5 *)_this)->tx)); strcat(simvals, simtmp);
 			strcat(simvals, ",");
-			sprintf(simtmp, "%d", ((int)((P5 *)_this)->acc_id)); strcat(simvals, simtmp);
+			sprintf(simtmp, "%d", ((int)((P5 *)_this)->account_id)); strcat(simvals, simtmp);
 			strcat(simvals, ",");
 			sprintf(simtmp, "%d", ((int)((P5 *)_this)->atm_id)); strcat(simvals, simtmp);
 			strcat(simvals, ",");
@@ -835,19 +823,57 @@
 
 		};
 		_m = 4; goto P999; /* 0 */
-	case 43: // STATE 2 - reserve_request.pml:78 - [transactions[tx].status = COMMITTED] (0:0:1 - 1)
+	case 41: // STATE 2 - reserve_request.pml:86 - [accounts[account_id].reserved = (accounts[account_id].reserved-amount)] (0:9:5 - 1)
 		IfNotBlocked
 		reached[5][2] = 1;
-		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].status;
+		(trpt+1)->bup.ovals = grab_ints(5);
+		(trpt+1)->bup.ovals[0] = now.accounts[ Index(((int)((P5 *)_this)->account_id), 7) ].reserved;
+		now.accounts[ Index(((P5 *)_this)->account_id, 7) ].reserved = (now.accounts[ Index(((int)((P5 *)_this)->account_id), 7) ].reserved-((P5 *)_this)->amount);
+#ifdef VAR_RANGES
+		logval("accounts[commit_transaction:account_id].reserved", now.accounts[ Index(((int)((P5 *)_this)->account_id), 7) ].reserved);
+#endif
+		;
+		/* merge: accounts[account_id].balance = (accounts[account_id].balance-amount)(9, 3, 9) */
+		reached[5][3] = 1;
+		(trpt+1)->bup.ovals[1] = now.accounts[ Index(((int)((P5 *)_this)->account_id), 7) ].balance;
+		now.accounts[ Index(((P5 *)_this)->account_id, 7) ].balance = (now.accounts[ Index(((int)((P5 *)_this)->account_id), 7) ].balance-((P5 *)_this)->amount);
+#ifdef VAR_RANGES
+		logval("accounts[commit_transaction:account_id].balance", now.accounts[ Index(((int)((P5 *)_this)->account_id), 7) ].balance);
+#endif
+		;
+		/* merge: reserved_cash[atm_id] = (reserved_cash[atm_id]-amount)(9, 4, 9) */
+		reached[5][4] = 1;
+		(trpt+1)->bup.ovals[2] = now.reserved_cash[ Index(((int)((P5 *)_this)->atm_id), 2) ];
+		now.reserved_cash[ Index(((P5 *)_this)->atm_id, 2) ] = (now.reserved_cash[ Index(((int)((P5 *)_this)->atm_id), 2) ]-((P5 *)_this)->amount);
+#ifdef VAR_RANGES
+		logval("reserved_cash[commit_transaction:atm_id]", now.reserved_cash[ Index(((int)((P5 *)_this)->atm_id), 2) ]);
+#endif
+		;
+		/* merge: atm_cash[atm_id] = (atm_cash[atm_id]-amount)(9, 5, 9) */
+		reached[5][5] = 1;
+		(trpt+1)->bup.ovals[3] = now.atm_cash[ Index(((int)((P5 *)_this)->atm_id), 2) ];
+		now.atm_cash[ Index(((P5 *)_this)->atm_id, 2) ] = (now.atm_cash[ Index(((int)((P5 *)_this)->atm_id), 2) ]-((P5 *)_this)->amount);
+#ifdef VAR_RANGES
+		logval("atm_cash[commit_transaction:atm_id]", now.atm_cash[ Index(((int)((P5 *)_this)->atm_id), 2) ]);
+#endif
+		;
+		/* merge: transactions[tx].status = COMMITTED(9, 6, 9) */
+		reached[5][6] = 1;
+		(trpt+1)->bup.ovals[4] = now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].status;
 		now.transactions[ Index(((P5 *)_this)->tx, 7) ].status = 11;
 #ifdef VAR_RANGES
 		logval("transactions[commit_transaction:tx].status", now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].status);
 #endif
 		;
-		_m = 3; goto P999; /* 0 */
-	case 44: // STATE 3 - reserve_request.pml:79 - [dispense_request!tx,acc_id,atm_id,amount] (0:0:0 - 1)
+		_m = 3; goto P999; /* 4 */
+	case 42: // STATE 8 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:0:0 - 1)
 		IfNotBlocked
-		reached[5][3] = 1;
+		reached[5][8] = 1;
+		Printf("[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\n", ((int)((P5 *)_this)->tx), ((int)now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].account_id), ((int)now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].atm_id), now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].amount, now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].status, now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].reason);
+		_m = 3; goto P999; /* 0 */
+	case 43: // STATE 10 - reserve_request.pml:96 - [dispense_request!tx,account_id,atm_id,amount] (0:0:0 - 1)
+		IfNotBlocked
+		reached[5][10] = 1;
 		if (q_full(now.dispense_request))
 			continue;
 #ifdef HAS_CODE
@@ -855,63 +881,57 @@
 			char simtmp[64];
 			sprintf(simvals, "%d!", now.dispense_request);
 		sprintf(simtmp, "%d", ((int)((P5 *)_this)->tx)); strcat(simvals, simtmp);		strcat(simvals, ",");
-		sprintf(simtmp, "%d", ((int)((P5 *)_this)->acc_id)); strcat(simvals, simtmp);		strcat(simvals, ",");
+		sprintf(simtmp, "%d", ((int)((P5 *)_this)->account_id)); strcat(simvals, simtmp);		strcat(simvals, ",");
 		sprintf(simtmp, "%d", ((int)((P5 *)_this)->atm_id)); strcat(simvals, simtmp);		strcat(simvals, ",");
 		sprintf(simtmp, "%d", ((P5 *)_this)->amount); strcat(simvals, simtmp);		}
 #endif
 		
-		qsend(now.dispense_request, 0, ((int)((P5 *)_this)->tx), ((int)((P5 *)_this)->acc_id), ((int)((P5 *)_this)->atm_id), ((P5 *)_this)->amount, 4);
+		qsend(now.dispense_request, 0, ((int)((P5 *)_this)->tx), ((int)((P5 *)_this)->account_id), ((int)((P5 *)_this)->atm_id), ((P5 *)_this)->amount, 4);
 		if (q_zero(now.dispense_request)) { boq = now.dispense_request; };
 		_m = 2; goto P999; /* 0 */
-	case 45: // STATE 8 - reserve_request.pml:85 - [.(goto)] (0:10:0 - 2)
+	case 44: // STATE 11 - reserve_request.pml:99 - [accounts[account_id].reserved = (accounts[account_id].reserved-amount)] (0:0:1 - 1)
 		IfNotBlocked
-		reached[5][8] = 1;
-		;
-		/* merge: .(goto)(0, 11, 10) */
 		reached[5][11] = 1;
-		;
-		_m = 3; goto P999; /* 1 */
-	case 46: // STATE 4 - reserve_request.pml:81 - [accounts[acc_id].reserved = (accounts[acc_id].reserved-amount)] (0:10:3 - 1)
-		IfNotBlocked
-		reached[5][4] = 1;
-		(trpt+1)->bup.ovals = grab_ints(3);
-		(trpt+1)->bup.ovals[0] = now.accounts[ Index(((int)((P5 *)_this)->acc_id), 7) ].reserved;
-		now.accounts[ Index(((P5 *)_this)->acc_id, 7) ].reserved = (now.accounts[ Index(((int)((P5 *)_this)->acc_id), 7) ].reserved-((P5 *)_this)->amount);
+		(trpt+1)->bup.oval = now.accounts[ Index(((int)((P5 *)_this)->account_id), 7) ].reserved;
+		now.accounts[ Index(((P5 *)_this)->account_id, 7) ].reserved = (now.accounts[ Index(((int)((P5 *)_this)->account_id), 7) ].reserved-((P5 *)_this)->amount);
 #ifdef VAR_RANGES
-		logval("accounts[commit_transaction:acc_id].reserved", now.accounts[ Index(((int)((P5 *)_this)->acc_id), 7) ].reserved);
+		logval("accounts[commit_transaction:account_id].reserved", now.accounts[ Index(((int)((P5 *)_this)->account_id), 7) ].reserved);
 #endif
 		;
-		/* merge: reserved_cash[atm_id] = (reserved_cash[atm_id]-amount)(10, 5, 10) */
-		reached[5][5] = 1;
-		(trpt+1)->bup.ovals[1] = now.reserved_cash[ Index(((int)((P5 *)_this)->atm_id), 2) ];
+		_m = 3; goto P999; /* 0 */
+	case 45: // STATE 12 - reserve_request.pml:100 - [reserved_cash[atm_id] = (reserved_cash[atm_id]-amount)] (0:0:1 - 1)
+		IfNotBlocked
+		reached[5][12] = 1;
+		(trpt+1)->bup.oval = now.reserved_cash[ Index(((int)((P5 *)_this)->atm_id), 2) ];
 		now.reserved_cash[ Index(((P5 *)_this)->atm_id, 2) ] = (now.reserved_cash[ Index(((int)((P5 *)_this)->atm_id), 2) ]-((P5 *)_this)->amount);
 #ifdef VAR_RANGES
 		logval("reserved_cash[commit_transaction:atm_id]", now.reserved_cash[ Index(((int)((P5 *)_this)->atm_id), 2) ]);
 #endif
 		;
-		/* merge: transactions[tx].status = CANCELLED(10, 6, 10) */
-		reached[5][6] = 1;
-		(trpt+1)->bup.ovals[2] = now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].status;
+		_m = 3; goto P999; /* 0 */
+	case 46: // STATE 13 - reserve_request.pml:101 - [transactions[tx].status = CANCELLED] (0:0:1 - 1)
+		IfNotBlocked
+		reached[5][13] = 1;
+		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].status;
 		now.transactions[ Index(((P5 *)_this)->tx, 7) ].status = 10;
 #ifdef VAR_RANGES
 		logval("transactions[commit_transaction:tx].status", now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].status);
 #endif
 		;
-		/* merge: .(goto)(10, 8, 10) */
-		reached[5][8] = 1;
-		;
-		/* merge: .(goto)(0, 11, 10) */
-		reached[5][11] = 1;
-		;
-		_m = 3; goto P999; /* 4 */
-	case 47: // STATE 13 - reserve_request.pml:87 - [-end-] (0:0:0 - 1)
+		_m = 3; goto P999; /* 0 */
+	case 47: // STATE 14 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:0:0 - 1)
 		IfNotBlocked
-		reached[5][13] = 1;
+		reached[5][14] = 1;
+		Printf("[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\n", ((int)((P5 *)_this)->tx), ((int)now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].account_id), ((int)now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].atm_id), now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].amount, now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].status, now.transactions[ Index(((int)((P5 *)_this)->tx), 7) ].reason);
+		_m = 3; goto P999; /* 0 */
+	case 48: // STATE 21 - reserve_request.pml:105 - [-end-] (0:0:0 - 1)
+		IfNotBlocked
+		reached[5][21] = 1;
 		if (!delproc(1, II)) continue;
 		_m = 3; goto P999; /* 0 */
 
 		 /* PROC reserve_ATM_cash */
-	case 48: // STATE 1 - reserve_request.pml:49 - [reserve_cash?tx,acc_id,atm_id,amount] (0:0:4 - 1)
+	case 49: // STATE 1 - reserve_request.pml:52 - [reserve_cash?tx,account_id,atm_id,amount] (0:0:4 - 1)
 		reached[4][1] = 1;
 		if (q_zero(now.reserve_cash))
 		{	if (boq != now.reserve_cash) continue;
@@ -923,7 +943,7 @@
 		XX=1;
 		(trpt+1)->bup.ovals = grab_ints(4);
 		(trpt+1)->bup.ovals[0] = ((int)((P4 *)_this)->tx);
-		(trpt+1)->bup.ovals[1] = ((int)((P4 *)_this)->acc_id);
+		(trpt+1)->bup.ovals[1] = ((int)((P4 *)_this)->account_id);
 		(trpt+1)->bup.ovals[2] = ((int)((P4 *)_this)->atm_id);
 		(trpt+1)->bup.ovals[3] = ((P4 *)_this)->amount;
 		;
@@ -932,9 +952,9 @@
 		logval("reserve_ATM_cash:tx", ((int)((P4 *)_this)->tx));
 #endif
 		;
-		((P4 *)_this)->acc_id = qrecv(now.reserve_cash, XX-1, 1, 0);
+		((P4 *)_this)->account_id = qrecv(now.reserve_cash, XX-1, 1, 0);
 #ifdef VAR_RANGES
-		logval("reserve_ATM_cash:acc_id", ((int)((P4 *)_this)->acc_id));
+		logval("reserve_ATM_cash:account_id", ((int)((P4 *)_this)->account_id));
 #endif
 		;
 		((P4 *)_this)->atm_id = qrecv(now.reserve_cash, XX-1, 2, 0);
@@ -954,7 +974,7 @@
 			sprintf(simvals, "%d?", now.reserve_cash);
 			sprintf(simtmp, "%d", ((int)((P4 *)_this)->tx)); strcat(simvals, simtmp);
 			strcat(simvals, ",");
-			sprintf(simtmp, "%d", ((int)((P4 *)_this)->acc_id)); strcat(simvals, simtmp);
+			sprintf(simtmp, "%d", ((int)((P4 *)_this)->account_id)); strcat(simvals, simtmp);
 			strcat(simvals, ",");
 			sprintf(simtmp, "%d", ((int)((P4 *)_this)->atm_id)); strcat(simvals, simtmp);
 			strcat(simvals, ",");
@@ -984,86 +1004,53 @@
 
 		};
 		_m = 4; goto P999; /* 0 */
-	case 49: // STATE 2 - reserve_request.pml:52 - [((amount<=(atm_cash[atm_id]-reserved_cash[atm_id])))] (18:0:3 - 1)
+	case 50: // STATE 2 - reserve_request.pml:55 - [((amount<=(atm_cash[atm_id]-reserved_cash[atm_id])))] (22:0:2 - 1)
 		IfNotBlocked
 		reached[4][2] = 1;
 		if (!((((P4 *)_this)->amount<=(now.atm_cash[ Index(((int)((P4 *)_this)->atm_id), 2) ]-now.reserved_cash[ Index(((int)((P4 *)_this)->atm_id), 2) ]))))
 			continue;
-		/* merge: reserved_cash[atm_id] = (reserved_cash[atm_id]+amount)(18, 3, 18) */
+		/* merge: reserved_cash[atm_id] = (reserved_cash[atm_id]+amount)(22, 3, 22) */
 		reached[4][3] = 1;
-		(trpt+1)->bup.ovals = grab_ints(3);
+		(trpt+1)->bup.ovals = grab_ints(2);
 		(trpt+1)->bup.ovals[0] = now.reserved_cash[ Index(((int)((P4 *)_this)->atm_id), 2) ];
 		now.reserved_cash[ Index(((P4 *)_this)->atm_id, 2) ] = (now.reserved_cash[ Index(((int)((P4 *)_this)->atm_id), 2) ]+((P4 *)_this)->amount);
 #ifdef VAR_RANGES
 		logval("reserved_cash[reserve_ATM_cash:atm_id]", now.reserved_cash[ Index(((int)((P4 *)_this)->atm_id), 2) ]);
 #endif
 		;
-		/* merge: transactions[tx].status = RESERVED(18, 4, 18) */
+		/* merge: success = 1(22, 4, 22) */
 		reached[4][4] = 1;
-		(trpt+1)->bup.ovals[1] = now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].status;
-		now.transactions[ Index(((P4 *)_this)->tx, 7) ].status = 13;
-#ifdef VAR_RANGES
-		logval("transactions[reserve_ATM_cash:tx].status", now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].status);
-#endif
-		;
-		/* merge: success = 1(18, 5, 18) */
-		reached[4][5] = 1;
-		(trpt+1)->bup.ovals[2] = ((int)((P4 *)_this)->success);
+		(trpt+1)->bup.ovals[1] = ((int)((P4 *)_this)->success);
 		((P4 *)_this)->success = 1;
 #ifdef VAR_RANGES
 		logval("reserve_ATM_cash:success", ((int)((P4 *)_this)->success));
 #endif
 		;
-		/* merge: .(goto)(18, 12, 18) */
-		reached[4][12] = 1;
+		/* merge: .(goto)(22, 8, 22) */
+		reached[4][8] = 1;
 		;
-		_m = 3; goto P999; /* 4 */
-	case 50: // STATE 12 - reserve_request.pml:62 - [.(goto)] (0:18:0 - 2)
+		_m = 3; goto P999; /* 3 */
+	case 51: // STATE 8 - reserve_request.pml:61 - [.(goto)] (0:22:0 - 2)
 		IfNotBlocked
-		reached[4][12] = 1;
+		reached[4][8] = 1;
 		;
 		_m = 3; goto P999; /* 0 */
-	case 51: // STATE 7 - reserve_request.pml:57 - [accounts[acc_id].reserved = (accounts[acc_id].reserved-amount)] (0:18:4 - 1)
+	case 52: // STATE 6 - reserve_request.pml:59 - [success = 0] (0:22:1 - 1)
 		IfNotBlocked
-		reached[4][7] = 1;
-		(trpt+1)->bup.ovals = grab_ints(4);
-		(trpt+1)->bup.ovals[0] = now.accounts[ Index(((int)((P4 *)_this)->acc_id), 7) ].reserved;
-		now.accounts[ Index(((P4 *)_this)->acc_id, 7) ].reserved = (now.accounts[ Index(((int)((P4 *)_this)->acc_id), 7) ].reserved-((P4 *)_this)->amount);
-#ifdef VAR_RANGES
-		logval("accounts[reserve_ATM_cash:acc_id].reserved", now.accounts[ Index(((int)((P4 *)_this)->acc_id), 7) ].reserved);
-#endif
-		;
-		/* merge: transactions[tx].status = REJECTED(18, 8, 18) */
-		reached[4][8] = 1;
-		(trpt+1)->bup.ovals[1] = now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].status;
-		now.transactions[ Index(((P4 *)_this)->tx, 7) ].status = 12;
-#ifdef VAR_RANGES
-		logval("transactions[reserve_ATM_cash:tx].status", now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].status);
-#endif
-		;
-		/* merge: transactions[tx].reason = INSUFFICIENT_CASH(18, 9, 18) */
-		reached[4][9] = 1;
-		(trpt+1)->bup.ovals[2] = now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].reason;
-		now.transactions[ Index(((P4 *)_this)->tx, 7) ].reason = 16;
-#ifdef VAR_RANGES
-		logval("transactions[reserve_ATM_cash:tx].reason", now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].reason);
-#endif
-		;
-		/* merge: success = 0(18, 10, 18) */
-		reached[4][10] = 1;
-		(trpt+1)->bup.ovals[3] = ((int)((P4 *)_this)->success);
+		reached[4][6] = 1;
+		(trpt+1)->bup.oval = ((int)((P4 *)_this)->success);
 		((P4 *)_this)->success = 0;
 #ifdef VAR_RANGES
 		logval("reserve_ATM_cash:success", ((int)((P4 *)_this)->success));
 #endif
 		;
-		/* merge: .(goto)(18, 12, 18) */
-		reached[4][12] = 1;
+		/* merge: .(goto)(22, 8, 22) */
+		reached[4][8] = 1;
 		;
-		_m = 3; goto P999; /* 4 */
-	case 52: // STATE 14 - reserve_request.pml:65 - [(success)] (0:0:1 - 1)
+		_m = 3; goto P999; /* 1 */
+	case 53: // STATE 10 - reserve_request.pml:64 - [(success)] (0:0:1 - 1)
 		IfNotBlocked
-		reached[4][14] = 1;
+		reached[4][10] = 1;
 		if (!(((int)((P4 *)_this)->success)))
 			continue;
 		if (TstOnly) return 1; /* TT */
@@ -1073,9 +1060,24 @@
 #endif
 			((P4 *)_this)->success = 0;
 		_m = 3; goto P999; /* 0 */
-	case 53: // STATE 15 - reserve_request.pml:65 - [transaction_reserve!tx,acc_id,atm_id,amount] (0:0:0 - 1)
+	case 54: // STATE 11 - reserve_request.pml:65 - [transactions[tx].status = RESERVED] (0:0:1 - 1)
 		IfNotBlocked
-		reached[4][15] = 1;
+		reached[4][11] = 1;
+		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].status;
+		now.transactions[ Index(((P4 *)_this)->tx, 7) ].status = 13;
+#ifdef VAR_RANGES
+		logval("transactions[reserve_ATM_cash:tx].status", now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].status);
+#endif
+		;
+		_m = 3; goto P999; /* 0 */
+	case 55: // STATE 12 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:0:0 - 1)
+		IfNotBlocked
+		reached[4][12] = 1;
+		Printf("[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\n", ((int)((P4 *)_this)->tx), ((int)now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].account_id), ((int)now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].atm_id), now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].amount, now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].status, now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].reason);
+		_m = 3; goto P999; /* 0 */
+	case 56: // STATE 14 - reserve_request.pml:67 - [transaction_reserve!tx,account_id,atm_id,amount] (0:0:0 - 1)
+		IfNotBlocked
+		reached[4][14] = 1;
 		if (q_full(now.transaction_reserve))
 			continue;
 #ifdef HAS_CODE
@@ -1083,22 +1085,62 @@
 			char simtmp[64];
 			sprintf(simvals, "%d!", now.transaction_reserve);
 		sprintf(simtmp, "%d", ((int)((P4 *)_this)->tx)); strcat(simvals, simtmp);		strcat(simvals, ",");
-		sprintf(simtmp, "%d", ((int)((P4 *)_this)->acc_id)); strcat(simvals, simtmp);		strcat(simvals, ",");
+		sprintf(simtmp, "%d", ((int)((P4 *)_this)->account_id)); strcat(simvals, simtmp);		strcat(simvals, ",");
 		sprintf(simtmp, "%d", ((int)((P4 *)_this)->atm_id)); strcat(simvals, simtmp);		strcat(simvals, ",");
 		sprintf(simtmp, "%d", ((P4 *)_this)->amount); strcat(simvals, simtmp);		}
 #endif
 		
-		qsend(now.transaction_reserve, 0, ((int)((P4 *)_this)->tx), ((int)((P4 *)_this)->acc_id), ((int)((P4 *)_this)->atm_id), ((P4 *)_this)->amount, 4);
+		qsend(now.transaction_reserve, 0, ((int)((P4 *)_this)->tx), ((int)((P4 *)_this)->account_id), ((int)((P4 *)_this)->atm_id), ((P4 *)_this)->amount, 4);
 		if (q_zero(now.transaction_reserve)) { boq = now.transaction_reserve; };
 		_m = 2; goto P999; /* 0 */
-	case 54: // STATE 23 - reserve_request.pml:69 - [-end-] (0:0:0 - 1)
+	case 57: // STATE 16 - reserve_request.pml:69 - [accounts[account_id].reserved = (accounts[account_id].reserved-amount)] (0:0:1 - 1)
 		IfNotBlocked
-		reached[4][23] = 1;
+		reached[4][16] = 1;
+		(trpt+1)->bup.oval = now.accounts[ Index(((int)((P4 *)_this)->account_id), 7) ].reserved;
+		now.accounts[ Index(((P4 *)_this)->account_id, 7) ].reserved = (now.accounts[ Index(((int)((P4 *)_this)->account_id), 7) ].reserved-((P4 *)_this)->amount);
+#ifdef VAR_RANGES
+		logval("accounts[reserve_ATM_cash:account_id].reserved", now.accounts[ Index(((int)((P4 *)_this)->account_id), 7) ].reserved);
+#endif
+		;
+		_m = 3; goto P999; /* 0 */
+	case 58: // STATE 17 - reserve_request.pml:70 - [transactions[tx].status = REJECTED] (0:0:1 - 1)
+		IfNotBlocked
+		reached[4][17] = 1;
+		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].status;
+		now.transactions[ Index(((P4 *)_this)->tx, 7) ].status = 12;
+#ifdef VAR_RANGES
+		logval("transactions[reserve_ATM_cash:tx].status", now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].status);
+#endif
+		;
+		_m = 3; goto P999; /* 0 */
+	case 59: // STATE 18 - reserve_request.pml:71 - [transactions[tx].reason = INSUFFICIENT_CASH] (0:0:1 - 1)
+		IfNotBlocked
+		reached[4][18] = 1;
+		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].reason;
+		now.transactions[ Index(((P4 *)_this)->tx, 7) ].reason = 16;
+#ifdef VAR_RANGES
+		logval("transactions[reserve_ATM_cash:tx].reason", now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].reason);
+#endif
+		;
+		_m = 3; goto P999; /* 0 */
+	case 60: // STATE 19 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:0:0 - 1)
+		IfNotBlocked
+		reached[4][19] = 1;
+		Printf("[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\n", ((int)((P4 *)_this)->tx), ((int)now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].account_id), ((int)now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].atm_id), now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].amount, now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].status, now.transactions[ Index(((int)((P4 *)_this)->tx), 7) ].reason);
+		_m = 3; goto P999; /* 0 */
+	case 61: // STATE 21 - reserve_request.pml:73 - [printf('[TX %d] Released account funds\\n',tx)] (0:0:0 - 1)
+		IfNotBlocked
+		reached[4][21] = 1;
+		Printf("[TX %d] Released account funds\n", ((int)((P4 *)_this)->tx));
+		_m = 3; goto P999; /* 0 */
+	case 62: // STATE 27 - reserve_request.pml:76 - [-end-] (0:0:0 - 1)
+		IfNotBlocked
+		reached[4][27] = 1;
 		if (!delproc(1, II)) continue;
 		_m = 3; goto P999; /* 0 */
 
 		 /* PROC reserve_account_funds */
-	case 55: // STATE 1 - reserve_request.pml:23 - [pending_request?tx,acc_id,atm_id,amount] (0:0:4 - 1)
+	case 63: // STATE 1 - reserve_request.pml:23 - [pending_request?tx,account_id,atm_id,amount] (0:0:4 - 1)
 		reached[3][1] = 1;
 		if (q_zero(now.pending_request))
 		{	if (boq != now.pending_request) continue;
@@ -1110,7 +1152,7 @@
 		XX=1;
 		(trpt+1)->bup.ovals = grab_ints(4);
 		(trpt+1)->bup.ovals[0] = ((int)((P3 *)_this)->tx);
-		(trpt+1)->bup.ovals[1] = ((int)((P3 *)_this)->acc_id);
+		(trpt+1)->bup.ovals[1] = ((int)((P3 *)_this)->account_id);
 		(trpt+1)->bup.ovals[2] = ((int)((P3 *)_this)->atm_id);
 		(trpt+1)->bup.ovals[3] = ((P3 *)_this)->amount;
 		;
@@ -1119,9 +1161,9 @@
 		logval("reserve_account_funds:tx", ((int)((P3 *)_this)->tx));
 #endif
 		;
-		((P3 *)_this)->acc_id = qrecv(now.pending_request, XX-1, 1, 0);
+		((P3 *)_this)->account_id = qrecv(now.pending_request, XX-1, 1, 0);
 #ifdef VAR_RANGES
-		logval("reserve_account_funds:acc_id", ((int)((P3 *)_this)->acc_id));
+		logval("reserve_account_funds:account_id", ((int)((P3 *)_this)->account_id));
 #endif
 		;
 		((P3 *)_this)->atm_id = qrecv(now.pending_request, XX-1, 2, 0);
@@ -1141,7 +1183,7 @@
 			sprintf(simvals, "%d?", now.pending_request);
 			sprintf(simtmp, "%d", ((int)((P3 *)_this)->tx)); strcat(simvals, simtmp);
 			strcat(simvals, ",");
-			sprintf(simtmp, "%d", ((int)((P3 *)_this)->acc_id)); strcat(simvals, simtmp);
+			sprintf(simtmp, "%d", ((int)((P3 *)_this)->account_id)); strcat(simvals, simtmp);
 			strcat(simvals, ",");
 			sprintf(simtmp, "%d", ((int)((P3 *)_this)->atm_id)); strcat(simvals, simtmp);
 			strcat(simvals, ",");
@@ -1171,21 +1213,21 @@
 
 		};
 		_m = 4; goto P999; /* 0 */
-	case 56: // STATE 2 - reserve_request.pml:26 - [((amount<=(accounts[acc_id].balance-accounts[acc_id].reserved)))] (16:0:2 - 1)
+	case 64: // STATE 2 - reserve_request.pml:26 - [((amount<=(accounts[account_id].balance-accounts[account_id].reserved)))] (18:0:2 - 1)
 		IfNotBlocked
 		reached[3][2] = 1;
-		if (!((((P3 *)_this)->amount<=(now.accounts[ Index(((int)((P3 *)_this)->acc_id), 7) ].balance-now.accounts[ Index(((int)((P3 *)_this)->acc_id), 7) ].reserved))))
+		if (!((((P3 *)_this)->amount<=(now.accounts[ Index(((int)((P3 *)_this)->account_id), 7) ].balance-now.accounts[ Index(((int)((P3 *)_this)->account_id), 7) ].reserved))))
 			continue;
-		/* merge: accounts[acc_id].reserved = (accounts[acc_id].reserved+amount)(16, 3, 16) */
+		/* merge: accounts[account_id].reserved = (accounts[account_id].reserved+amount)(18, 3, 18) */
 		reached[3][3] = 1;
 		(trpt+1)->bup.ovals = grab_ints(2);
-		(trpt+1)->bup.ovals[0] = now.accounts[ Index(((int)((P3 *)_this)->acc_id), 7) ].reserved;
-		now.accounts[ Index(((P3 *)_this)->acc_id, 7) ].reserved = (now.accounts[ Index(((int)((P3 *)_this)->acc_id), 7) ].reserved+((P3 *)_this)->amount);
+		(trpt+1)->bup.ovals[0] = now.accounts[ Index(((int)((P3 *)_this)->account_id), 7) ].reserved;
+		now.accounts[ Index(((P3 *)_this)->account_id, 7) ].reserved = (now.accounts[ Index(((int)((P3 *)_this)->account_id), 7) ].reserved+((P3 *)_this)->amount);
 #ifdef VAR_RANGES
-		logval("accounts[reserve_account_funds:acc_id].reserved", now.accounts[ Index(((int)((P3 *)_this)->acc_id), 7) ].reserved);
+		logval("accounts[reserve_account_funds:account_id].reserved", now.accounts[ Index(((int)((P3 *)_this)->account_id), 7) ].reserved);
 #endif
 		;
-		/* merge: success = 1(16, 4, 16) */
+		/* merge: success = 1(18, 4, 18) */
 		reached[3][4] = 1;
 		(trpt+1)->bup.ovals[1] = ((int)((P3 *)_this)->success);
 		((P3 *)_this)->success = 1;
@@ -1193,48 +1235,31 @@
 		logval("reserve_account_funds:success", ((int)((P3 *)_this)->success));
 #endif
 		;
-		/* merge: .(goto)(16, 10, 16) */
-		reached[3][10] = 1;
+		/* merge: .(goto)(18, 8, 18) */
+		reached[3][8] = 1;
 		;
 		_m = 3; goto P999; /* 3 */
-	case 57: // STATE 10 - reserve_request.pml:34 - [.(goto)] (0:16:0 - 2)
+	case 65: // STATE 8 - reserve_request.pml:32 - [.(goto)] (0:18:0 - 2)
 		IfNotBlocked
-		reached[3][10] = 1;
+		reached[3][8] = 1;
 		;
 		_m = 3; goto P999; /* 0 */
-	case 58: // STATE 6 - reserve_request.pml:30 - [transactions[tx].status = REJECTED] (0:16:3 - 1)
+	case 66: // STATE 6 - reserve_request.pml:30 - [success = 0] (0:18:1 - 1)
 		IfNotBlocked
 		reached[3][6] = 1;
-		(trpt+1)->bup.ovals = grab_ints(3);
-		(trpt+1)->bup.ovals[0] = now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].status;
-		now.transactions[ Index(((P3 *)_this)->tx, 7) ].status = 12;
-#ifdef VAR_RANGES
-		logval("transactions[reserve_account_funds:tx].status", now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].status);
-#endif
-		;
-		/* merge: transactions[tx].reason = INSUFFICIENT_FUNDS(16, 7, 16) */
-		reached[3][7] = 1;
-		(trpt+1)->bup.ovals[1] = now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].reason;
-		now.transactions[ Index(((P3 *)_this)->tx, 7) ].reason = 17;
-#ifdef VAR_RANGES
-		logval("transactions[reserve_account_funds:tx].reason", now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].reason);
-#endif
-		;
-		/* merge: success = 0(16, 8, 16) */
-		reached[3][8] = 1;
-		(trpt+1)->bup.ovals[2] = ((int)((P3 *)_this)->success);
+		(trpt+1)->bup.oval = ((int)((P3 *)_this)->success);
 		((P3 *)_this)->success = 0;
 #ifdef VAR_RANGES
 		logval("reserve_account_funds:success", ((int)((P3 *)_this)->success));
 #endif
 		;
-		/* merge: .(goto)(16, 10, 16) */
-		reached[3][10] = 1;
+		/* merge: .(goto)(18, 8, 18) */
+		reached[3][8] = 1;
 		;
-		_m = 3; goto P999; /* 3 */
-	case 59: // STATE 12 - reserve_request.pml:37 - [(success)] (0:0:1 - 1)
+		_m = 3; goto P999; /* 1 */
+	case 67: // STATE 10 - reserve_request.pml:35 - [(success)] (12:0:1 - 1)
 		IfNotBlocked
-		reached[3][12] = 1;
+		reached[3][10] = 1;
 		if (!(((int)((P3 *)_this)->success)))
 			continue;
 		if (TstOnly) return 1; /* TT */
@@ -1243,10 +1268,13 @@
 		if (!readtrail)
 #endif
 			((P3 *)_this)->success = 0;
-		_m = 3; goto P999; /* 0 */
-	case 60: // STATE 13 - reserve_request.pml:37 - [reserve_cash!tx,acc_id,atm_id,amount] (0:0:0 - 1)
+		/* merge: printf('[TX %d] Account funds reserved\\n',tx)(0, 11, 12) */
+		reached[3][11] = 1;
+		Printf("[TX %d] Account funds reserved\n", ((int)((P3 *)_this)->tx));
+		_m = 3; goto P999; /* 1 */
+	case 68: // STATE 12 - reserve_request.pml:37 - [reserve_cash!tx,account_id,atm_id,amount] (0:0:0 - 1)
 		IfNotBlocked
-		reached[3][13] = 1;
+		reached[3][12] = 1;
 		if (q_full(now.reserve_cash))
 			continue;
 #ifdef HAS_CODE
@@ -1254,22 +1282,47 @@
 			char simtmp[64];
 			sprintf(simvals, "%d!", now.reserve_cash);
 		sprintf(simtmp, "%d", ((int)((P3 *)_this)->tx)); strcat(simvals, simtmp);		strcat(simvals, ",");
-		sprintf(simtmp, "%d", ((int)((P3 *)_this)->acc_id)); strcat(simvals, simtmp);		strcat(simvals, ",");
+		sprintf(simtmp, "%d", ((int)((P3 *)_this)->account_id)); strcat(simvals, simtmp);		strcat(simvals, ",");
 		sprintf(simtmp, "%d", ((int)((P3 *)_this)->atm_id)); strcat(simvals, simtmp);		strcat(simvals, ",");
 		sprintf(simtmp, "%d", ((P3 *)_this)->amount); strcat(simvals, simtmp);		}
 #endif
 		
-		qsend(now.reserve_cash, 0, ((int)((P3 *)_this)->tx), ((int)((P3 *)_this)->acc_id), ((int)((P3 *)_this)->atm_id), ((P3 *)_this)->amount, 4);
+		qsend(now.reserve_cash, 0, ((int)((P3 *)_this)->tx), ((int)((P3 *)_this)->account_id), ((int)((P3 *)_this)->atm_id), ((P3 *)_this)->amount, 4);
 		if (q_zero(now.reserve_cash)) { boq = now.reserve_cash; };
 		_m = 2; goto P999; /* 0 */
-	case 61: // STATE 21 - reserve_request.pml:41 - [-end-] (0:0:0 - 1)
+	case 69: // STATE 14 - reserve_request.pml:39 - [transactions[tx].status = REJECTED] (0:0:1 - 1)
 		IfNotBlocked
-		reached[3][21] = 1;
+		reached[3][14] = 1;
+		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].status;
+		now.transactions[ Index(((P3 *)_this)->tx, 7) ].status = 12;
+#ifdef VAR_RANGES
+		logval("transactions[reserve_account_funds:tx].status", now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].status);
+#endif
+		;
+		_m = 3; goto P999; /* 0 */
+	case 70: // STATE 15 - reserve_request.pml:40 - [transactions[tx].reason = INSUFFICIENT_FUNDS] (0:0:1 - 1)
+		IfNotBlocked
+		reached[3][15] = 1;
+		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].reason;
+		now.transactions[ Index(((P3 *)_this)->tx, 7) ].reason = 17;
+#ifdef VAR_RANGES
+		logval("transactions[reserve_account_funds:tx].reason", now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].reason);
+#endif
+		;
+		_m = 3; goto P999; /* 0 */
+	case 71: // STATE 16 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:0:0 - 1)
+		IfNotBlocked
+		reached[3][16] = 1;
+		Printf("[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\n", ((int)((P3 *)_this)->tx), ((int)now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].account_id), ((int)now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].atm_id), now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].amount, now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].status, now.transactions[ Index(((int)((P3 *)_this)->tx), 7) ].reason);
+		_m = 3; goto P999; /* 0 */
+	case 72: // STATE 23 - reserve_request.pml:44 - [-end-] (0:0:0 - 1)
+		IfNotBlocked
+		reached[3][23] = 1;
 		if (!delproc(1, II)) continue;
 		_m = 3; goto P999; /* 0 */
 
 		 /* PROC Account_validation */
-	case 62: // STATE 1 - pending_state.pml:87 - [bank_request?tx,account_id,atm_id,amount] (0:0:4 - 1)
+	case 73: // STATE 1 - pending_state.pml:87 - [bank_request?tx,account_id,atm_id,amount] (0:0:4 - 1)
 		reached[2][1] = 1;
 		if (q_zero(now.bank_request))
 		{	if (boq != now.bank_request) continue;
@@ -1342,7 +1395,7 @@
 
 		};
 		_m = 4; goto P999; /* 0 */
-	case 63: // STATE 2 - pending_state.pml:89 - [transactions[tx].status = PENDING] (0:5:1 - 1)
+	case 74: // STATE 2 - pending_state.pml:88 - [transactions[tx].status = PENDING] (0:0:1 - 1)
 		IfNotBlocked
 		reached[2][2] = 1;
 		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].status;
@@ -1351,21 +1404,25 @@
 		logval("transactions[Account_validation:tx].status", now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].status);
 #endif
 		;
-		/* merge: printf('[TX %d] Bank received request; validation started\\n',tx)(5, 3, 5) */
+		_m = 3; goto P999; /* 0 */
+	case 75: // STATE 3 - pending_state.pml:89 - [printf('[TX %d] Bank received request; validation started\\n',tx)] (0:0:0 - 1)
+		IfNotBlocked
 		reached[2][3] = 1;
 		Printf("[TX %d] Bank received request; validation started\n", ((int)((P2 *)_this)->tx));
-		_m = 3; goto P999; /* 1 */
-	case 64: // STATE 4 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:0:0 - 1)
+		_m = 3; goto P999; /* 0 */
+	case 76: // STATE 4 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:0:0 - 1)
 		IfNotBlocked
 		reached[2][4] = 1;
 		Printf("[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\n", ((int)((P2 *)_this)->tx), ((int)now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].account_id), ((int)now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].atm_id), now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].amount, now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].status, now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason);
 		_m = 3; goto P999; /* 0 */
-	case 65: // STATE 6 - pending_state.pml:95 - [((account_id>=7))] (42:0:1 - 1)
+	case 77: // STATE 6 - pending_state.pml:94 - [((account_id>=7))] (0:0:0 - 1)
 		IfNotBlocked
 		reached[2][6] = 1;
 		if (!((((int)((P2 *)_this)->account_id)>=7)))
 			continue;
-		/* merge: transactions[tx].reason = INVALID_ACCOUNT(0, 7, 42) */
+		_m = 3; goto P999; /* 0 */
+	case 78: // STATE 7 - pending_state.pml:95 - [transactions[tx].reason = INVALID_ACCOUNT] (0:0:1 - 1)
+		IfNotBlocked
 		reached[2][7] = 1;
 		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason;
 		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = 20;
@@ -1373,21 +1430,20 @@
 		logval("transactions[Account_validation:tx].reason", now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason);
 #endif
 		;
-		/* merge: .(goto)(0, 29, 42) */
-		reached[2][29] = 1;
-		;
-		_m = 3; goto P999; /* 2 */
-	case 66: // STATE 9 - pending_state.pml:98 - [printf('[TX %d] owner=%e balance=%d reserved=%d ATM_cash=%d ATM_reserved=%d\\n',tx,accounts[account_id].owner,accounts[account_id].balance,accounts[account_id].reserved,atm_cash[atm_id],reserved_cash[atm_id])] (0:0:0 - 1)
+		_m = 3; goto P999; /* 0 */
+	case 79: // STATE 9 - pending_state.pml:97 - [printf('[TX %d] owner=%e balance=%d reserved=%d ATM_cash=%d ATM_reserved=%d\\n',tx,accounts[account_id].owner,accounts[account_id].balance,accounts[account_id].reserved,atm_cash[atm_id],reserved_cash[atm_id])] (0:0:0 - 1)
 		IfNotBlocked
 		reached[2][9] = 1;
 		Printf("[TX %d] owner=%e balance=%d reserved=%d ATM_cash=%d ATM_reserved=%d\n", ((int)((P2 *)_this)->tx), now.accounts[ Index(((int)((P2 *)_this)->account_id), 7) ].owner, now.accounts[ Index(((int)((P2 *)_this)->account_id), 7) ].balance, now.accounts[ Index(((int)((P2 *)_this)->account_id), 7) ].reserved, now.atm_cash[ Index(((int)((P2 *)_this)->atm_id), 2) ], now.reserved_cash[ Index(((int)((P2 *)_this)->atm_id), 2) ]);
 		_m = 3; goto P999; /* 0 */
-	case 67: // STATE 10 - pending_state.pml:104 - [((amount<=0))] (42:0:1 - 1)
+	case 80: // STATE 10 - pending_state.pml:103 - [((amount<=0))] (0:0:0 - 1)
 		IfNotBlocked
 		reached[2][10] = 1;
 		if (!((((P2 *)_this)->amount<=0)))
 			continue;
-		/* merge: transactions[tx].reason = INVALID_AMOUNT(0, 11, 42) */
+		_m = 3; goto P999; /* 0 */
+	case 81: // STATE 11 - pending_state.pml:104 - [transactions[tx].reason = INVALID_AMOUNT] (0:0:1 - 1)
+		IfNotBlocked
 		reached[2][11] = 1;
 		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason;
 		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = 19;
@@ -1395,19 +1451,15 @@
 		logval("transactions[Account_validation:tx].reason", now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason);
 #endif
 		;
-		/* merge: .(goto)(0, 27, 42) */
-		reached[2][27] = 1;
-		;
-		/* merge: .(goto)(0, 29, 42) */
-		reached[2][29] = 1;
-		;
-		_m = 3; goto P999; /* 3 */
-	case 68: // STATE 12 - pending_state.pml:106 - [((amount>1000))] (42:0:1 - 1)
+		_m = 3; goto P999; /* 0 */
+	case 82: // STATE 12 - pending_state.pml:105 - [((amount>1000))] (0:0:0 - 1)
 		IfNotBlocked
 		reached[2][12] = 1;
 		if (!((((P2 *)_this)->amount>1000)))
 			continue;
-		/* merge: transactions[tx].reason = LIMIT_EXCEEDED(0, 13, 42) */
+		_m = 3; goto P999; /* 0 */
+	case 83: // STATE 13 - pending_state.pml:106 - [transactions[tx].reason = LIMIT_EXCEEDED] (0:0:1 - 1)
+		IfNotBlocked
 		reached[2][13] = 1;
 		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason;
 		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = 18;
@@ -1415,19 +1467,15 @@
 		logval("transactions[Account_validation:tx].reason", now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason);
 #endif
 		;
-		/* merge: .(goto)(0, 27, 42) */
-		reached[2][27] = 1;
-		;
-		/* merge: .(goto)(0, 29, 42) */
-		reached[2][29] = 1;
-		;
-		_m = 3; goto P999; /* 3 */
-	case 69: // STATE 15 - pending_state.pml:110 - [((amount>(accounts[account_id].balance-accounts[account_id].reserved)))] (42:0:1 - 1)
+		_m = 3; goto P999; /* 0 */
+	case 84: // STATE 15 - pending_state.pml:109 - [((amount>(accounts[account_id].balance-accounts[account_id].reserved)))] (0:0:0 - 1)
 		IfNotBlocked
 		reached[2][15] = 1;
 		if (!((((P2 *)_this)->amount>(now.accounts[ Index(((int)((P2 *)_this)->account_id), 7) ].balance-now.accounts[ Index(((int)((P2 *)_this)->account_id), 7) ].reserved))))
 			continue;
-		/* merge: transactions[tx].reason = INSUFFICIENT_FUNDS(0, 16, 42) */
+		_m = 3; goto P999; /* 0 */
+	case 85: // STATE 16 - pending_state.pml:110 - [transactions[tx].reason = INSUFFICIENT_FUNDS] (0:0:1 - 1)
+		IfNotBlocked
 		reached[2][16] = 1;
 		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason;
 		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = 17;
@@ -1435,22 +1483,15 @@
 		logval("transactions[Account_validation:tx].reason", now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason);
 #endif
 		;
-		/* merge: .(goto)(0, 25, 42) */
-		reached[2][25] = 1;
-		;
-		/* merge: .(goto)(0, 27, 42) */
-		reached[2][27] = 1;
-		;
-		/* merge: .(goto)(0, 29, 42) */
-		reached[2][29] = 1;
-		;
-		_m = 3; goto P999; /* 4 */
-	case 70: // STATE 18 - pending_state.pml:114 - [((amount>(atm_cash[atm_id]-reserved_cash[atm_id])))] (42:0:1 - 1)
+		_m = 3; goto P999; /* 0 */
+	case 86: // STATE 18 - pending_state.pml:113 - [((amount>(atm_cash[atm_id]-reserved_cash[atm_id])))] (0:0:0 - 1)
 		IfNotBlocked
 		reached[2][18] = 1;
 		if (!((((P2 *)_this)->amount>(now.atm_cash[ Index(((int)((P2 *)_this)->atm_id), 2) ]-now.reserved_cash[ Index(((int)((P2 *)_this)->atm_id), 2) ]))))
 			continue;
-		/* merge: transactions[tx].reason = INSUFFICIENT_CASH(0, 19, 42) */
+		_m = 3; goto P999; /* 0 */
+	case 87: // STATE 19 - pending_state.pml:114 - [transactions[tx].reason = INSUFFICIENT_CASH] (0:0:1 - 1)
+		IfNotBlocked
 		reached[2][19] = 1;
 		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason;
 		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = 16;
@@ -1458,20 +1499,8 @@
 		logval("transactions[Account_validation:tx].reason", now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason);
 #endif
 		;
-		/* merge: .(goto)(0, 23, 42) */
-		reached[2][23] = 1;
-		;
-		/* merge: .(goto)(0, 25, 42) */
-		reached[2][25] = 1;
-		;
-		/* merge: .(goto)(0, 27, 42) */
-		reached[2][27] = 1;
-		;
-		/* merge: .(goto)(0, 29, 42) */
-		reached[2][29] = 1;
-		;
-		_m = 3; goto P999; /* 5 */
-	case 71: // STATE 21 - pending_state.pml:117 - [transactions[tx].reason = VALIDATED] (0:0:1 - 1)
+		_m = 3; goto P999; /* 0 */
+	case 88: // STATE 21 - pending_state.pml:116 - [transactions[tx].reason = VALIDATED] (0:0:1 - 1)
 		IfNotBlocked
 		reached[2][21] = 1;
 		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason;
@@ -1481,24 +1510,20 @@
 #endif
 		;
 		_m = 3; goto P999; /* 0 */
-	case 72: // STATE 30 - pending_state.pml:124 - [((transactions[tx].reason==VALIDATED))] (34:0:0 - 1)
+	case 89: // STATE 30 - pending_state.pml:123 - [((transactions[tx].reason==VALIDATED))] (0:0:0 - 1)
 		IfNotBlocked
 		reached[2][30] = 1;
 		if (!((now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason==21)))
 			continue;
-		/* merge: assert(((amount>0)&&(amount<=1000)))(34, 31, 34) */
+		_m = 3; goto P999; /* 0 */
+	case 90: // STATE 31 - pending_state.pml:124 - [assert(((amount>0)&&(amount<=1000)))] (0:0:0 - 1)
+		IfNotBlocked
 		reached[2][31] = 1;
 		spin_assert(((((P2 *)_this)->amount>0)&&(((P2 *)_this)->amount<=1000)), "((amount>0)&&(amount<=1000))", II, tt, t);
-		/* merge: assert((amount<=(accounts[account_id].balance-accounts[account_id].reserved)))(34, 32, 34) */
-		reached[2][32] = 1;
-		spin_assert((((P2 *)_this)->amount<=(now.accounts[ Index(((int)((P2 *)_this)->account_id), 7) ].balance-now.accounts[ Index(((int)((P2 *)_this)->account_id), 7) ].reserved)), "(amount<=(accounts[account_id].balance-accounts[account_id].reserved))", II, tt, t);
-		/* merge: assert((amount<=(atm_cash[atm_id]-reserved_cash[atm_id])))(34, 33, 34) */
-		reached[2][33] = 1;
-		spin_assert((((P2 *)_this)->amount<=(now.atm_cash[ Index(((int)((P2 *)_this)->atm_id), 2) ]-now.reserved_cash[ Index(((int)((P2 *)_this)->atm_id), 2) ])), "(amount<=(atm_cash[atm_id]-reserved_cash[atm_id]))", II, tt, t);
-		_m = 3; goto P999; /* 3 */
-	case 73: // STATE 34 - pending_state.pml:128 - [pending_request!tx,account_id,atm_id,amount] (0:0:0 - 1)
+		_m = 3; goto P999; /* 0 */
+	case 91: // STATE 32 - pending_state.pml:130 - [pending_request!tx,account_id,atm_id,amount] (0:0:0 - 1)
 		IfNotBlocked
-		reached[2][34] = 1;
+		reached[2][32] = 1;
 		if (q_full(now.pending_request))
 			continue;
 #ifdef HAS_CODE
@@ -1514,47 +1539,19 @@
 		qsend(now.pending_request, 0, ((int)((P2 *)_this)->tx), ((int)((P2 *)_this)->account_id), ((int)((P2 *)_this)->atm_id), ((P2 *)_this)->amount, 4);
 		if (q_zero(now.pending_request)) { boq = now.pending_request; };
 		_m = 2; goto P999; /* 0 */
-	case 74: // STATE 35 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:46:1 - 1)
+	case 92: // STATE 33 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:0:0 - 1)
+		IfNotBlocked
+		reached[2][33] = 1;
+		Printf("[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\n", ((int)((P2 *)_this)->tx), ((int)now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].account_id), ((int)now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].atm_id), now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].amount, now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].status, now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason);
+		_m = 3; goto P999; /* 0 */
+	case 93: // STATE 35 - pending_state.pml:132 - [printf('[TX %d] Queued for reservation; balance and cash unchanged\\n',tx)] (0:0:0 - 1)
 		IfNotBlocked
 		reached[2][35] = 1;
-		Printf("[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\n", ((int)((P2 *)_this)->tx), ((int)now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].account_id), ((int)now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].atm_id), now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].amount, now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].status, now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason);
-		/* merge: printf('[TX %d] Queued for reservation; balance and cash unchanged\\n',tx)(46, 37, 46) */
-		reached[2][37] = 1;
 		Printf("[TX %d] Queued for reservation; balance and cash unchanged\n", ((int)((P2 *)_this)->tx));
-		/* merge: .(goto)(46, 43, 46) */
-		reached[2][43] = 1;
-		;
-		/* merge: checked_count = (checked_count+1)(46, 44, 46) */
-		reached[2][44] = 1;
-		(trpt+1)->bup.oval = ((int)now.checked_count);
-		now.checked_count = (((int)now.checked_count)+1);
-#ifdef VAR_RANGES
-		logval("checked_count", ((int)now.checked_count));
-#endif
-		;
-		/* merge: .(goto)(0, 47, 46) */
-		reached[2][47] = 1;
-		;
-		_m = 3; goto P999; /* 4 */
-	case 75: // STATE 43 - pending_state.pml:135 - [.(goto)] (0:46:1 - 2)
+		_m = 3; goto P999; /* 0 */
+	case 94: // STATE 37 - pending_state.pml:134 - [transactions[tx].status = REJECTED] (0:0:1 - 1)
 		IfNotBlocked
-		reached[2][43] = 1;
-		;
-		/* merge: checked_count = (checked_count+1)(46, 44, 46) */
-		reached[2][44] = 1;
-		(trpt+1)->bup.oval = ((int)now.checked_count);
-		now.checked_count = (((int)now.checked_count)+1);
-#ifdef VAR_RANGES
-		logval("checked_count", ((int)now.checked_count));
-#endif
-		;
-		/* merge: .(goto)(0, 47, 46) */
-		reached[2][47] = 1;
-		;
-		_m = 3; goto P999; /* 2 */
-	case 76: // STATE 39 - pending_state.pml:132 - [transactions[tx].status = REJECTED] (0:0:1 - 1)
-		IfNotBlocked
-		reached[2][39] = 1;
+		reached[2][37] = 1;
 		(trpt+1)->bup.oval = now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].status;
 		now.transactions[ Index(((P2 *)_this)->tx, 7) ].status = 12;
 #ifdef VAR_RANGES
@@ -1562,33 +1559,29 @@
 #endif
 		;
 		_m = 3; goto P999; /* 0 */
-	case 77: // STATE 40 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:46:1 - 1)
+	case 95: // STATE 38 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:0:0 - 1)
 		IfNotBlocked
-		reached[2][40] = 1;
+		reached[2][38] = 1;
 		Printf("[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\n", ((int)((P2 *)_this)->tx), ((int)now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].account_id), ((int)now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].atm_id), now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].amount, now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].status, now.transactions[ Index(((int)((P2 *)_this)->tx), 7) ].reason);
-		/* merge: .(goto)(46, 43, 46) */
-		reached[2][43] = 1;
-		;
-		/* merge: checked_count = (checked_count+1)(46, 44, 46) */
-		reached[2][44] = 1;
+		_m = 3; goto P999; /* 0 */
+	case 96: // STATE 42 - pending_state.pml:137 - [checked_count = (checked_count+1)] (0:0:1 - 3)
+		IfNotBlocked
+		reached[2][42] = 1;
 		(trpt+1)->bup.oval = ((int)now.checked_count);
 		now.checked_count = (((int)now.checked_count)+1);
 #ifdef VAR_RANGES
 		logval("checked_count", ((int)now.checked_count));
 #endif
 		;
-		/* merge: .(goto)(0, 47, 46) */
-		reached[2][47] = 1;
-		;
-		_m = 3; goto P999; /* 3 */
-	case 78: // STATE 49 - pending_state.pml:138 - [-end-] (0:0:0 - 1)
+		_m = 3; goto P999; /* 0 */
+	case 97: // STATE 46 - pending_state.pml:139 - [-end-] (0:0:0 - 1)
 		IfNotBlocked
-		reached[2][49] = 1;
+		reached[2][46] = 1;
 		if (!delproc(1, II)) continue;
 		_m = 3; goto P999; /* 0 */
 
 		 /* PROC ATM */
-	case 79: // STATE 1 - pending_state.pml:75 - [atm_request[id]?tx,account_id,atm_id,amount] (0:0:4 - 1)
+	case 98: // STATE 1 - pending_state.pml:75 - [atm_request[id]?tx,account_id,atm_id,amount] (0:0:4 - 1)
 		reached[1][1] = 1;
 		if (q_zero(now.atm_request[ Index(((int)((P1 *)_this)->id), 2) ]))
 		{	if (boq != now.atm_request[ Index(((int)((P1 *)_this)->id), 2) ]) continue;
@@ -1661,12 +1654,12 @@
 
 		};
 		_m = 4; goto P999; /* 0 */
-	case 80: // STATE 2 - pending_state.pml:76 - [printf('[TX %d] ATM %d received request; forwarding to bank\\n',tx,id)] (0:0:0 - 1)
+	case 99: // STATE 2 - pending_state.pml:76 - [printf('[TX %d] ATM %d received request; forwarding to bank\\n',tx,id)] (0:0:0 - 1)
 		IfNotBlocked
 		reached[1][2] = 1;
 		Printf("[TX %d] ATM %d received request; forwarding to bank\n", ((int)((P1 *)_this)->tx), ((int)((P1 *)_this)->id));
 		_m = 3; goto P999; /* 0 */
-	case 81: // STATE 3 - pending_state.pml:77 - [bank_request!tx,account_id,atm_id,amount] (0:0:0 - 1)
+	case 100: // STATE 3 - pending_state.pml:77 - [bank_request!tx,account_id,atm_id,amount] (0:0:0 - 1)
 		IfNotBlocked
 		reached[1][3] = 1;
 		if (q_full(now.bank_request))
@@ -1684,14 +1677,14 @@
 		qsend(now.bank_request, 0, ((int)((P1 *)_this)->tx), ((int)((P1 *)_this)->account_id), ((int)((P1 *)_this)->atm_id), ((P1 *)_this)->amount, 4);
 		if (q_zero(now.bank_request)) { boq = now.bank_request; };
 		_m = 2; goto P999; /* 0 */
-	case 82: // STATE 7 - pending_state.pml:79 - [-end-] (0:0:0 - 1)
+	case 101: // STATE 7 - pending_state.pml:79 - [-end-] (0:0:0 - 1)
 		IfNotBlocked
 		reached[1][7] = 1;
 		if (!delproc(1, II)) continue;
 		_m = 3; goto P999; /* 0 */
 
 		 /* PROC Withdraw_request */
-	case 83: // STATE 1 - pending_state.pml:57 - [assert((tx<7))] (0:9:5 - 1)
+	case 102: // STATE 1 - pending_state.pml:57 - [assert((tx<7))] (0:9:5 - 1)
 		IfNotBlocked
 		reached[0][1] = 1;
 		spin_assert((((int)((P0 *)_this)->tx)<7), "(tx<7)", II, tt, t);
@@ -1740,12 +1733,12 @@
 #endif
 		;
 		_m = 3; goto P999; /* 6 */
-	case 84: // STATE 8 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:0:0 - 1)
+	case 103: // STATE 8 - pending_state.pml:48 - [printf('[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\\n',tx,transactions[tx].account_id,transactions[tx].atm_id,transactions[tx].amount,transactions[tx].status,transactions[tx].reason)] (0:0:0 - 1)
 		IfNotBlocked
 		reached[0][8] = 1;
 		Printf("[TX %d] account=%d ATM=%d amount=%d state=%e reason=%e\n", ((int)((P0 *)_this)->tx), ((int)now.transactions[ Index(((int)((P0 *)_this)->tx), 7) ].account_id), ((int)now.transactions[ Index(((int)((P0 *)_this)->tx), 7) ].atm_id), now.transactions[ Index(((int)((P0 *)_this)->tx), 7) ].amount, now.transactions[ Index(((int)((P0 *)_this)->tx), 7) ].status, now.transactions[ Index(((int)((P0 *)_this)->tx), 7) ].reason);
 		_m = 3; goto P999; /* 0 */
-	case 85: // STATE 11 - pending_state.pml:66 - [atm_request[atm_id]!tx,account_id,atm_id,amount] (0:0:0 - 1)
+	case 104: // STATE 11 - pending_state.pml:66 - [atm_request[atm_id]!tx,account_id,atm_id,amount] (0:0:0 - 1)
 		IfNotBlocked
 		reached[0][11] = 1;
 		if (q_full(now.atm_request[ Index(((int)((P0 *)_this)->atm_id), 2) ]))
@@ -1763,7 +1756,7 @@
 		qsend(now.atm_request[ Index(((int)((P0 *)_this)->atm_id), 2) ], 0, ((int)((P0 *)_this)->tx), ((int)((P0 *)_this)->account_id), ((int)((P0 *)_this)->atm_id), ((P0 *)_this)->amount, 4);
 		if (q_zero(now.atm_request[ Index(((int)((P0 *)_this)->atm_id), 2) ])) { boq = now.atm_request[ Index(((int)((P0 *)_this)->atm_id), 2) ]; };
 		_m = 2; goto P999; /* 0 */
-	case 86: // STATE 12 - pending_state.pml:67 - [-end-] (0:0:0 - 1)
+	case 105: // STATE 12 - pending_state.pml:67 - [-end-] (0:0:0 - 1)
 		IfNotBlocked
 		reached[0][12] = 1;
 		if (!delproc(1, II)) continue;

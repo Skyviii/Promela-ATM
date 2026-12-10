@@ -37,12 +37,15 @@ init {
          * Edit these amounts/IDs to simulate other validation cases.
          * Account IDs use 0..6 and ATM IDs use 0..1.
          */
-        run Withdraw_request(0, BACH,   0, 500);
-        run Withdraw_request(1, KHANH,  1, 200);
-        run Withdraw_request(2, VU,     0, 100);
+        run Withdraw_request(0, BACH,   0, 700);
+        run Withdraw_request(1, VU,  1, 400);
+        run Withdraw_request(2, VU,   0, 400);
         run Withdraw_request(3, NGUYEN, 1, 1000);
         run Withdraw_request(4, HIEU,   0, 400);
-        run Withdraw_request(5, PHAT,   1, 300);
-        run Withdraw_request(6, KHOA,   0, 500);
+        // run Withdraw_request(5, PHAT,   1, 300);
+        // run Withdraw_request(6, KHOA,   0, 500);
+        // run Withdraw_request(0, DUC,    0, 100);    /* INVALID_ACCOUNT*/
+        // run Withdraw_request(1, BACH, 0, 0);      /* INVALID_AMOUNT */
+        // run Withdraw_request(2, BACH, 0, 1500);   /* LIMIT_EXCEEDED: 1500 > 1000 */
     }
 }

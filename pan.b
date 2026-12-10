@@ -173,21 +173,7 @@
 		;
 		goto R999;
 
-	case 26: // STATE 48
-		;
-		;
-		delproc(0, now._nr_pr-1);
-		;
-		goto R999;
-
-	case 27: // STATE 49
-		;
-		;
-		delproc(0, now._nr_pr-1);
-		;
-		goto R999;
-
-	case 28: // STATE 51
+	case 26: // STATE 49
 		;
 		p_restor(II);
 		;
@@ -196,7 +182,7 @@
 
 		 /* PROC Result_Confirmation */
 
-	case 29: // STATE 1
+	case 27: // STATE 1
 		;
 		XX = 1;
 		unrecv(now.dispense_result, XX-1, 0, ((int)((P7 *)_this)->tx), 1);
@@ -208,42 +194,42 @@
 		ungrab_ints(trpt->bup.ovals, 2);
 		goto R999;
 
-	case 30: // STATE 2
+	case 28: // STATE 2
 		;
-		((P7 *)_this)->acc_id = trpt->bup.oval;
+		((P7 *)_this)->account_id = trpt->bup.oval;
 		;
 		goto R999;
 
-	case 31: // STATE 3
+	case 29: // STATE 3
 		;
 	/* 0 */	((P7 *)_this)->dispensed = trpt->bup.oval;
 		;
 		;
 		goto R999;
 
-	case 32: // STATE 4
+	case 30: // STATE 4
 		;
 		now.transactions[ Index(((P7 *)_this)->tx, 7) ].status = trpt->bup.oval;
 		;
 		goto R999;
 
-	case 33: // STATE 7
+	case 31: // STATE 7
 		;
 	/* 0 */	((P7 *)_this)->dispensed = trpt->bup.oval;
 		;
 		;
 		goto R999;
 
-	case 34: // STATE 10
+	case 32: // STATE 10
 		;
 		now.transactions[ Index(((P7 *)_this)->tx, 7) ].status = trpt->bup.ovals[2];
 		now.atm_cash[ Index(now.transactions[ Index(((P7 *)_this)->tx, 7) ].atm_id, 2) ] = trpt->bup.ovals[1];
-		now.accounts[ Index(((P7 *)_this)->acc_id, 7) ].balance = trpt->bup.ovals[0];
+		now.accounts[ Index(((P7 *)_this)->account_id, 7) ].balance = trpt->bup.ovals[0];
 		;
 		ungrab_ints(trpt->bup.ovals, 3);
 		goto R999;
 
-	case 35: // STATE 18
+	case 33: // STATE 18
 		;
 		p_restor(II);
 		;
@@ -252,17 +238,17 @@
 
 		 /* PROC ATM_Dispensing */
 
-	case 36: // STATE 1
+	case 34: // STATE 1
 		;
 	/* 1 */	((P6 *)_this)->amount = trpt->bup.ovals[5];
-	/* 0 */	((P6 *)_this)->acc_id = trpt->bup.ovals[4];
+	/* 0 */	((P6 *)_this)->account_id = trpt->bup.ovals[4];
 		XX = 1;
 		unrecv(now.dispense_request, XX-1, 0, ((int)((P6 *)_this)->tx), 1);
-		unrecv(now.dispense_request, XX-1, 1, ((int)((P6 *)_this)->acc_id), 0);
+		unrecv(now.dispense_request, XX-1, 1, ((int)((P6 *)_this)->account_id), 0);
 		unrecv(now.dispense_request, XX-1, 2, ((int)((P6 *)_this)->atm_id), 0);
 		unrecv(now.dispense_request, XX-1, 3, ((P6 *)_this)->amount, 0);
 		((P6 *)_this)->tx = trpt->bup.ovals[0];
-		((P6 *)_this)->acc_id = trpt->bup.ovals[1];
+		((P6 *)_this)->account_id = trpt->bup.ovals[1];
 		((P6 *)_this)->atm_id = trpt->bup.ovals[2];
 		((P6 *)_this)->amount = trpt->bup.ovals[3];
 		;
@@ -272,25 +258,25 @@
 ;
 		;
 		
-	case 38: // STATE 3
+	case 36: // STATE 3
 		;
 		((P6 *)_this)->dispensed = trpt->bup.oval;
 		;
 		goto R999;
 
-	case 39: // STATE 4
+	case 37: // STATE 4
 		;
 		((P6 *)_this)->dispensed = trpt->bup.oval;
 		;
 		goto R999;
 
-	case 40: // STATE 7
+	case 38: // STATE 7
 		;
 		_m = unsend(now.dispense_result);
 		;
 		goto R999;
 
-	case 41: // STATE 11
+	case 39: // STATE 11
 		;
 		p_restor(II);
 		;
@@ -299,15 +285,15 @@
 
 		 /* PROC commit_transaction */
 
-	case 42: // STATE 1
+	case 40: // STATE 1
 		;
 		XX = 1;
 		unrecv(now.transaction_reserve, XX-1, 0, ((int)((P5 *)_this)->tx), 1);
-		unrecv(now.transaction_reserve, XX-1, 1, ((int)((P5 *)_this)->acc_id), 0);
+		unrecv(now.transaction_reserve, XX-1, 1, ((int)((P5 *)_this)->account_id), 0);
 		unrecv(now.transaction_reserve, XX-1, 2, ((int)((P5 *)_this)->atm_id), 0);
 		unrecv(now.transaction_reserve, XX-1, 3, ((P5 *)_this)->amount, 0);
 		((P5 *)_this)->tx = trpt->bup.ovals[0];
-		((P5 *)_this)->acc_id = trpt->bup.ovals[1];
+		((P5 *)_this)->account_id = trpt->bup.ovals[1];
 		((P5 *)_this)->atm_id = trpt->bup.ovals[2];
 		((P5 *)_this)->amount = trpt->bup.ovals[3];
 		;
@@ -315,32 +301,46 @@
 		ungrab_ints(trpt->bup.ovals, 4);
 		goto R999;
 
-	case 43: // STATE 2
+	case 41: // STATE 6
 		;
-		now.transactions[ Index(((P5 *)_this)->tx, 7) ].status = trpt->bup.oval;
+		now.transactions[ Index(((P5 *)_this)->tx, 7) ].status = trpt->bup.ovals[4];
+		now.atm_cash[ Index(((P5 *)_this)->atm_id, 2) ] = trpt->bup.ovals[3];
+		now.reserved_cash[ Index(((P5 *)_this)->atm_id, 2) ] = trpt->bup.ovals[2];
+		now.accounts[ Index(((P5 *)_this)->account_id, 7) ].balance = trpt->bup.ovals[1];
+		now.accounts[ Index(((P5 *)_this)->account_id, 7) ].reserved = trpt->bup.ovals[0];
 		;
+		ungrab_ints(trpt->bup.ovals, 5);
 		goto R999;
-
-	case 44: // STATE 3
+;
+		;
+		
+	case 43: // STATE 10
 		;
 		_m = unsend(now.dispense_request);
 		;
 		goto R999;
+
+	case 44: // STATE 11
+		;
+		now.accounts[ Index(((P5 *)_this)->account_id, 7) ].reserved = trpt->bup.oval;
+		;
+		goto R999;
+
+	case 45: // STATE 12
+		;
+		now.reserved_cash[ Index(((P5 *)_this)->atm_id, 2) ] = trpt->bup.oval;
+		;
+		goto R999;
+
+	case 46: // STATE 13
+		;
+		now.transactions[ Index(((P5 *)_this)->tx, 7) ].status = trpt->bup.oval;
+		;
+		goto R999;
 ;
+		;
 		
-	case 45: // STATE 8
-		goto R999;
-
-	case 46: // STATE 6
-		;
-		now.transactions[ Index(((P5 *)_this)->tx, 7) ].status = trpt->bup.ovals[2];
-		now.reserved_cash[ Index(((P5 *)_this)->atm_id, 2) ] = trpt->bup.ovals[1];
-		now.accounts[ Index(((P5 *)_this)->acc_id, 7) ].reserved = trpt->bup.ovals[0];
-		;
-		ungrab_ints(trpt->bup.ovals, 3);
-		goto R999;
-
-	case 47: // STATE 13
+	case 48: // STATE 21
 		;
 		p_restor(II);
 		;
@@ -349,15 +349,15 @@
 
 		 /* PROC reserve_ATM_cash */
 
-	case 48: // STATE 1
+	case 49: // STATE 1
 		;
 		XX = 1;
 		unrecv(now.reserve_cash, XX-1, 0, ((int)((P4 *)_this)->tx), 1);
-		unrecv(now.reserve_cash, XX-1, 1, ((int)((P4 *)_this)->acc_id), 0);
+		unrecv(now.reserve_cash, XX-1, 1, ((int)((P4 *)_this)->account_id), 0);
 		unrecv(now.reserve_cash, XX-1, 2, ((int)((P4 *)_this)->atm_id), 0);
 		unrecv(now.reserve_cash, XX-1, 3, ((P4 *)_this)->amount, 0);
 		((P4 *)_this)->tx = trpt->bup.ovals[0];
-		((P4 *)_this)->acc_id = trpt->bup.ovals[1];
+		((P4 *)_this)->account_id = trpt->bup.ovals[1];
 		((P4 *)_this)->atm_id = trpt->bup.ovals[2];
 		((P4 *)_this)->amount = trpt->bup.ovals[3];
 		;
@@ -365,43 +365,68 @@
 		ungrab_ints(trpt->bup.ovals, 4);
 		goto R999;
 
-	case 49: // STATE 5
+	case 50: // STATE 4
 		;
-		((P4 *)_this)->success = trpt->bup.ovals[2];
-		now.transactions[ Index(((P4 *)_this)->tx, 7) ].status = trpt->bup.ovals[1];
+		((P4 *)_this)->success = trpt->bup.ovals[1];
 		now.reserved_cash[ Index(((P4 *)_this)->atm_id, 2) ] = trpt->bup.ovals[0];
 		;
-		ungrab_ints(trpt->bup.ovals, 3);
+		ungrab_ints(trpt->bup.ovals, 2);
 		goto R999;
 ;
 		
-	case 50: // STATE 12
+	case 51: // STATE 8
 		goto R999;
 
-	case 51: // STATE 10
+	case 52: // STATE 6
 		;
-		((P4 *)_this)->success = trpt->bup.ovals[3];
-		now.transactions[ Index(((P4 *)_this)->tx, 7) ].reason = trpt->bup.ovals[2];
-		now.transactions[ Index(((P4 *)_this)->tx, 7) ].status = trpt->bup.ovals[1];
-		now.accounts[ Index(((P4 *)_this)->acc_id, 7) ].reserved = trpt->bup.ovals[0];
+		((P4 *)_this)->success = trpt->bup.oval;
 		;
-		ungrab_ints(trpt->bup.ovals, 4);
 		goto R999;
 
-	case 52: // STATE 14
+	case 53: // STATE 10
 		;
 	/* 0 */	((P4 *)_this)->success = trpt->bup.oval;
 		;
 		;
 		goto R999;
 
-	case 53: // STATE 15
+	case 54: // STATE 11
+		;
+		now.transactions[ Index(((P4 *)_this)->tx, 7) ].status = trpt->bup.oval;
+		;
+		goto R999;
+;
+		;
+		
+	case 56: // STATE 14
 		;
 		_m = unsend(now.transaction_reserve);
 		;
 		goto R999;
 
-	case 54: // STATE 23
+	case 57: // STATE 16
+		;
+		now.accounts[ Index(((P4 *)_this)->account_id, 7) ].reserved = trpt->bup.oval;
+		;
+		goto R999;
+
+	case 58: // STATE 17
+		;
+		now.transactions[ Index(((P4 *)_this)->tx, 7) ].status = trpt->bup.oval;
+		;
+		goto R999;
+
+	case 59: // STATE 18
+		;
+		now.transactions[ Index(((P4 *)_this)->tx, 7) ].reason = trpt->bup.oval;
+		;
+		goto R999;
+;
+		;
+		;
+		;
+		
+	case 62: // STATE 27
 		;
 		p_restor(II);
 		;
@@ -410,15 +435,15 @@
 
 		 /* PROC reserve_account_funds */
 
-	case 55: // STATE 1
+	case 63: // STATE 1
 		;
 		XX = 1;
 		unrecv(now.pending_request, XX-1, 0, ((int)((P3 *)_this)->tx), 1);
-		unrecv(now.pending_request, XX-1, 1, ((int)((P3 *)_this)->acc_id), 0);
+		unrecv(now.pending_request, XX-1, 1, ((int)((P3 *)_this)->account_id), 0);
 		unrecv(now.pending_request, XX-1, 2, ((int)((P3 *)_this)->atm_id), 0);
 		unrecv(now.pending_request, XX-1, 3, ((P3 *)_this)->amount, 0);
 		((P3 *)_this)->tx = trpt->bup.ovals[0];
-		((P3 *)_this)->acc_id = trpt->bup.ovals[1];
+		((P3 *)_this)->account_id = trpt->bup.ovals[1];
 		((P3 *)_this)->atm_id = trpt->bup.ovals[2];
 		((P3 *)_this)->amount = trpt->bup.ovals[3];
 		;
@@ -426,41 +451,52 @@
 		ungrab_ints(trpt->bup.ovals, 4);
 		goto R999;
 
-	case 56: // STATE 4
+	case 64: // STATE 4
 		;
 		((P3 *)_this)->success = trpt->bup.ovals[1];
-		now.accounts[ Index(((P3 *)_this)->acc_id, 7) ].reserved = trpt->bup.ovals[0];
+		now.accounts[ Index(((P3 *)_this)->account_id, 7) ].reserved = trpt->bup.ovals[0];
 		;
 		ungrab_ints(trpt->bup.ovals, 2);
 		goto R999;
 ;
 		
-	case 57: // STATE 10
+	case 65: // STATE 8
 		goto R999;
 
-	case 58: // STATE 8
+	case 66: // STATE 6
 		;
-		((P3 *)_this)->success = trpt->bup.ovals[2];
-		now.transactions[ Index(((P3 *)_this)->tx, 7) ].reason = trpt->bup.ovals[1];
-		now.transactions[ Index(((P3 *)_this)->tx, 7) ].status = trpt->bup.ovals[0];
+		((P3 *)_this)->success = trpt->bup.oval;
 		;
-		ungrab_ints(trpt->bup.ovals, 3);
 		goto R999;
 
-	case 59: // STATE 12
+	case 67: // STATE 10
 		;
 	/* 0 */	((P3 *)_this)->success = trpt->bup.oval;
 		;
 		;
 		goto R999;
 
-	case 60: // STATE 13
+	case 68: // STATE 12
 		;
 		_m = unsend(now.reserve_cash);
 		;
 		goto R999;
 
-	case 61: // STATE 21
+	case 69: // STATE 14
+		;
+		now.transactions[ Index(((P3 *)_this)->tx, 7) ].status = trpt->bup.oval;
+		;
+		goto R999;
+
+	case 70: // STATE 15
+		;
+		now.transactions[ Index(((P3 *)_this)->tx, 7) ].reason = trpt->bup.oval;
+		;
+		goto R999;
+;
+		;
+		
+	case 72: // STATE 23
 		;
 		p_restor(II);
 		;
@@ -469,7 +505,7 @@
 
 		 /* PROC Account_validation */
 
-	case 62: // STATE 1
+	case 73: // STATE 1
 		;
 		XX = 1;
 		unrecv(now.bank_request, XX-1, 0, ((int)((P2 *)_this)->tx), 1);
@@ -485,15 +521,29 @@
 		ungrab_ints(trpt->bup.ovals, 4);
 		goto R999;
 
-	case 63: // STATE 2
+	case 74: // STATE 2
 		;
 		now.transactions[ Index(((P2 *)_this)->tx, 7) ].status = trpt->bup.oval;
 		;
 		goto R999;
 ;
 		;
+		;
+		;
+		;
+		;
 		
-	case 65: // STATE 7
+	case 78: // STATE 7
+		;
+		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = trpt->bup.oval;
+		;
+		goto R999;
+;
+		;
+		;
+		;
+		
+	case 81: // STATE 11
 		;
 		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = trpt->bup.oval;
 		;
@@ -501,71 +551,63 @@
 ;
 		;
 		
-	case 67: // STATE 11
-		;
-		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = trpt->bup.oval;
-		;
-		goto R999;
-
-	case 68: // STATE 13
-		;
-		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = trpt->bup.oval;
-		;
-		goto R999;
-
-	case 69: // STATE 16
-		;
-		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = trpt->bup.oval;
-		;
-		goto R999;
-
-	case 70: // STATE 19
-		;
-		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = trpt->bup.oval;
-		;
-		goto R999;
-
-	case 71: // STATE 21
+	case 83: // STATE 13
 		;
 		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = trpt->bup.oval;
 		;
 		goto R999;
 ;
+		;
 		
-	case 72: // STATE 30
+	case 85: // STATE 16
+		;
+		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = trpt->bup.oval;
+		;
+		goto R999;
+;
+		;
+		
+	case 87: // STATE 19
+		;
+		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = trpt->bup.oval;
+		;
 		goto R999;
 
-	case 73: // STATE 34
+	case 88: // STATE 21
+		;
+		now.transactions[ Index(((P2 *)_this)->tx, 7) ].reason = trpt->bup.oval;
+		;
+		goto R999;
+;
+		;
+		;
+		;
+		
+	case 91: // STATE 32
 		;
 		_m = unsend(now.pending_request);
 		;
 		goto R999;
-
-	case 74: // STATE 44
+;
 		;
-		now.checked_count = trpt->bup.oval;
 		;
-		goto R999;
-
-	case 75: // STATE 44
 		;
-		now.checked_count = trpt->bup.oval;
-		;
-		goto R999;
-
-	case 76: // STATE 39
+		
+	case 94: // STATE 37
 		;
 		now.transactions[ Index(((P2 *)_this)->tx, 7) ].status = trpt->bup.oval;
 		;
 		goto R999;
-
-	case 77: // STATE 44
+;
+		;
+		
+	case 96: // STATE 42
 		;
 		now.checked_count = trpt->bup.oval;
 		;
 		goto R999;
 
-	case 78: // STATE 49
+	case 97: // STATE 46
 		;
 		p_restor(II);
 		;
@@ -574,7 +616,7 @@
 
 		 /* PROC ATM */
 
-	case 79: // STATE 1
+	case 98: // STATE 1
 		;
 		XX = 1;
 		unrecv(now.atm_request[ Index(((int)((P1 *)_this)->id), 2) ], XX-1, 0, ((int)((P1 *)_this)->tx), 1);
@@ -592,13 +634,13 @@
 ;
 		;
 		
-	case 81: // STATE 3
+	case 100: // STATE 3
 		;
 		_m = unsend(now.bank_request);
 		;
 		goto R999;
 
-	case 82: // STATE 7
+	case 101: // STATE 7
 		;
 		p_restor(II);
 		;
@@ -607,7 +649,7 @@
 
 		 /* PROC Withdraw_request */
 
-	case 83: // STATE 7
+	case 102: // STATE 7
 		;
 		now.transactions[ Index(((P0 *)_this)->tx, 7) ].reason = trpt->bup.ovals[4];
 		now.transactions[ Index(((P0 *)_this)->tx, 7) ].status = trpt->bup.ovals[3];
@@ -620,13 +662,13 @@
 ;
 		;
 		
-	case 85: // STATE 11
+	case 104: // STATE 11
 		;
 		_m = unsend(now.atm_request[ Index(((int)((P0 *)_this)->atm_id), 2) ]);
 		;
 		goto R999;
 
-	case 86: // STATE 12
+	case 105: // STATE 12
 		;
 		p_restor(II);
 		;
